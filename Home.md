@@ -1,3 +1,2 @@
 Welcome to the Lessons wiki!
-
-#` hello`
+[hello](www.google.com)
