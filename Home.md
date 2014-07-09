@@ -18,9 +18,3 @@ C言語<br>
 PHP<br>
 Python<br>
 Ruby<br>
-> hello
-`hello`
-
-***
-
-***
