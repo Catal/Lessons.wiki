@@ -1,1 +1,1 @@
-基礎やで
+[google](google.com)
