@@ -1,1 +1,7 @@
-[## 基礎知識](https://github.com/CatalEngineer03/Lessons/wiki/%E5%9F%BA%E7%A4%8E%E7%9F%A5%E8%AD%98)
+## はじめに
+## なぜプログラミングをする必要があるのか？
+##Catal Engineer のCatalでの目標
+###エンジニアの育成像
+##講義の進め方の一覧・ルール
+##Catal Engineerでの活動内容
+##取締役からのコメント
