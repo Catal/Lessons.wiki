@@ -1,4 +1,4 @@
-### Rubyのバージョン確認
+## Rubyのバージョン確認
 ターミナルを開き<br>
 ```
 $ ruby -v
@@ -6,12 +6,12 @@ $ ruby -v
 と打ち込んでリターンキーで現在使用しているRubyのバージョンを確認してみましょう。<br>
 本講座では、Ruby2.0.0(ruby 2.0.0p247等)を推奨しているので、現在のバージョンがこれでない場合、次の項目を参考にしてください。<br>
 
-### Rubyのバージョンを管理する
+## Rubyのバージョンを管理する
 <p>前項目で確認したRubyのバージョンが推奨されているもの以外だった場合、以下に従ってRubyを導入してください。</p>
 
-#### 1. Xcodeをインストールする
+### 1. Xcodeをインストールする
 App Storeを開き、Xcodeと検索をし、インストールを行ってください。
-#### 2. XcodeコマンドラインツールとHomebrewをインストールする
+### 2. XcodeコマンドラインツールとHomebrewをインストールする
 ターミナルで
 ```
 $ ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
@@ -22,7 +22,7 @@ $ brew doctor
 ```
 と入力し、インストールに問題があったかどうか確認してください。エラーがあった場合は、<br>
 エラーの内容をコピーして、facebookのグループにシェアしてください。<br>
-#### 3. rbenVをインストールする
+### 3. rbenVをインストールする
 ターミナルで
 ```
 $ brew update
@@ -40,7 +40,7 @@ $ echo $PATH
 ```
 ***は設定している自分のユーザ名
 
-#### 4. Rubyをインストールする
+### 4. Rubyをインストールする
 ターミナルで
 ```
 $ RUBY_CONFIGURE_OPTS="--with-readline-dir=$(brew --prefix readline) --with-openssl-dir=$(brew --prefix openssl)" rbenv install 2.0.0
@@ -56,14 +56,14 @@ $ ruby -v
 $ rbenv rehash
 ```
 
-###Ruby on Railsをインストールする
-####インストール
+##Ruby on Railsをインストールする
+###インストール
 ターミナルで
 ```
 $ gem install rails
 ```
 と入力してRuby on Railsをインストールしてください。
-####動作確認
+###動作確認
 ターミナルで
 ```
 $ rails new myTestApp
