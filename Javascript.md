@@ -63,3 +63,24 @@ $ vim example2.html
 **(23+45)÷2×3-12×6**　　答えは**30**となるはず！
 
 ###3. 格好良く計算してみよう！
+まずはコードを書いてください。<br>
+ターミナルを開いて以下を入力してください。<br>
+「example3.html」という名前のhtmlファイルを作成しましょう！<br>
+```
+$ vim example3.html
+```
+```html
+<html>
+  <body>
+    <script type="text/javascript">
+      a=prompt("Aの値を入力してください","");
+      b=prompt("Bの値を入力してください","");
+      a=parseInt(a);
+      b=parseInt(b);
+      c=a+b;
+      alert("答えは"+c+"です");
+    </script>
+  </body>
+</html>
+```
+保存したファイルをWebブラウザで開くと、以下のような画面が表示されます。
