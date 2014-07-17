@@ -129,13 +129,13 @@ $ vim example3.html
 ```
 var takeshi, hajime, takuya, soma, mai; //変数を一括定義
 
-takeshi = 165;
+takeshi = 165; //数値(身長)の代入
 hajime = 178;
 takuya = 174;
 soma =170;
 mai = 160;
 
-document.write(takeshi);
+document.write(takeshi); //身長の表示
 document.write(hajime);
 document.write(takuya);
 document.write(soma);
