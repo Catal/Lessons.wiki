@@ -126,7 +126,7 @@ $ vim example3.html
 ###4. 配列を使ってみよう！
 配列とはなんぞや！と思うかも知れませんが、概念は非常にシンプルです。<br>
 例えば５人の身長を表示させたいと思った時のことを考えてみます。
-```
+```javascript
 var takeshi, hajime, takuya, soma, mai; //変数を一括定義
 
 takeshi = 165; //数値(身長)の代入
@@ -140,4 +140,26 @@ document.write(hajime);
 document.write(takuya);
 document.write(soma);
 document.write(mai);
+```
+5人であれば安易に書けますが、例えば100人の身長を表示させたい時は相当手間がかかってしまいますよね？かなり**面倒くさい**です。<br>
+ここで配列を使えば簡単に表示させることが出来ます！<br>
+それではコードを書いて行きましょう。ターミナルを開いて以下を入力してください。<br>
+「example2.html」という名前のhtmlファイルを作成しましょう！<br>
+```
+$ vim example4.html
+```
+```html
+<html>
+  <body>
+    <script type="text/javascript">
+      var height = new Array(5);
+      
+      height[0] = 85; //こん
+      height[1] = 78;
+      height[2] = 92;
+      height[3] = 62;
+      height[4] = 69;
+    </script>
+  </body>
+</html>
 ```
