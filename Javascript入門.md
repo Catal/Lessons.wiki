@@ -183,6 +183,7 @@ $ vim example4.html
 </html>
 ```
 保存したファイルをWebブラウザで開くと、以下のような画面が表示されます。<br>
+![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example4.png)
 >
 ###コード解説
 `var height = [165, 178, 174, 170, 160];` <br>
