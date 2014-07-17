@@ -234,9 +234,14 @@ $ vim example5.html
   <body>
     <script type="text/javascript">
       for (var i = 0; i < 5; i++){
-        document.write("こんにちは");
+        document.write("こんにちは" + "<br>");
       }
     </script>
   </body>
 </html>
 ```
+保存したファイルをWebブラウザで開くと、以下のような画面が表示されます。<br>
+![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example5.png)
+>
+###チャレンジ
+1000回"こんにちは"と表示されるようにする
