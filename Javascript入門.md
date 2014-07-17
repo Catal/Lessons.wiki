@@ -191,6 +191,6 @@ $ vim example4.html
 `for (var i = 0; i < 5; i++){...}`<br>
 for文を用いてループします。for文の説明に関しては5章の[for文 -繰り返し処理- を学ぼう！](https://github.com/CatalEngineer03/Lessons/wiki/Javascript%E5%85%A5%E9%96%80#5-for%E6%96%87--%E7%B9%B0%E3%82%8A%E8%BF%94%E3%81%97%E5%87%A6%E7%90%86--%E3%82%92%E5%AD%A6%E3%81%BC%E3%81%86)を参考にしてください！<br>
 `document.write(height[i]+"<br>");`<br>
-配列内の一つ一つの値を表示させます。*<br>は改行を含むという意味です。<br>
+配列内の一つ一つの値を表示させます。*`<br>`は改行をするという意味です。<br>
 
 ##5. for文 -繰り返し処理- を学ぼう！
