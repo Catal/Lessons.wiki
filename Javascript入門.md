@@ -152,13 +152,17 @@ $ vim example4.html
 <html>
   <body>
     <script type="text/javascript">
-      var height = new Array(5);
+      var height = new Array(5); //配列heightの定義
       
-      height[0] = 85; //こん
-      height[1] = 78;
-      height[2] = 92;
-      height[3] = 62;
-      height[4] = 69;
+      height[0] = 165; //数値(身長)の代入
+      height[1] = 178;
+      height[2] = 174;
+      height[3] = 170;
+      height[4] = 160;
+
+      for (var i = 0; i < 5; i++){
+  　　　document.write(height[i]);
+　　　}
     </script>
   </body>
 </html>
