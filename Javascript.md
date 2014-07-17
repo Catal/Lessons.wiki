@@ -83,4 +83,8 @@ $ vim example3.html
   </body>
 </html>
 ```
-保存したファイルをWebブラウザで開くと、以下のような画面が表示されます。
+保存したファイルをWebブラウザで開くと、以下のような画面が表示されます。<br>
+![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example3-A.png)
+hello
+![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example3-B.png)
+![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example3-answer.png)
