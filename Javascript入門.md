@@ -204,8 +204,6 @@ $ vim example5.html
 <html>
   <body>
     <script type="text/javascript">
-      var height = [165, 178, 174, 170, 160];
-      
       for (var i = 0; i < 5; i++){
         document.write("こんにちは");
       }
