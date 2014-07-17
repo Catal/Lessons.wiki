@@ -1,0 +1,1 @@
+# Javascriptとは
