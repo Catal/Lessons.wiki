@@ -18,4 +18,6 @@ HTML入門で作成したhtmlファイルを以下のように変更しましょ
 追加されたのは`<link rel="stylesheet" href="main.css" type="text/css">`という一行です。
 これを追加することによってCSSが読み込めるようになりました。<br>
 
-### 実際に
+### CSSを書いてみる
+HTMLのチュートリアルターミナルを開いて
+``
