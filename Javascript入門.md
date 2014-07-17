@@ -161,8 +161,8 @@ $ vim example4.html
       height[4] = 160;
 
       for (var i = 0; i < 5; i++){
-  　　　document.write(height[i]);
-　　　}
+        document.write(height[i]); //全ての身長の表示
+      }
     </script>
   </body>
 </html>
