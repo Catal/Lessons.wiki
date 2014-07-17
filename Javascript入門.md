@@ -28,6 +28,26 @@ Javascriptの始めを定義しています。「ここからJavascriptが始ま
 `</script>`<br>
 Javascriptの終わりを定義しています。「ここでJavascriptは終わりだよ−！」とブラウザに知らせています。
 
+さらに変数に文字列を格納してみましょう。<br>
+以下のコードを「example1.html」に置き換えて見ましょう！<br>
+```html
+<html>
+  <body>
+    <script type="text/javascript">
+      var hello = "こんにちは";
+      document.write(hello);
+    </script>
+  </body>
+</html>
+```
+Webブラウザで開くと、先ほどと同じように画面に"こんにちは"と表示されていますね！
+>
+#### コード解説
+`var hello = "こんにちは";`<br>
+これはhelloという文字列型(var)の変数を宣言し、その中に"こんにちは"という文字列を代入しています。<br>
+`document.write(hello);`<br>
+そのため、上記のようにしても`document.write("こんにちは");`と全く同じようになるのです！
+
 ### 2. 計算をしてみよう!
 プログラミング言語を用いれば計算が非常に安易にできます。単純なものから非常に難しいものまで簡単に計算できます。もう電卓なんぞいらん！という気持ちになるでしょう。以下は覚えてください！<br>
 
@@ -102,3 +122,22 @@ $ vim example3.html
 "hello" + "world" = "helloworld"<br>
 "1" + "2" = "12"<br>
 1 + 2 = 3<br>
+
+###4. 配列を使ってみよう！
+配列とはなんぞや！と思うかも知れませんが、概念は非常にシンプルです。<br>
+例えば５人の身長を表示させたいと思った時のことを考えてみます。
+```
+var takeshi, hajime, takuya, soma, mai; //変数を一括定義
+
+takeshi = 165;
+hajime = 178;
+takuya = 174;
+soma =170;
+mai = 160;
+
+document.write(takeshi);
+document.write(hajime);
+document.write(takuya);
+document.write(soma);
+document.write(mai);
+```
