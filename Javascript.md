@@ -36,3 +36,25 @@ Javascriptの終わりを定義しています。「ここでJavascriptは終わ
 | 除算    | /     |　より大きいか等しい　| >=     |
 | 剰余    | %     |　より小さい　　　　　| <      |
 |         |       |　より小さいか等しい　| <=     |
+
+上記の演算子の表はJavascriptに限らず、全ての演算子に適応されるので記憶しましょう。<br>
+それではコードを書いて行きましょう。<br>
+ターミナルを開いて以下を入力してください。<br>
+「example2.html」という名前のhtmlファイルを作成しましょう！<br>
+```
+$ vim example2.html
+```
+```html
+<html>
+  <body>
+    <script type="text/javascript">
+      document.write(2*3);
+    </script>
+  </body>
+</html>
+```
+保存したファイルをWebブラウザで開くと、以下のような画面が表示されます。
+![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example2.png)<br>
+計算結果が6となりましたか？このように非常に簡単に計算することが出来ます。<br>
+それでは難しい問題を上記のコードに入力して解いてみてください！<br>
+**(23+45)÷2×3-12×6**　　答えは**30**となるはずです！
