@@ -75,8 +75,10 @@ $ vim example3.html
     <script type="text/javascript">
       a=prompt("Aの値を入力してください","");
       b=prompt("Bの値を入力してください","");
+      
       a=parseInt(a);
       b=parseInt(b);
+     
       c=a+b;
       alert("答えは"+c+"です");
     </script>
@@ -84,7 +86,19 @@ $ vim example3.html
 </html>
 ```
 保存したファイルをWebブラウザで開くと、以下のような画面が表示されます。<br>
-![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example3-A.png)
-hello
+![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example3-A.png)|
 ![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example3-B.png)
 ![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example3-answer.png)
+>
+#### コード解説
+`prompt("説明","初期値");`<br>
+文字列入力ダイアログを表示します。<br>
+`parseInt("文字列")`<br>
+文字列を整数値に変換します。<br>
+`alert("文字列")`<br>
+アラートダイアログを表示します。<br>
+今回は文字列を表示させたいので、`alert("答えは"+c+"です");`としています。文字列の結合を行う場合は**+**を用います。整数値同士の場合は足し算となるのですが、文字列同士では文字列の結合となります。<br>
+**参考までに**<br>
+"hello" + "world" = "helloworld"<br>
+"1" + "2" = "12"      " "内は文字列<br>
+1 + 2 = 3<br>
