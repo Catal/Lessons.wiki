@@ -27,7 +27,7 @@ HTMLのチュートリアルターミナルを開いて
 ```
 vim main.css
 ```
-と打ち込み、cssファイルを作成し、以下のcssの基本構造を打ち込んでください。
+と打ち込み、CSSファイルを作成し、以下のCSSの基本構造の例を打ち込んでください。
 ```css
 body {
   color: red;
@@ -46,6 +46,33 @@ open index.html
 
 ![CSS Demo](https://github.com/CatalEngineer03/Lessons/raw/master/images/css/htmlwithcss.png)
 
-### コードの説明
+### コード解説
+実際に書いたCSSのコードを見て行きましょう。
+```css
+body {
+  color: red;
+}
+h1 {
+  border-left: 10px solid #2EA7E0;
+  padding-left: 10px;
+}
+```
+まず`body{}`と書いてある箇所から見ていきます。
+```css
+body {
+  color: red;
+}
+```
+まず、どの箇所にスタイルを適用するかというのを指定します。今回の場合は、`body{}`と書いてあるので、htmlファイルで記述した`<html></html>`で囲んだ箇所についてスタイルを適用するということがわかります。<br>
+次に、`{}`の中には`color: red;`と書かれています。これは、テキストやボーダーラインの色を赤色に指定する、という意味です。
+つまり、bodyのタグに囲まれている箇所のテキストやボーダーラインを赤に指定するということです。今回はテキストしかないので、`Hello World!`が赤色になっているのがわかると思います。<br>
+残りの部分も見てみましょう。
+```css
+h1 {
+  border-left: 10px solid #2EA7E0;
+  padding-left: 10px;
+}
+```
+今回は`h1{}`で囲まれているので、htmlファイルのh1タグで囲まれている箇所がスタイルの適用範囲であることがわかります。<br>
 
 ### Twitter Bootstrapを使ってみる
