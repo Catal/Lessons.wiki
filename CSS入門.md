@@ -20,6 +20,24 @@ HTML入門で作成したhtmlファイルを以下のように変更しましょ
 
 ### CSSを書いてみる
 HTMLのチュートリアルターミナルを開いて
-``
+```
+vim main.css
+```
+と打ち込み、cssファイルを作成し、以下のcssの基本構造を打ち込んでください。
+```css
+body {
+  color: red;
+}
+h1 {
+  border-left: 10px solid #2EA7E0;
+  padding-left: 10px;
+}
+```
+この入力が終わったら、一度ファイルを保存し
+```
+open index.html
+```
+と打ち込んで、ブラウザでindex.htmlを開いてみましょう。
+下の画像と同じ表示がされているか確認して下さい。
 
 ### Twitter Bootstrapを使ってみる
