@@ -3,6 +3,8 @@
 CSS(Cascading Style Sheet)とは、HTMLが表示するページを装飾するための言語です。<br>
 HTMLとは別々にすることによって、文章とデザインを分けるために作られました。<br>
 
+***
+
 ## 実際に使ってみる
 ### HTMLがCSSを読み取れるようにする
 CSSを実際に使うためには、HTMLにこれを読み取るように指示してあげなければいけません。<br>
@@ -21,6 +23,8 @@ HTML入門で作成したhtmlファイルを以下のように変更しましょ
 追加されたのは`<link rel="stylesheet" href="main.css" type="text/css">`と、という一行です。
 これを追加することによってCSSが読み込めるようになりました。<br>
 また、bodyにあるHello World!も`<h1></h1>`で囲まれました。これは、これで囲まれたところが見出しであるということを指定するタグです。項目のまとまりを見やすくするために使えます。
+
+***
 
 ### CSSを書いてみる
 HTMLのチュートリアルターミナルを開いて
@@ -45,6 +49,8 @@ open index.html
 下の画像と同じ表示がされているか確認して下さい。
 
 ![CSS Demo](https://github.com/CatalEngineer03/Lessons/raw/master/images/css/htmlwithcss.png)
+
+***
 
 ### コード解説
 実際に書いたCSSのコードを見て行きましょう。
@@ -89,6 +95,8 @@ h1 {
 ```
 bodyの方でredと指定しているので、ボーダーラインはこのような表示になることがわかります。
 ![without border-left color](https://github.com/CatalEngineer03/Lessons/raw/master/images/css/htmlwithcss2.png)
+
+***
 
 ### Twitter Bootstrapを使ってみる
 最後に、Twitter Bootstrapというものを使ってみましょう。<br>
