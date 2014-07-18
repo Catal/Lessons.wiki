@@ -91,4 +91,25 @@ bodyの方でredと指定しているので、ボーダーラインはこのよ�
 ![without border-left color](https://github.com/CatalEngineer03/Lessons/raw/master/images/css/htmlwithcss2.png)
 
 ### Twitter Bootstrapを使ってみる
-応用として、Twitter Bootstrapというものを使ってみましょう。<br>
+最後に、Twitter Bootstrapというものを使ってみましょう。<br>
+[Twitter Bootstrap](http://getbootstrap.com/2.3.2/)から以下のページに飛んでください。
+![Twitter Bootstrap Home](https://github.com/CatalEngineer03/Lessons/raw/master/images/css/bootstraphome.png)
+Twitter Bootstrapとは、自分のウェブサイトを簡単にかっこよくするためのキットのようなものです。<br>
+これを用いることによって、先ほどのページの下の方で紹介されているページを、比較的簡単に作ることができるようになります。<br><br>
+
+では実際にTwitter Bootstrapを使ってみましょう。<br>
+いままで作ってきたindex.htmlファイルを開いて、以下のように編集してみましょう。
+```html
+<html>
+  <head>
+    <title>This is the title</title>
+    <link rel="stylesheet" href="http://twitter.github.com/bootstrap/2.3.2/bootstrap.min.css">
+  </head>
+  <body>
+    <h1>Hello World!</h1>
+  </body>
+</html>
+```
+headタグの中の、`<link rel="stylesheet" href="main.css" type="text/css">`の箇所が`<link rel="stylesheet" href="http://twitter.github.com/bootstrap/2.3.2/bootstrap.min.css">`に変わっているのがわかります。<br><br>
+
+これは、このページにアクセスする際に、`http://twitter.github.com/bootstrap/2.3.2/bootstrap.min.css`というファイルにネット経由でアクセスし、それをCSSファイルとして使うという処理が書かれています。これでTwitter Bootstrapが使えるようになりました。<br><br>
