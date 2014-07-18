@@ -13,6 +13,9 @@ HTML(Hyper Text Markup Language)とは、ウェブページ上の文章を記述
 </html>
 ```
 という形をとります。<br>
+
+***
+
 ## 実際に使ってみる
 では実際に上のコードを書いてみましょう。<br>
 ターミナルを開き
@@ -25,6 +28,9 @@ HTML(Hyper Text Markup Language)とは、ウェブページ上の文章を記述
 ![Hello World](https://github.com/CatalEngineer03/Lessons/raw/master/images/html/HTMLHelloWorld.png)
 のような画面になっているかと思います。<br>
 それではこのコードがどのような意味をもっているのか、パーツごとに見てみましょう。
+
+***
+
 ## コード解説
 htmlのコードは、基本的に、タグというものに囲まれています。<br>
 基本構造の例で出てくるのは、`<html>`、`<head>`、`<title>`、`<body>`というタグです。<br>
