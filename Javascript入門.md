@@ -1,5 +1,10 @@
 ## Javascriptとは
 Webブラウザ上で動かす事ができるクライアント側のプログラミング言語です。HTMLだけでは動的なWebページの作成を作る事が難しいので、Webページに「動き」を与えたい場合にJavascriptを用います。この説明だけでは良く分からないと思うので、実際にJavascriptを記述して動作を確認してみましょう。<br>
+<br>
+<br>
+<br>
+<br>
+
 **項目内容**<br>
 1. [文字を表示してみよう！](https://github.com/CatalEngineer03/Lessons/wiki/Javascript%E5%85%A5%E9%96%80#1-%E6%96%87%E5%AD%97%E3%81%AE%E8%A1%A8%E7%A4%BA%E3%81%97%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)<br>
 2. [計算をしてみよう！](https://github.com/CatalEngineer03/Lessons/wiki/Javascript%E5%85%A5%E9%96%80#2-%E8%A8%88%E7%AE%97%E3%82%92%E3%81%97%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)<br>
