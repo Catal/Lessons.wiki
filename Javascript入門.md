@@ -252,16 +252,73 @@ if文は条件式の評価を行って、その結果に応じて処理を行う
 if (条件){
   処理内容
 }
-```
-例えば、数値の判定を行いたい場合、以下のように実装出来ます。<br>
-```javascript
+
+例:
 var number = 4;
 if(number < 10){ //numberが10以下であれば下記の処理を行う
-  document.write("10以下の数値ですね！")
+  document.write("10以下の数値ですね！");
 }
 ```
-numberが10以下であれば"10以下の数値ですね！"と表示され、もしnumberが10以上の数値であれば何も表示がされません。<br>
-また、複数の条件がある時は以下のように書けます。<br>
+この場合numberの値が4なので、"10以下の数値ですね！"と表示されます。<br>
+また、条件を満たさない場合の処理を書きたい時は以下のように定義します。
 ```
+if (条件){
+  処理内容
+} else {
+  処理内容
+}
 
+例:
+var number = 4;
+if(number < 10){ //numberが10以下の場合
+  document.write("10以下の数値ですね！");
+} else { //numberが10以下でない場合
+  document.write("10以上の数値ですね！");
+}
 ```
+さらに条件を増やしたい場合は以下のように定義します。
+```
+if (条件){
+  処理内容
+} else if (条件){
+  処理内容
+} else {
+  処理内容
+}
+
+例:
+var number = 4;
+if(number < 10){ //numberが10以下の場合
+  document.write("10以下の数値ですね！");
+} else if (number == 10){ //numberが10に等しい場合
+  document.write("10ですね！");
+} else { //numberが10以下でも、10でもない場合
+  document.write("10以上の数値ですね！");
+}
+```
+このように多くの条件に合わせて処理を行う事が出来ます。さらに条件がある場合は`else if(条件)`を追加すれば無限に書けます！<br>
+それではコードを書いて行きましょう。ターミナルを開いて以下を入力してください。<br>
+「example6.html」という名前のhtmlファイルを作成しましょう！<br>
+```
+$ vim example6.html
+```
+```html
+<html>
+  <body>
+    <script type="text/javascript">
+      number = prompt("数字を入力してください","");
+      
+      if(number < 10){ //numberが10以下の場合
+        document.write("10以下の数値ですね！");
+      } else if (number == 10){ //numberが10に等しい場合
+        document.write("10ですね！");
+      } else { //numberが10以下でも、10でもない場合
+        document.write("10以上の数値ですね！");
+      }
+    </script>
+  </body>
+</html>
+```
+保存したファイルをWebブラウザで開くと、以下のような画面が表示されます。<br>
+![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example6-prompt.png)
+![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example6-answer.png)
