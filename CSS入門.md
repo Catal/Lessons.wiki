@@ -87,7 +87,8 @@ h1 {
   padding-left: 10px;
 }
 ```
-このような表示になることがわかります。
-
+bodyの方でredと指定しているので、ボーダーラインはこのような表示になることがわかります。
+![without border-left color](https://github.com/CatalEngineer03/Lessons/raw/master/images/css/htmlwithcss2.png)
 
 ### Twitter Bootstrapを使ってみる
+応用として、Twitter Bootstrapというものを使ってみましょう。<br>
