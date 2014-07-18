@@ -37,7 +37,7 @@ okをクリック<br>
 13. 起動しよう！<br>
 ![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/VM_setup/vm11.png)<br>
 14. 後は画面に出てくる流れに沿って設定を行えばUbuntuの環境が構築されるよ！<br>
-###完成！
+####完成！
 ![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/VM_setup/ubuntu_complete.png)<br>
 
 ***
