@@ -151,13 +151,13 @@ document.write(mai);
 5人であれば安易に書けますが、例えば100人の身長を表示させたい時は相当手間がかかってしまいますよね？かなり**面倒くさい**です。<br>
 ここで配列を使えば簡単に表示させることが出来ます！早速配列を使ってみましょう！<br>
 ```javascript
-  var height = new Array(5); //配列heightの定義
+var height = new Array(5); //配列heightの定義
   
-  height[0] = 165; //数値(身長)の代入
-  height[1] = 178;
-  height[2] = 174;
-  height[3] = 170;
-  height[4] = 160;
+height[0] = 165; //数値(身長)の代入
+height[1] = 178;
+height[2] = 174;
+height[3] = 170;
+height[4] = 160;
 ```
 ちょっと難しくなりましたね！でもやっていることは単純なので安心してください。<br>
 >
@@ -206,7 +206,8 @@ for文は繰り返し処理の１つであり、指定した回数だけ処理�
 for (初期化式; 条件式; 変化式){
   実行する文;
 }
-
+```
+```javascript
 例:
 for (var i = 0; i < 3; i++){
 　　document.write("こんにちは");
@@ -254,11 +255,12 @@ $ vim example5.html
 
 ###6. If文 -条件分岐- を学ぼう！
 if文は条件式の評価を行って、その結果に応じて処理を行うために使われ、以下のように定義されます。<br>
-```javascript
+```
 if (条件){
   処理内容
 }
-
+```
+```javascript
 例:
 var number = 4;
 if(number < 10){ //numberが10以下であれば下記の処理を行う
@@ -267,13 +269,14 @@ if(number < 10){ //numberが10以下であれば下記の処理を行う
 ```
 この場合numberの値が4なので、"10以下の数値ですね！"と表示されます。<br>
 また、条件を満たさない場合の処理を書きたい時は以下のように定義します。
-```javascript
+```
 if (条件){
   処理内容
 } else {
   処理内容
 }
-
+```
+```javascript
 例:
 var number = 4;
 if(number < 10){ //numberが10以下の場合
@@ -283,7 +286,7 @@ if(number < 10){ //numberが10以下の場合
 }
 ```
 さらに条件を増やしたい場合は以下のように定義します。
-```javascript
+```
 if (条件){
   処理内容
 } else if (条件){
@@ -291,7 +294,8 @@ if (条件){
 } else {
   処理内容
 }
-
+```
+```javascript
 例:
 var number = 4;
 if(number < 10){ //numberが10以下の場合
