@@ -3,9 +3,8 @@ Red Hat Enterprise Linux　CentOS　　　　 Fedora Core　　　MIRACLE LINUX<
 Momonga Linux　　　　　SUSE LINUX　　 Turbolinux　　　Vine Linux<br>
 Debian GNU/Linux　 　　  Ubuntu　　　　 Plamo Linux<br>
 ![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/VM_setup/linux.png)<br>
-
 ***
-
+### Linuxセットアップ
 開発を行うためにはプログラミングができる環境が必要です。Windowsでもプログラミングができるのですが、やや面倒臭いので今回はLinuxを仮想プラットフォームとして使ってみましょう！今回立ち上げるのはUbuntuです。<br>
 1. ISOイメージファイルのダウンロード<br>
 以下のサイトより`ubuntu-ja-14.04-desktop-amd64.iso（ISOイメージ）`をダウンロードする。*提供先は任意<br>
@@ -38,7 +37,7 @@ okをクリック<br>
 13. 起動しよう！<br>
 ![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/VM_setup/vm11.png)<br>
 14. 後は画面に出てくる流れに沿って設定を行えばUbuntuの環境が構築されるよ！<br>
-> ###完成！
+###完成！
 ![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/VM_setup/ubuntu_complete.png)<br>
 
 ***
