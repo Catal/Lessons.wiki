@@ -208,7 +208,6 @@ for (初期化式; 条件式; 変化式){
 }
 ```
 ```javascript
-//例:
 for (var i = 0; i < 3; i++){
   document.write("こんにちは");
 }
@@ -261,8 +260,8 @@ if (条件){
 }
 ```
 ```javascript
-//例:
 var number = 4;
+
 if(number < 10){ //numberが10以下であれば下記の処理を行う
   document.write("10以下の数値ですね！");
 }
@@ -277,8 +276,8 @@ if (条件){
 }
 ```
 ```javascript
-//例:
 var number = 4;
+
 if(number < 10){ //numberが10以下の場合
   document.write("10以下の数値ですね！");
 } else { //numberが10以下でない場合
@@ -296,8 +295,8 @@ if (条件){
 }
 ```
 ```javascript
-//例:
 var number = 4;
+
 if(number < 10){ //numberが10以下の場合
   document.write("10以下の数値ですね！");
 } else if (number == 10){ //numberが10に等しい場合
