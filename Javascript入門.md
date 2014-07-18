@@ -322,3 +322,14 @@ $ vim example6.html
 保存したファイルをWebブラウザで開くと、以下のような画面が表示されます。<br>
 ![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example6-prompt.png)
 ![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example6-answer.png)
+>
+###コード解説
+`number = prompt("数字を入力してください","");`<br>
+数値を入力するための入力ダイアログが表示されます。<br>
+この入力された数値をif文を用いて判定を行っています。<br>
+入力された数値が10以下の場合　→　"10以下の数値ですね！"と表示
+入力された数値が10である場合  →  "10ですね！"と表示
+入力された数値が10以上の場合  →  "10以上の数値ですね！"と表示
+
+いじょうでJavascript入門は終わりです！お疲れ様でした！<br>
+たくさん学ぶことはありましたが、これらは非常に大事な基礎項目なので覚えましょう！
