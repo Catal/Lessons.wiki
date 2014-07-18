@@ -112,4 +112,4 @@ Twitter Bootstrapとは、自分のウェブサイトを簡単にかっこよく
 ```
 headタグの中の、`<link rel="stylesheet" href="main.css" type="text/css">`の箇所が`<link rel="stylesheet" href="http://twitter.github.com/bootstrap/2.3.2/bootstrap.min.css">`に変わっているのがわかります。<br><br>
 
-これは、このページにアクセスする際に、`http://twitter.github.com/bootstrap/2.3.2/bootstrap.min.css`というファイルにネット経由でアクセスし、それをCSSファイルとして使うという処理が書かれています。これでTwitter Bootstrapが使えるようになりました。<br><br>
+これは、このページにアクセスする際に、`http://twitter.github.com/bootstrap/2.3.2/bootstrap.min.css`というところにネット経由でアクセスし、それをCSSファイルとして使うという処理が書かれています。これでTwitter Bootstrapが使えるようになりました。<br><br>
