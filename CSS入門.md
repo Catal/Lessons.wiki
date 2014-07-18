@@ -13,10 +13,14 @@ HTML入門で作成したhtmlファイルを以下のように変更しましょ
     <title>This is the title</title>
     <link rel="stylesheet" href="main.css" type="text/css">
   </head>
+  <body>
+    <h1>Hello World!</h1>
+  </body>
 </html>
 ```
-追加されたのは`<link rel="stylesheet" href="main.css" type="text/css">`という一行です。
+追加されたのは`<link rel="stylesheet" href="main.css" type="text/css">`と、という一行です。
 これを追加することによってCSSが読み込めるようになりました。<br>
+また、bodyにあるHello World!も`<h1></h1>`で囲まれました。これは、これで囲まれたところが見出しであるということを指定するタグです。項目のまとまりを見やすくするために使えます。
 
 ### CSSを書いてみる
 HTMLのチュートリアルターミナルを開いて
@@ -39,5 +43,7 @@ open index.html
 ```
 と打ち込んで、ブラウザでindex.htmlを開いてみましょう。
 下の画像と同じ表示がされているか確認して下さい。
+
+
 
 ### Twitter Bootstrapを使ってみる
