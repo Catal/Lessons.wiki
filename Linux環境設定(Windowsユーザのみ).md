@@ -39,8 +39,3 @@ okをクリック<br>
 14. 後は画面に出てくる流れに沿って設定を行えばUbuntuの環境が構築されるよ！<br>
 ####完成！
 ![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/VM_setup/ubuntu_complete.png)<br>
-
-***
-
-・[Ruby on Rails 環境設定](https://github.com/CatalEngineer03/Lessons/wiki/Ruby-on-Rails%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)<br>
-・[git 環境設定](https://github.com/CatalEngineer03/Lessons/wiki/git%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A)<br>
