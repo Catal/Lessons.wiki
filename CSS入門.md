@@ -44,6 +44,8 @@ open index.html
 と打ち込んで、ブラウザでindex.htmlを開いてみましょう。
 下の画像と同じ表示がされているか確認して下さい。
 
+![CSS Demo](https://github.com/CatalEngineer03/Lessons/raw/master/images/css/htmlwithcss.png)
 
+### コードの説明
 
 ### Twitter Bootstrapを使ってみる
