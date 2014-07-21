@@ -102,8 +102,13 @@ bodyの方でredと指定しているので、ボーダーラインはこのよ�
 最後に、Twitter Bootstrapというものを使ってみましょう。<br>
 [Twitter Bootstrap](http://getbootstrap.com/2.3.2/)から以下のページに飛んでください。
 ![Twitter Bootstrap Home](https://github.com/CatalEngineer03/Lessons/raw/master/images/css/bootstraphome.png)
+このページにあるDownload Bootstrapと書かれているボタンをクリックし、zipファイルをダウンロードしてください。<br>
+ダウンロードが完了したら、zipファイルを解凍し、bootstrapという名前のフォルダをindex.htmlと同じ場所に移動してください。<br><br>
+
 Twitter Bootstrapとは、自分のウェブサイトを簡単にかっこよくするためのキットのようなものです。<br>
 これを用いることによって、先ほどのページの下の方で紹介されているページを、比較的簡単に作ることができるようになります。<br><br>
+
+
 
 では実際にTwitter Bootstrapを使ってみましょう。<br>
 いままで作ってきたindex.htmlファイルを開いて、以下のように編集してみましょう。
@@ -111,13 +116,20 @@ Twitter Bootstrapとは、自分のウェブサイトを簡単にかっこよく
 <html>
   <head>
     <title>This is the title</title>
-    <link rel="stylesheet" href="http://twitter.github.com/bootstrap/2.3.2/bootstrap.min.css">
+    <link rel="stylesheet" href="./bootstrap/css/bootstrap/bootstrap.min.css" type="text/css">
   </head>
   <body>
     <h1>Hello World!</h1>
   </body>
 </html>
 ```
-headタグの中の、`<link rel="stylesheet" href="main.css" type="text/css">`の箇所が`<link rel="stylesheet" href="http://twitter.github.com/bootstrap/2.3.2/bootstrap.min.css">`に変わっているのがわかります。<br><br>
+headタグの中の、`<link rel="stylesheet" href="main.css" type="text/css">`の箇所が`<link rel="stylesheet" href="./bootstrap/css/bootstrap/bootstrap.min.css">`に変わっているのがわかります。<br><br>
 
-これは、このページにアクセスする際に、`http://twitter.github.com/bootstrap/2.3.2/bootstrap.min.css`というところにネット経由でアクセスし、それをCSSファイルとして使うという処理が書かれています。これでTwitter Bootstrapが使えるようになりました。<br><br>
+これは、このページにアクセスする際に、`bootstrap.min.css`というCSSにアクセスし、CSSファイルとして使うという処理が書かれています。これでTwitter Bootstrapが使えるようになりました。<br><br>
+
+### Twitter Bootstrapをつかってみる
+では実際にインストールしたTwitter Bootstrapを使ってみましょう。<br>
+今回は例としてドロップダウンボタンを追加してみましょう。下の画面が完成品となります。
+
+
+## 
