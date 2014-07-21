@@ -98,19 +98,18 @@ bodyの方でredと指定しているので、ボーダーラインはこのよ�
 
 ***
 
-### Twitter Bootstrapを使ってみる
-最後に、Twitter Bootstrapというものを使ってみましょう。<br>
+## Twitter Bootstrap
+最後に、Twitter Bootstrapというものを使ってみましょう。
+### Twitter Bootstrapを導入する
 [Twitter Bootstrap](http://getbootstrap.com/2.3.2/)から以下のページに飛んでください。
 ![Twitter Bootstrap Home](https://github.com/CatalEngineer03/Lessons/raw/master/images/css/bootstraphome.png)
 このページにあるDownload Bootstrapと書かれているボタンをクリックし、zipファイルをダウンロードしてください。<br>
-ダウンロードが完了したら、zipファイルを解凍し、bootstrapという名前のフォルダをindex.htmlと同じ場所に移動してください。<br><br>
+ダウンロードが完了したら、zipファイルを解凍し、解凍されたbootstrapという名前のフォルダをindex.htmlと同じ場所に移動してください。<br><br>
 
 Twitter Bootstrapとは、自分のウェブサイトを簡単にかっこよくするためのキットのようなものです。<br>
 これを用いることによって、先ほどのページの下の方で紹介されているページを、比較的簡単に作ることができるようになります。<br><br>
 
-
-
-では実際にTwitter Bootstrapを使ってみましょう。<br>
+では実際にTwitter Bootstrapを導入してみましょう。<br>
 いままで作ってきたindex.htmlファイルを開いて、以下のように編集してみましょう。
 ```html
 <html>
@@ -125,11 +124,13 @@ Twitter Bootstrapとは、自分のウェブサイトを簡単にかっこよく
 ```
 headタグの中の、`<link rel="stylesheet" href="main.css" type="text/css">`の箇所が`<link rel="stylesheet" href="./bootstrap/css/bootstrap/bootstrap.min.css">`に変わっているのがわかります。<br><br>
 
-これは、このページにアクセスする際に、`bootstrap.min.css`というCSSにアクセスし、CSSファイルとして使うという処理が書かれています。これでTwitter Bootstrapが使えるようになりました。<br><br>
+これは、このページにアクセスする際に、`bootstrap.min.css`というCSSファイルにアクセスし、これを使うという処理が書かれています。これでTwitter Bootstrapが使えるようになりました。<br><br>
 
-### Twitter Bootstrapをつかってみる
+### Twitter Bootstrapを使ってみる
 では実際にインストールしたTwitter Bootstrapを使ってみましょう。<br>
-今回は例としてドロップダウンボタンを追加してみましょう。下の画面が完成品となります。
+今回は例としてドロップダウンボタンを追加してみましょう。下の画面が完成品となります。<br>
+![Completed Page](https://github.com/CatalEngineer03/Lessons/raw/master/images/css/TwitterBootstrapDemoCompletedPage.png)
 
-
-## 
+### ドロップダウンボタンを追加する
+### ドロップダウンを実装する
+### ドロップダウンボタンのスタイル変化させる
