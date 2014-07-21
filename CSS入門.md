@@ -132,5 +132,45 @@ headタグの中の、`<link rel="stylesheet" href="main.css" type="text/css">`�
 ![Completed Page](https://github.com/CatalEngineer03/Lessons/raw/master/images/css/TwitterBootstrapDemoCompletedPage.png)
 
 ### ドロップダウンボタンを追加する
+まずドロップダウンボタンというものを追加してみましょう。[Twitter Bootstrap](http://getbootstrap.com/2.3.2/)のサイトの上のほうにあるメニューバーからComponentsをクリックしてコンポーネントを紹介しているページに飛んでください。<br>
+次に左側にナビバーメニューがあると思うので、Button dropdownsというところをクリックして、ドロップダウンボタンを紹介している箇所に飛んでください。以下のようなページが見られると思います。
+![Button Dropdowns](https://github.com/CatalEngineer03/Lessons/raw/master/images/css/TwitterBootstrapDemoButtonDropdowns.png)
+ここでは、どのようなものが実際に実装できるのか、そしてその下にはどのように記述すれば実装できるのかというのが書かれています。<br>
+では実際にそのページに書かれているように、今まで作ってきたindex.htmlファイルのbodyの中に書いてみましょう。`<h1>Hello</h1>`の下に書いていくと以下のページのようになると思います。
+![Dropdown button has been added!](https://github.com/CatalEngineer03/Lessons/raw/master/images/css/TwitterBootstrapDropdownButtonDemo1.png)<br>
+今のままではボタンをクリックしても、なんの変化も起こらないと思います。次はボタンをクリックした時に、ドロップダウンメニューが現れるという動きを実装してみましょう。
 ### ドロップダウンを実装する
+ドロップダウンを実装するには、まずTwitter Bootstrapが提供しているjavascriptを使う必要があります。<br>
+これを今扱っているindex.htmlファイルで読み込むように設定するには、以下のように変更する必要があります。<br>
+```html
+<html>
+    <head>
+      <title>This is the title</title>
+      <link rel="stylesheet" href="./bootstrap/css/bootstrap.min.css">
+    </head>
+    <body>
+      <script src="http://code.jquery.com/jquery.js"></script>
+      <script src="./bootstrap/js/bootstrap.min.js"></script>
+      <h1>Hello World!</h1>
+      <div class="btn-group">
+        <a class="btn dropdown-toggle" data-toggle="dropdown" href="#">
+          Action
+          <span class="caret"></span>
+        </a>
+        <ul class="dropdown-menu">
+          <!-- dropdown menu links -->
+        </ul>
+      </div>
+    </body>
+</html>
+```
+bodyに入ってすぐに以下の2行を追加しました。
+```
+<script src="http://code.jquery.com/jquery.js"></script>
+<script src="./bootstrap/js/bootstrap.min.js"></script>
+```
+この２つを追加することによって、ドロップダウンボタンをクリックすると、メニューが展開する、という動きができるようになります。<br><br>
+
+しかしこれだけではまだメニューの設定をしていないので、表示するものがありません。<br>
+では実際にメニューの設定をしてみましょう。
 ### ドロップダウンボタンのスタイル変化させる
