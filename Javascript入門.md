@@ -195,7 +195,9 @@ $ vim example4.html
   </body>
 </html>
 ```
-保存したファイルをWebブラウザで開くと、以下のような画面が表示されます。<br>
+```
+$ open example4.html
+```
 ![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example4.png)
 >
 ###コード解説
@@ -252,7 +254,9 @@ $ vim example5.html
   </body>
 </html>
 ```
-保存したファイルをWebブラウザで開くと、以下のような画面が表示されます。<br>
+```
+$ open example5.html
+```
 ![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example5.png)
 >
 ###チャレンジ
@@ -334,7 +338,9 @@ $ vim example6.html
   </body>
 </html>
 ```
-保存したファイルをWebブラウザで開くと、以下のような画面が表示されます。<br>
+```
+$ open example6.html
+```
 ![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example6-prompt.png)
 ![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example6-answer.png)
 >
