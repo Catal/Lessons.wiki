@@ -22,7 +22,9 @@ $ vim example1.html
   </body>
 </html>
 ```
-保存したファイルをWebブラウザで開くと、以下のような画面が表示されます。
+```
+$ open example1.html
+```
 ![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example1.png)<br>
 
 >
@@ -82,7 +84,9 @@ $ vim example2.html
   </body>
 </html>
 ```
-保存したファイルをWebブラウザで開くと、以下のような画面が表示されます。
+```
+$ open example2.html
+```
 ![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example2.png)<br>
 計算結果が6となりましたか？このように非常に簡単に計算することが出来ます。<br>
 >
@@ -112,7 +116,9 @@ $ vim example3.html
   </body>
 </html>
 ```
-保存したファイルをWebブラウザで開くと、以下のような画面が表示されます。<br>
+```
+$ open example3.html
+```
 ![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example3-A.png)|
 ![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example3-B.png)
 ![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example3-answer.png)
