@@ -175,7 +175,67 @@ bodyに入ってすぐに以下の2行を追加しました。
 しかしこれだけではまだメニューの設定をしていないので、表示するものがありません。<br>
 では実際にメニューの設定をしてみましょう。<br>
 
-![DropDownDemo](https://github.com/CatalEngineer03/Lessons/raw/master/images/css/DropdownDemo.png)
 
+次に先ほどのTwitter Bootstrapのページのcomponentsにある左側のメニューからDropdownsを選択してみましょう。以下のページが見えると思います。
+![DropDownDemo](https://github.com/CatalEngineer03/Lessons/raw/master/images/css/DropdownDemo.png)
+ここのページに従って、htmlファイルを以下のように書き換えてみましょう。
+```
+<html>
+    <head>
+      <title>This is the title</title>
+      <link rel="stylesheet" href="./bootstrap/css/bootstrap.min.css">
+    </head>
+    <body>
+      <script src="http://code.jquery.com/jquery.js"></script>
+      <script src="./bootstrap/js/bootstrap.min.js" ></script>
+      <h1>Hello World!</h1>
+      <div class="btn-group">
+        <a class="btn dropdown-toggle" data-toggle="dropdown" href="#">
+          Action
+          <span class="caret"></span>
+        </a>
+        <ul class="dropdown-menu" role="menu" aria-labelledby="dLabel">
+          <li><a>Action</a></li>
+          <li><a>Another Action</a></li>
+          <li><a>Some Other Action</a></li>
+          <li class="divider"></li>
+          <li><a>Separated</a></li>
+        </ul>
+      </div>
+    </body>
+</html>
+```
+`<!-- dropdown menu links -->`のところに
+```
+<li><a>Action</a></li>
+<li><a>Another Action</a></li>
+<li><a>Some Other Action</a></li>
+<li class="divider"></li>
+<li><a>Separated</a></li>
+```
+が追加されているのがわかると思います。<br>
+`<li>`タグはリストを表すタグで、`<a>`はアンカータグといって、挟んでいるものがリンクであることを表すタグです。<br><br>
+
+これを追加したあとにhtmlファイルをブラウザで
+```
+open index.html
+```
+と打ち込んで、ブラウザでhtmlファイルを見てみましょう。<br>
+ボタンをクリックすると、ドロップダウンでメニューが表示されていると思います。
 
 ### ドロップダウンボタンのスタイル変化させる
+次はドロップダウンのボタンの色を変化させてみましょう。<br>
+Twitter Bootstrapの上のメニューのBase CSSをクリックし、飛んだページの左メニューからButtonsをクリックして以下のページに飛びましょう。
+[Button Vars](https://github.com/CatalEngineer03/Lessons/raw/master/images/css/TwitterBootstrapDemoButtons.png)
+ここのページでは、様々な色のボタンの実装の方法を紹介しています。<br>
+このページによると、btnクラスが適用された箇所に追加すれば実装できるように書いてあることがわかります。<br>
+btnクラスが適用された箇所とは、これまで書いてきたhtmlファイルのなかの
+```
+<a class="btn dropdown-toggle" data-toggle="dropdown" href="#">
+```
+という箇所です。<br>
+`<a>`に対して`class="btn dropdown-toggle"`と書くことによって、btnクラスとdropdown-toggleクラスが適用されていることを示しています。もしボタンの色を青色に変更したい場合は、`btn-primary`というものをclassの箇所に追加し、下のようにすることで、
+```
+<a class="btn btn-primary dropdown-toggle" data-toggle="dropdown" href="#">
+```
+青色のボタンを実装することができます。
