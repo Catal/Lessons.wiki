@@ -6,18 +6,31 @@ Welcome to the Lessons wiki!
 > * JavaScript基礎
 
 * キャタルエンジニア講座2回目：Ruby on Rails/view
+
 * キャタルエンジニア講座3回目：Ruby on Rails/view
+
 * キャタルエンジニア講座4回目：Ruby on Rails/controller
+
 * キャタルエンジニア講座5回目：Ruby on Rails/controller
+
 * キャタルエンジニア講座6回目：データベース設計1
+
 * キャタルエンジニア講座7回目：データベース設計2
+
 * キャタルエンジニア講座8回目：Ruby on Rails/model
+
 * キャタルエンジニア講座9回目：Ruby on Rails/model　＆　プロジェクト構想
+
 * キャタルエンジニア講座10回目：ゲストスピーカー
+
 * キャタルエンジニア講座11回目：プロジェクト構想発表
+
 * キャタルエンジニア講座12回目：Ruby on Rails/gems
 > railsで開発をする時に便利なツール gem
+
 * キャタルエンジニア講座13回目：リレーション実装
+
 * キャタルエンジニア講座14回目：Ruby on Rails/gems
 > gemを使ったWYSIWYGエディタの簡単な実装方法
+
 * キャタルエンジニア講座15回目：プロジェクト最終発表
