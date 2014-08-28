@@ -7,6 +7,7 @@
 
 * キャタルエンジニア講座2回目：Ruby on Rails/generateコマンド
 > * Ruby on Rails導入
+> * MVC説明
 > * モデル作成 rails generate model
 > * コントローラ＆ビュー作成 rails generate controller
 
