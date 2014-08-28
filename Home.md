@@ -11,6 +11,7 @@
 > * コントローラ＆ビュー作成 rails generate controller
 
 * キャタルエンジニア講座3回目：Ruby on Rails/view
+> * SenseNote
 > * ビューの説明
 > * トップ画面のview実装
 
@@ -43,7 +44,6 @@
 
 * キャタルエンジニア講座12回目：Ruby on Rails/gems
 > * railsの便利なツール”gem”導入
-> * gemでBootstrap導入
 
 * キャタルエンジニア講座13回目：リレーション実装
 > * SNSサービスによくあるリレーションの実装 (”友達機能”実装)
