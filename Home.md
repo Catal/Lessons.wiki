@@ -6,7 +6,6 @@
 > * JavaScript基礎
 
 * キャタルエンジニア講座2回目：Ruby on Rails/generateコマンド
-> * Ruby on Rails導入
 > * MVC説明
 > * モデル作成 rails generate model
 > * コントローラ＆ビュー作成 rails generate controller
@@ -45,9 +44,9 @@
 * キャタルエンジニア講座12回目：Ruby on Rails/gems
 > * railsの便利なツール”gem”導入
 
-* キャタルエンジニア講座14回目：Ruby on Rails/gems
+* キャタルエンジニア講座13回目：Ruby on Rails/gems
 > * gemを使ったWYSIWYGエディタの簡単な実装方法
 > * その他gem紹介
 
-* キャタルエンジニア講座15回目：プロジェクト最終発表
+* キャタルエンジニア講座14回目：プロジェクト最終発表
 > * プロジェクト構想の最終発表
