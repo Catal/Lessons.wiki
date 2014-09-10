@@ -10,6 +10,10 @@ Railsで何かを作る際はプロジェクトが一つ必要となってきま
 ```ruby
 rails new catalengineer2014
 ```
+> 
+### コード解説
+
+
 
 ## モデル作成
 では早速モデルを作成してみましょう。<br>
@@ -21,7 +25,12 @@ rails generate model Note title:string body:string date:datetime
 ```
 ```ruby
 出力結果
-
+create  README.rdoc
+create  Rakefile
+create  config.ru
+create  .gitignore
+create  Gemfile
+...
 ```
 
 ## コントローラ作成
