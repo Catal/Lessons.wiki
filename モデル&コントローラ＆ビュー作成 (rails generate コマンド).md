@@ -5,6 +5,11 @@
 4. [ビュー作成](https://github.com/CatalEngineer03/Lessons/wiki/%E3%83%A2%E3%83%87%E3%83%AB&%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9%EF%BC%86%E3%83%93%E3%83%A5%E3%83%BC%E4%BD%9C%E6%88%90-(rails-generate-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)#%E3%83%93%E3%83%A5%E3%83%BC%E4%BD%9C%E6%88%90)<br>
 ***
 ## Railsプロジェクト作成
+Railsで何かを作る際はプロジェクトが一つ必要となってきます。<br>
+ターミナルで以下のコードを入力してください。
+```ruby
+rails new catalengineer2014
+```
 
 ## モデル作成
 では早速モデルを作成してみましょう。<br>
