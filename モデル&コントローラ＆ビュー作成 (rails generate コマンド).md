@@ -10,6 +10,15 @@ Railsで何かを作る際はプロジェクトが一つ必要となってきま
 ```ruby
 rails new catalengineer2014
 ```
+```ruby
+出力結果
+create  README.rdoc
+create  Rakefile
+create  config.ru
+create  .gitignore
+create  Gemfile
+...
+```
 > 
 ### コード解説
 
@@ -23,15 +32,18 @@ rails new catalengineer2014
 ```ruby
 rails generate model Note title:string body:string date:datetime
 ```
-```ruby
+```
 出力結果
-create  README.rdoc
-create  Rakefile
-create  config.ru
-create  .gitignore
-create  Gemfile
+invoke  active_record
+create    db/migrate/20140910150134_create_notes.rb
+create    app/models/note.rb
+invoke    test_unit
+create      test/models/note_test.rb
+create      test/fixtures/notes.yml
 ...
 ```
+
+
 
 ## コントローラ&ビュー作成
 ```ruby
