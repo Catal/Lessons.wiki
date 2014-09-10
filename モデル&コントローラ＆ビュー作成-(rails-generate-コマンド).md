@@ -53,16 +53,16 @@ rails generate controller Notes
 ```ruby
 create  app/controllers/notes_controller.rb
 invoke  erb
-create    app/views/notes
+create  app/views/notes
 invoke  test_unit
-create    test/controllers/notes_controller_test.rb
+create  test/controllers/notes_controller_test.rb
 invoke  helper
-create    app/helpers/notes_helper.rb
-invoke    test_unit
-create      test/helpers/notes_helper_test.rb
+create  app/helpers/notes_helper.rb
+invoke  test_unit
+create  test/helpers/notes_helper_test.rb
 invoke  assets
-invoke    coffee
-create      app/assets/javascripts/notes.js.coffee
-invoke    scss
-create      app/assets/stylesheets/notes.css.scss
+invoke  coffee
+create  app/assets/javascripts/notes.js.coffee
+invoke  scss
+create  app/assets/stylesheets/notes.css.scss
 ```
