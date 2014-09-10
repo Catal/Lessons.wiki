@@ -42,10 +42,27 @@ create  test/models/note_test.rb
 create  test/fixtures/notes.yml
 ...
 ```
-
+> 
+### コード解説
 
 
 ## コントローラ&ビュー作成
 ```ruby
 rails generate controller Notes
+```
+```ruby
+create  app/controllers/notes_controller.rb
+invoke  erb
+create    app/views/notes
+invoke  test_unit
+create    test/controllers/notes_controller_test.rb
+invoke  helper
+create    app/helpers/notes_helper.rb
+invoke    test_unit
+create      test/helpers/notes_helper_test.rb
+invoke  assets
+invoke    coffee
+create      app/assets/javascripts/notes.js.coffee
+invoke    scss
+create      app/assets/stylesheets/notes.css.scss
 ```
