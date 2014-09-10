@@ -33,6 +33,7 @@ create  Gemfile
 ...
 ```
 
-## コントローラ作成
-
-## ビュー作成
+## コントローラ&ビュー作成
+```ruby
+rails generate controller Notes
+```
