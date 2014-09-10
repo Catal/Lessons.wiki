@@ -66,3 +66,5 @@ create  app/assets/javascripts/notes.js.coffee
 invoke  scss
 create  app/assets/stylesheets/notes.css.scss
 ```
+> 
+### コード解説
