@@ -7,6 +7,8 @@ Webブラウザ上で動かす事ができるクライアント側のプログ�
 4. [配列を使ってみよう！](https://github.com/CatalEngineer03/Lessons/wiki/Javascript%E5%85%A5%E9%96%80#4-%E9%85%8D%E5%88%97%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)<br>
 5. [for文 -繰り返し処理- を学ぼう！](https://github.com/CatalEngineer03/Lessons/wiki/Javascript%E5%85%A5%E9%96%80#5-for%E6%96%87--%E7%B9%B0%E3%82%8A%E8%BF%94%E3%81%97%E5%87%A6%E7%90%86--%E3%82%92%E5%AD%A6%E3%81%BC%E3%81%86)<br>
 6. [If文 -条件分岐- を学ぼう！](https://github.com/CatalEngineer03/Lessons/wiki/Javascript%E5%85%A5%E9%96%80#6-if%E6%96%87--%E6%9D%A1%E4%BB%B6%E5%88%86%E5%B2%90--%E3%82%92%E5%AD%A6%E3%81%BC%E3%81%86)<br>
+
+***
 ### 1. 文字を表示してみよう!
 ターミナルを開いて以下を入力してください。<br>
 「example1.html」という名前のhtmlファイルを作成しましょう！<br>
