@@ -5,4 +5,4 @@ SenseNoteは会議をまとめる時に使われる議事録を簡単に作成�
 毎週SenseNoteに向けて少しずつ部品を組み立てていくような形式の講義となっているので、自分が書いたコードがサービスへとなっていくのが楽しめるかと思います。<br>
 <br>
 SenseNoteを一度使ってみて、どのような機能があるか体験してみましょう！<br>
-[SenseNote](http://sensenote.herokuapp.com)
+[SenseNote](https://sensenote.herokuapp.com)
