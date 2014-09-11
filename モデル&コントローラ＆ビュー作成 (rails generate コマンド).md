@@ -89,3 +89,16 @@ create  app/assets/stylesheets/notes.css.scss
 ```
 > 
 ### コード解説
+```
+rails generate controller 名前
+```
+名前は任意の名前で今回はNoteモデルを作成したので、Notes(*複数形)という名前にしてコントローラとビューを作成しました。コントローラを作成する時は必ずモデル名の複数形にしてください。これはRailsの規則の一つです。<br>
+このコマンドを実行することで、<br>
+app/controllers/notes_controller.rb    :コントローラ<br>
+app/views/notes                        :ビューのディレクトリ<br>
+app/assets/javascripts/notes.js.coffee :Javascriptファイル<br>
+app/assets/stylesheets/notes.css.scss  :Stylesheeetファイル<br>
+を作成してくれます。これらは後に活用して行くので、今回は作成が成功したらOK!です。<br>
+
+
+お疲れ様でした！
