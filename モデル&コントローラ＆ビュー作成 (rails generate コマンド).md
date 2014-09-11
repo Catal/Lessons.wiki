@@ -52,7 +52,29 @@ rails generate model 名前 [カラム名:型]
 ```
 名前は任意のモデル名で今回はNoteという名前にしています。<br>
 このノートというモデル（テーブル）の中に文字列型のtitle, 文字列型のstring, 日時型のdatetimeという3つのカラムを作成しています。型に関しては以下を参考にしてください。<br>
+| 型         | 内容          | 
+|:----------:|:------------:|
+| string　　 | 文字列        |
+| text　　　 | 長い文字列     |
+| integer　　| 整数          |
+| float　　　| 浮動少数      |
+| decimal　　| 精度の高い小数 |
+| datetime   | 日時          |
+| timestamp  | より細かい日時 |
+| time       | 時間          |
+| date       | 日付          |
+| binary     | バイナリデータ |
+| boolean    | Boolean型     |
 
+| Tables   | Are           |
+|:--------:|:-------------:|
+| string   ||
+| text     ||
+| integer  ||
+| integer  ||
+| integer  ||
+| integer  ||
+| integer  ||
 ## コントローラ&ビュー作成
 ```ruby
 rails generate controller Notes
