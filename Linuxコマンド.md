@@ -40,4 +40,6 @@ cd Desktop
 ```
 と入力することでデスクトップのディレクトリに移動できました！また`ls`とコマンドを打つとこのディレクトリの中の情報を表示してくれます。
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/4.png)
-
+これはデスクトップのディレクトリなので、実際のデスクトップの画面を見てみると...
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/5.png)
+同じディレクトリやファイルが表示されていますね^ ^　理解できましたでしょうか？今までマウスを使って行っていた事をLinuxコマンドを用いて操作しているのです！
