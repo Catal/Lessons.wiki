@@ -12,6 +12,7 @@
 | mkdir | ディレクトリの作成 |
 
 **項目内容**
+[ディレクトリに移動してみよう](https://github.com/CatalEngineer03/Lessons/wiki/Linux%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89#%E3%83%87%E3%82%A3%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AA%E3%81%AB%E7%A7%BB%E5%8B%95%E3%81%97%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)
 
 
 ***
