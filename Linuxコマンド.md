@@ -16,6 +16,13 @@
 
 ***
 ## ディレクトリに移動してみよう！
+**ディレクトリの移動とは？**<br>
+例えば下記の図において、ゼミ資料のディレクトリの中を見たいとします！
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/1.png)
+この時にはこのフォルダのアイコンをダブルクリックすれば中身が見えますよね！
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/2.png)
+これをダブルクリックではなく、Linuxコマンドを用いて行います^ ^<br>
+**Linuxコマンドを使う**<br>
 ディレクトリに移動するためには`cd`コマンドを用います。
 ```
 cd ディレクトリ名
