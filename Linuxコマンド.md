@@ -21,15 +21,17 @@
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/1.png)
 この時にはこのフォルダのアイコンをダブルクリックすれば中身が見えますよね！
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/2.png)
-これをダブルクリックではなく、Linuxコマンドを用いて行います^ ^<br>
+これをダブルクリックではなく、Linuxコマンドを用いて行います^ ^<br><br>
 **Linuxコマンドを使う**<br>
 ディレクトリに移動するためには`cd`コマンドを用います。
 ```
 cd ディレクトリ名
 ```
-またファイルやディレクトリ情報の表示は`ls`コマンドを用います。
+また、ファイルやディレクトリ情報の表示は`ls`コマンドを用います。
+それではやってみましょう！まずはターミナルを開いて
 ```
 ls
 ```
-それではやってみましょう！まずはターミナルを開いて
+とコマンドを打ってください。一人一人の結果は違うはずですが、下記のようにディレクトリやフォルダが沢山表示されます。
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/3.png)
 
