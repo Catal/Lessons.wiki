@@ -23,7 +23,6 @@ class NotesController < ApplicationController
 
   def create
     @note = Note.new(note_params)
-    @note.date = DateTime.now
     respond_to do |format|
       if @note.save
         format.html { redirect_to @note, notice: 'ノートが作成されました。' }
