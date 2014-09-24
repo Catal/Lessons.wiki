@@ -7,13 +7,11 @@ http://sensenote.herokuapp.com/notes/new<br>
 1. newアクションの実装<br>
 2. createアクションの実装<br>
 ***
-
-コントローラによって「新しくノートを作るよ！」と宣言します。<br>
-それではターミナルを開いてrailsプロジェクトのcatalengineer2014ディレクトリに移動しましょう。
+まずはターミナルを開いてrailsプロジェクトのcatalengineer2014ディレクトリに移動しましょう。
 ```
 cd catalengineer2014
 ```
-次にコントローラを編集します。以下のコードを入力してください。
+コントローラによって「新しくノートを作るよ！」と宣言します。以下のコードを入力してください。
 ```
 vim app/controller/notes_controller.rb
 ```
