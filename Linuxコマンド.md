@@ -63,12 +63,11 @@ mkdir takeshi
 ```
 ここで`ls`コマンドを打ってみると...
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/7.jpg)
-takeshiディレクトリがありますね！これを実際のデスクトップで確認してみると...
+takeshiディレクトリがありますね！これを実際のデスクトップで確認してみると作成されていることが分かります。
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/8.jpg)
-ありました！！！<br>
+<br>
 
 今回は４つのコマンドしか使っていないのですが、まだまだ沢山あります。
 [Linuxコマンド一覧](http://www.k4.dion.ne.jp/~mms/unix/linux_com/index_gen.html)<br>
-Linxuコマンドを使ってPCのシャットダウンや、動画の圧縮なども可能です。<br><br>
-
-ぜひターミナル上でLinuxコマンドが使えるように慣れてください！
+Linxuコマンドを使ってPCのシャットダウンや、動画の圧縮なども可能です。<br>
+サービス開発においてはCUIで操作することが必須となってくるので、たくさんのコマンドを試してみて、慣れてください。
