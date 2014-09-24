@@ -1,5 +1,4 @@
-## createとは
-データを作成して保存をしたい場合、Createを用います。<br>
+## データの作成
 http://sensenote.herokuapp.com/notes/new<br>
 上記のベージのように新しいノートを作成したい場合、new・createアクションが必要となってきます。本講義ではこの新しくノートを作成するための実装を行います。<br>
 
