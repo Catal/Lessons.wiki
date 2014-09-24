@@ -2,7 +2,7 @@
 viはUNIXに標準で備わっているテキストエディタです。コマンドを覚えるのは大変ですが、これに慣れると素早く編集やテキスト作成などが可能となります。
 
 **項目内容**<br>
-1. [viの起動](www.google.com)<br>
+1. [viの起動](https://github.com/CatalEngineer03/Lessons/wiki/vi%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9#vi%E3%81%AE%E8%B5%B7%E5%8B%95)<br>
 2. [コマンドモード・入力モード](www.google.com)<br>
 ***
 
