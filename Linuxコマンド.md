@@ -65,4 +65,10 @@ mkdir takeshi
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/7.jpg)
 takeshiディレクトリがありますね！これを実際のデスクトップで確認してみると...
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/8.jpg)
-ありました！！！
+ありました！！！<br>
+
+今回は４つのコマンドしか使っていないのですが、まだまだ沢山あります。
+[Linuxコマンド一覧](http://www.k4.dion.ne.jp/~mms/unix/linux_com/index_gen.html)
+Linxuコマンドを使ってPCのシャットダウンや、動画の圧縮なども可能です。<br>
+
+ぜひターミナル上でLinuxコマンドが使えるように慣れてください！
