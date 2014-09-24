@@ -35,7 +35,7 @@ rails new アプリケーション名
 rails generate model Note title:string body:string date:datetime
 ```
 ```ruby
-出力結果
+/*出力結果*/
 invoke  active_record
 create  db/migrate/20140910150134_create_notes.rb
 create  app/models/note.rb
@@ -71,6 +71,7 @@ rails generate model 名前 [カラム名:型]
 rails generate controller Notes
 ```
 ```ruby
+/*出力結果*/
 create  app/controllers/notes_controller.rb
 invoke  erb
 create  app/views/notes
