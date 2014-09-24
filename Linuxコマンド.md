@@ -39,7 +39,7 @@ ls
 ```
 cd Desktop
 ```
-と入力することでデスクトップのディレクトリに移動できました！また`ls`とコマンドを打つとこのディレクトリの中の情報を表示してくれます。
+と入力することでデスクトップのディレクトリに移動できました！また`ls`とコマンドを打つとこのディレクトリの中の情報を表示してくれます。中にはHomework, Memories, Moviesという名のディレクトリとhello.textという名のテキストファイルがあります！ 
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/4.png)
 これはデスクトップのディレクトリなので、実際のデスクトップの画面を見てみると...
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/5.png)
@@ -51,3 +51,18 @@ cd Desktop
 ```
 mkdir ディレクトリ名
 ```
+それではターミナル上で自分の名前のディレクトリを作成してみましょう！デスクトップ上に作成したいので、デスクトップのディレクトリに移動しているか確認しましょう。確認方法は`pwd`コマンドでできます。
+```
+pwd
+```
+ちゃんとDesktopディレクトリにいる事が確認できました！もしそのディレクトリにいない場合は`cd`を用いて移動してください。
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/6.png)
+それではディレクトリを作成しましょう！
+```
+mkdir takeshi
+```
+ここで`ls`コマンドを打ってみると...
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/7.png)
+takeshiディレクトリがありますね！これを実際のデスクトップで確認してみると...
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/8.png)
+ありました！！！
