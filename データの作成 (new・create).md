@@ -11,7 +11,7 @@ http://sensenote.herokuapp.com/notes/new<br>
 cd catalengineer2014
 ```
 ### newアクションの実装
-コントローラによって「新しくノートを作るよ！」と宣言します。`vim`で`notes_controller.rb`を開き、以下のコードを入力してください。
+newアクションによって新しくノートを作成するための宣言、またフォームを作る事ができます。まずは、コントローラによって「新しくノートを作るよ！」と宣言します。`vim`で`notes_controller.rb`を開き、以下のコードを入力してください。
 ```
 vim app/controller/notes_controller.rb
 ```
