@@ -16,5 +16,5 @@ vi ファイル名
 vi takeshi.txt
 ```
 新しいファイルが開きました！
-
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/9.jpg)
 ### コマンドモード・入力モード
