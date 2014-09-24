@@ -17,3 +17,5 @@
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/homework_hobby_txt.jpg)
 **hobby_copy.txt**
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/homework_hobby_copy_txt.jpg)
+**AboutMe・AboutMe_copyディレクトリ**
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/homework_directory.jpg)
