@@ -16,6 +16,8 @@
 11. hello.txtに20回"Hello World"と入力する(viコマンドを用いてコピー)
 12. hello.txtを保存する
 
+*Linuxコマンド一覧、viコマンド一覧を参考にしてください。
+
 **hobby.txt**
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/homework_hobby_txt.jpg)
 **hobby_copy.txt**
