@@ -37,5 +37,5 @@ rake db:migrate
    -> 0.0009s
 == 20140924101202 CreateProfiles: migrated (0.0009s) ==========================
 ```
-![https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/rake_db_migrate.jpg](実行結果)
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/rake_db_migrate.jpg)
 
