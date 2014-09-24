@@ -15,8 +15,27 @@ SenseNoteにはグループでノートを共有する機能とユーザのプ�
 | Profile   | name (文字列) | avatar (文字列) |
 
 
-* rake db:migrate<br>
+**マイグレーションファイルの実行**
+モデル作成の際にマイグレーションファイルがdb/migrate/内に作成されます。これらのマイグレーションファイルを実行することによって、データベースが作成されるのです。以下のコマンドを入力してください。
+```
+rake db:migrate
+```
+```
+/*実行結果*/
+== 20140910150134 CreateNotes: migrating ======================================
+-- create_table(:notes)
+   -> 0.0018s
+== 20140910150134 CreateNotes: migrated (0.0019s) =============================
 
+== 20140924101152 CreateGroups: migrating =====================================
+-- create_table(:groups)
+   -> 0.0009s
+== 20140924101152 CreateGroups: migrated (0.0010s) ============================
 
+== 20140924101202 CreateProfiles: migrating ===================================
+-- create_table(:profiles)
+   -> 0.0009s
+== 20140924101202 CreateProfiles: migrated (0.0009s) ==========================
+```
 
 
