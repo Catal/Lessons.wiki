@@ -3,7 +3,7 @@ viはUNIXに標準で備わっているテキストエディタです。コマ�
 
 **項目内容**<br>
 1. [viの起動](https://github.com/CatalEngineer03/Lessons/wiki/vi%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9#vi%E3%81%AE%E8%B5%B7%E5%8B%95)<br>
-2. [コマンドモード・入力モード](www.google.com)<br>
+2. [コマンドモード・入力モード](https://github.com/CatalEngineer03/Lessons/wiki/vi%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9#%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%83%A2%E3%83%BC%E3%83%89%E5%85%A5%E5%8A%9B%E3%83%A2%E3%83%BC%E3%83%89)<br>
 ***
 
 ### viの起動
