@@ -12,3 +12,5 @@
 7. hobby_copy.txtを保存する
 8. AboutMeディレクトリをAboutMe_copyディレクトリとしてコピーする
 9. AboutMeディレクトリを削除する
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/homework_hobby_txt.jpg)
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/homework_hobby_copy_txt.jpg)
