@@ -19,9 +19,9 @@
 ## ディレクトリに移動してみよう！
 **ディレクトリの移動とは？**<br>
 例えば下記の図において、ゼミ資料のディレクトリの中を見たいとします！
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/1.png)
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/1.jpg)
 この時にはこのフォルダのアイコンをダブルクリックすれば中身が見えますよね！
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/2.png)
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/2.jpg)
 これをダブルクリックではなく、Linuxコマンドを用いて行います^ ^<br><br>
 **Linuxコマンドを使う**<br>
 ディレクトリに移動するためには`cd`コマンドを用います。
@@ -34,15 +34,15 @@ cd ディレクトリ名
 ls
 ```
 とコマンドを入力してください。一人一人の結果は違うはずですが、下記のようにディレクトリやフォルダが沢山表示されます。
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/3.png)
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/3.jpg)
 Desktopのディレクトリが見えますね！それではデスクトップのディレクトリに移動してみましょう。
 ```
 cd Desktop
 ```
 と入力することでデスクトップのディレクトリに移動できました！また`ls`とコマンドを打つとこのディレクトリの中の情報を表示してくれます。中にはHomework, Memories, Moviesという名のディレクトリとhello.textという名のテキストファイルがあります！ 
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/4.png)
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/4.jpg)
 これはデスクトップのディレクトリなので、実際のデスクトップの画面を見てみると...
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/5.png)
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/5.jpg)
 同じディレクトリやファイルが表示されていますね^ ^　理解できましたでしょうか？今までマウスを使って行っていた事をLinuxコマンドを用いて操作しているのです！
 
 ## ディレクトリを作成してみよう！
@@ -56,13 +56,13 @@ mkdir ディレクトリ名
 pwd
 ```
 ちゃんとDesktopディレクトリにいる事が確認できました！もしそのディレクトリにいない場合は`cd`を用いて移動してください。
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/6.png)
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/6.jpg)
 それではディレクトリを作成しましょう！
 ```
 mkdir takeshi
 ```
 ここで`ls`コマンドを打ってみると...
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/7.png)
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/7.jpg)
 takeshiディレクトリがありますね！これを実際のデスクトップで確認してみると...
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/8.png)
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/8.jpg)
 ありました！！！
