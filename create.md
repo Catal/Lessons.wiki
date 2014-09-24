@@ -18,7 +18,7 @@ vim app/controller/notes_controller.rb
 /*notes_controller内に以下を記述*/
 class NotesController < ApplicationController
   def new
-　  @note = Note.new
+    @note = Note.new
   end
 
   def create
