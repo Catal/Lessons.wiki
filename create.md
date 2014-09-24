@@ -11,13 +11,10 @@ http://sensenote.herokuapp.com/notes/new<br>
 ```
 cd catalengineer2014
 ```
-コントローラによって「新しくノートを作るよ！」と宣言します。以下のコードを入力してください。
+コントローラによって「新しくノートを作るよ！」と宣言します。`vim`で`notes_controller.rb`を開き、以下のコードを入力してください。
 ```
 vim app/controller/notes_controller.rb
 ```
-
-`notes_controller.rb`内に以下を記述してください。
-
 ```ruby
 class NotesController < ApplicationController
   def new
