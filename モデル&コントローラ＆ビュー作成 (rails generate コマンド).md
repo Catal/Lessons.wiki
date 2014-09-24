@@ -32,6 +32,7 @@ rails new アプリケーション名
 まずSenseNoteの醍醐味である、ノートを作成したいですね！その場合にはこのノートのタイトル(title)、入力内容(body)、日付(date)、が必要になってきます。というわけで、Noteという名前のモデルを作成します。<br>
 ターミナルで以下のコードを入力してください。
 ```ruby
+cd アプリケーション名
 rails generate model Note title:string body:string date:datetime
 ```
 ```ruby
