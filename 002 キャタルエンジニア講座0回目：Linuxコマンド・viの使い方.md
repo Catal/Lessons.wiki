@@ -3,3 +3,12 @@
 * [viの使い方](https://github.com/CatalEngineer03/Lessons/wiki/vi%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)<br>
 
 ### 課題
+1. デスクトップ上にAboutMeディレクトリを作成
+2. そのディレクトリの中にhobby.txtを作成
+3. hobby.txt内に自分の趣味を記載する ex. My hobby is to play golf.
+4. hobby.txtを保存する
+5. hobby.txtをhobby_copy.txtとしてコピーする
+6. hobby_copy.txtを編集して This is a copy. と追記する
+7. hobby_copy.txtを保存する
+8. AboutMeディレクトリをAboutMe_copyディレクトリとしてコピーする
+9. AboutMeディレクトリを削除する
