@@ -68,7 +68,7 @@ takeshiディレクトリがありますね！これを実際のデスクトッ�
 ありました！！！<br>
 
 今回は４つのコマンドしか使っていないのですが、まだまだ沢山あります。
-[Linuxコマンド一覧](http://www.k4.dion.ne.jp/~mms/unix/linux_com/index_gen.html)
-Linxuコマンドを使ってPCのシャットダウンや、動画の圧縮なども可能です。<br>
+[Linuxコマンド一覧](http://www.k4.dion.ne.jp/~mms/unix/linux_com/index_gen.html)<br>
+Linxuコマンドを使ってPCのシャットダウンや、動画の圧縮なども可能です。<br><br>
 
 ぜひターミナル上でLinuxコマンドが使えるように慣れてください！
