@@ -3,6 +3,7 @@
 * [viの使い方](https://github.com/CatalEngineer03/Lessons/wiki/vi%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)<br>
 
 ### 課題
+```
 1. デスクトップ上にAboutMeディレクトリを作成
 2. そのディレクトリの中にhobby.txtを作成
 3. hobby.txt内に自分の趣味を記載する ex. My hobby is to play golf.
@@ -15,6 +16,7 @@
 10. デスクトップ上にhello.txtを作成する
 11. hello.txtに20回"Hello World"と入力する(viコマンドを用いてコピー)
 12. hello.txtを保存する
+```
 
 *Linuxコマンド一覧、viコマンド一覧を参考にしてください。
 
