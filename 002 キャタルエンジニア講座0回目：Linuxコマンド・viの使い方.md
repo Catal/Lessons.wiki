@@ -12,6 +12,9 @@
 7. hobby_copy.txtを保存する
 8. AboutMeディレクトリをAboutMe_copyディレクトリとしてコピーする
 9. AboutMeディレクトリを削除する
+10. デスクトップ上にhello.txtを作成する
+11. hello.txtに20回"Hello World"と入力する(viコマンドを用いてコピー)
+12. hello.txtを保存する
 
 **hobby.txt**
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/homework_hobby_txt.jpg)
@@ -19,3 +22,5 @@
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/homework_hobby_copy_txt.jpg)
 **AboutMe・AboutMe_copyディレクトリ**
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/homework_directory.jpg)
+**hello.txt**
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/homework_hello_txt.jpg)
