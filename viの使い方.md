@@ -18,3 +18,6 @@ vi takeshi.txt
 新しいファイルが開きました！
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/9.jpg)
 ### コマンドモード・入力モード
+viにはコマンドモードと入力モードがあります。<br>
+**コマンドモード: **ファイル上で移動などの処理ができる <br> 
+**入力モード: **  文字を入力することができる <br>
