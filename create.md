@@ -1,14 +1,12 @@
 ## createとは
-データを作成して保存をしたい場合、Createアクションを用います。<br>
+データを作成して保存をしたい場合、Createを用います。<br>
 http://sensenote.herokuapp.com/notes/new<br>
 上記のベージのように新しいノートを作成したい場合、Createアクションが必要となってきます。本講義ではこの新しくノートを作成するための実装を行います。<br>
 
 **項目内容**<br>
 1. newアクションの実装<br>
 2. createアクションの実装<br>
-
 ***
-
 
 コントローラによって「新しくノートを作るよ！」と宣言します。<br>
 それではターミナルを開いてrailsプロジェクトのcatalengineer2014ディレクトリに移動しましょう。
@@ -24,18 +22,5 @@ vim app/controller/notes_controller.rb
 class NotesController < ApplicationController
   def new
     @note = Note.new
-  end
-
-  def create
-    @note = Note.new(note_params)
-    respond_to do |format|
-      if @note.save
-        format.html { redirect_to @note, notice: 'ノートが作成されました。' }
-        format.json { render :show, status: :created, location: @note }
-      else
-        format.html { render :new }
-        format.json { render json: @note.errors, status: :unprocessable_entity }
-      end
-    end
   end
 ```
