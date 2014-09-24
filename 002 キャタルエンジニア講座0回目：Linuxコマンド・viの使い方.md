@@ -23,4 +23,4 @@
 **AboutMe・AboutMe_copyディレクトリ**
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/homework_directory.jpg)
 **hello.txt**
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/homework_hello_txt.jpg)
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/homework_hellotxt.jpg)
