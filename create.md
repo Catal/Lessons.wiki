@@ -7,7 +7,7 @@ http://sensenote.herokuapp.com/notes/new<br>
 1. newアクションの実装<br>
 2. createアクションの実装<br>
 ***
-まずはターミナルを開いてrailsプロジェクトのcatalengineer2014ディレクトリに移動しましょう。
+まずはターミナルを開いてrailsプロジェクトの`catalengineer2014`ディレクトリに移動しましょう。
 ```
 cd catalengineer2014
 ```
