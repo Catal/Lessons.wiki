@@ -15,7 +15,9 @@ cd catalengineer2014
 ```
 vim app/controller/notes_controller.rb
 ``
+
 `notes_controller.rb`内に以下を記述してください。
+
 ```ruby
 class NotesController < ApplicationController
   def new
