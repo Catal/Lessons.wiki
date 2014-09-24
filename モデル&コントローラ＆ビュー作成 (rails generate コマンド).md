@@ -29,7 +29,9 @@ rails new アプリケーション名
 ## モデル作成
 では早速モデルを作成してみましょう。<br>
 今回は全てを理解することがとても難しいと思うので、コマンドを打って出力された結果が正しければひとまずOK!です。<br>
-まずSenseNoteの醍醐味である、ノートを作成したいですね！その場合にはこのノートのタイトル(title)、入力内容(body)、日付(date)、が必要になってきます。というわけで、Noteという名前のモデルを作成します。<br>
+まずSenseNoteの醍醐味である、ノートを作成したいですね！
+[ノートの新規作成](http://sensenote.herokuapp.com/notes/new)
+このページを作る場合にはこのノートのタイトル(title)、入力内容(body)、日付(date)、が必要になってきます。というわけで、Noteという名前のモデルを作成します。<br>
 `cd catalengineer2014`によりディレクトリに移動して、ターミナルで以下のコードを入力してください。
 ```ruby
 rails generate model Note title:string body:string date:datetime
