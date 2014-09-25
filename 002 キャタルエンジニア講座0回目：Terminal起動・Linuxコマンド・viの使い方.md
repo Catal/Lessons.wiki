@@ -6,16 +6,15 @@
 ### 講座課題
 ＊この課題では[ここ](https://github.com/CatalEngineer03/Lessons/wiki/git%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A)でインストールしたgithub for macを使います＊<br>
 
-まず[課題提出用ページ](https://github.com/CatalEngineer03/catalengineer2014_homework)に飛びます
+まず[課題提出用ページ](https://github.com/CatalEngineer03/catalengineer2014_homework)に飛びます。<br>
 そこで
 ![Clone Repo](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-0/images/clone-howto.jpg)
-の赤枠をクリックして課題提出用の環境を整えます
+の赤枠をクリックして課題提出用のフォルダをデスクトップにとってきます。保存先をデスクトップにしてください。<br>
 
-ターミナルを起動し、デスクトップにある課題提出用のフォルダに移動します
+次にターミナルを起動し、デスクトップにある課題提出用のフォルダに移動します。
 ```
 cd ~/Desktop/catalengineer2014_homework
 ```
-<br>
 
 ここで以下の作業をしてください<br>
 
