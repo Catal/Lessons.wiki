@@ -27,7 +27,7 @@ $ vim example1.html
 ```
 $ open example1.html
 ```
-![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example1.png)<br>
+![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/lesson-1/images/javascript/example1.png)<br>
 
 >
 #### コード解説
@@ -89,7 +89,7 @@ $ vim example2.html
 ```
 $ open example2.html
 ```
-![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example2.png)<br>
+![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/lesson-1/images/javascript/example2.png)<br>
 計算結果が6となりましたか？このように非常に簡単に計算することが出来ます。<br>
 >
 ####難問チャレンジ
@@ -121,9 +121,9 @@ $ vim example3.html
 ```
 $ open example3.html
 ```
-![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example3-A.png)|
-![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example3-B.png)
-![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example3-answer.png)
+![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/lesson-1/images/javascript/example3-A.png)|
+![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/lesson-1/images/javascript/example3-B.png)
+![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/lesson-1/images/javascript/example3-answer.png)
 >
 #### コード解説
 `prompt("説明","初期値");`<br>
@@ -200,7 +200,7 @@ $ vim example4.html
 ```
 $ open example4.html
 ```
-![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example4.png)
+![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/lesson-1/images/javascript/example4.png)
 >
 ###コード解説
 `var height = [165, 178, 174, 170, 160];` <br>
@@ -259,7 +259,7 @@ $ vim example5.html
 ```
 $ open example5.html
 ```
-![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example5.png)
+![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/lesson-1/images/javascript/example5.png)
 >
 ###チャレンジ
 1000回"こんにちは"と表示されるようにする
@@ -343,8 +343,8 @@ $ vim example6.html
 ```
 $ open example6.html
 ```
-![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example6-prompt.png)
-![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/javascript/example6-answer.png)
+![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/lesson-1/images/javascript/example6-prompt.png)
+![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/lesson-1/images/javascript/example6-answer.png)
 >
 ###コード解説
 `number = prompt("数字を入力してください","");`<br>
