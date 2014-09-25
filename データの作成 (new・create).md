@@ -23,11 +23,34 @@ class NotesController < ApplicationController
   end
 end
 ```
->##コード解説<br>
+>### コード解説<br>
 新しいアクションを作成する時には以下のように入力します。
 ```
 def アクション名
   処理
 end
 ```
+また下記のように記述することによって、モデルオブジェクトを生成する事ができます。つまり、「新しいモデル(ノート)を作るよん！」ってことです。この任意の変数はビューでフォームを作る時に使います。
+```
+任意の変数 = モデル名.new
+```
 
+ではこの変数を用いてビューでフォームを作りましょう！<br>
+`vim`で`new.html.erb`を新規作成し、以下のコードを入力してください。
+>コントローラのアクション名とビューのファイル名は連携しています。これもRailsの規則の一つです。ビューのファイル名はアクション名.html.erbにしましょう。
+```
+vim app/views/notes/new.html.erb
+```
+```
+<%= form_for(@note) do |f| %>
+  <h3><%= f.label :date %></h3>
+  <%= f.date_field :date %>
+
+  <h3><%= f.label :title %></h3>
+  <%= f.text_field :title, class: "form-control"%>
+
+  <h3><%= f.label :body %></h3>
+  <%= f.text_area:body %>
+<% end %>
+
+```
