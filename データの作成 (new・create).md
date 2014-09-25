@@ -38,10 +38,11 @@ end
 ではこの変数を用いてビューでフォームを作りましょう！<br>
 `vim`で`new.html.erb`を新規作成し、以下のコードを入力してください。
 >コントローラのアクション名とビューのファイル名は連携しています。これもRailsの規則の一つです。ビューのファイル名はアクション名.html.erbにしましょう。
+
 ```
 vim app/views/notes/new.html.erb
 ```
-```
+```ruby
 <%= form_for(@note) do |f| %>
   <h3><%= f.label :date %></h3>
   <%= f.date_field :date %>
