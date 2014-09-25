@@ -47,4 +47,12 @@ cd ~/Desktop/catalengineer2014_homework
 **hello.txt**
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/homework_hellotxt.jpg)
 
-以上の作業が終わったら、次は課題の提出作業になります。<br>
+以上の作業が終わったら、次は課題の提出作業になります。<br><br>
+
+github for macを見ると
+![initial commit](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-0/images/gitformac_initial.png)
+となっていると思います。<br>
+このウィンドウの中の、Summaryと書かれているところにfirst commitと書き、commitボタンをクリックしてください。<br>
+![committed](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-0/images/gitformac_committed.png)
+このようになるかと思います。ここで下の方のUnsynced Commitsと書かれている箇所のSyncボタンをクリックしてください。<br>
+これで課題提出が完了です。お疲れ様でした！
