@@ -16,7 +16,7 @@ newアクションによって新しくノートを作成するための宣言�
 ```
 vim app/controller/notes_controller.rb
 ```
-```ruby
+```Ruby
 class NotesController < ApplicationController
   def new
     @note = Note.new
@@ -42,7 +42,7 @@ end
 ```
 vim app/views/notes/new.html.erb
 ```
-```ruby
+```Ruby
 <%= form_for(@note) do |f| %>
   <h3><%= f.label :date %></h3>
   <%= f.date_field :date %>
@@ -53,5 +53,4 @@ vim app/views/notes/new.html.erb
   <h3><%= f.label :body %></h3>
   <%= f.text_area:body %>
 <% end %>
-
 ```
