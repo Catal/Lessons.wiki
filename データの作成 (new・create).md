@@ -23,10 +23,11 @@ class NotesController < ApplicationController
   end
 end
 ```
->コード解説
+>##コード解説<br>
 新しいアクションを作成する時には以下のように入力します。
-```ruby
+```
 def アクション名
   処理
 end
 ```
+
