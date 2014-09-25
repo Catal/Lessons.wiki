@@ -31,7 +31,7 @@ vim index.html
 open index.html
 ```
 とターミナルに打ち込み、実際にブラウザでhtmlファイルを開いてみましょう。
-![Hello World](https://github.com/CatalEngineer03/Lessons/raw/master/images/html/HTMLHelloWorld.png)
+![Hello World](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-1/images/html/HTMLHelloWorld.png)
 のような画面になっているかと思います。<br>
 それではこのコードがどのような意味をもっているのか、パーツごとに見てみましょう。
 ***
