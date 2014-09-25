@@ -2,7 +2,7 @@
 Red Hat Enterprise Linux　CentOS　　　　 Fedora Core　　　MIRACLE LINUX<br>
 Momonga Linux　　　　　SUSE LINUX　　 Turbolinux　　　Vine Linux<br>
 Debian GNU/Linux　 　　  Ubuntu　　　　 Plamo Linux<br>
-![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/images/VM_setup/linux.png)<br>
+![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/VM_setup/linux.png)<br>
 ***
 ### Linuxセットアップ
 開発を行うためにはプログラミングができる環境が必要です。Windowsでもプログラミングができるのですが、やや面倒臭いので今回はLinuxを仮想プラットフォームとして使ってみましょう！今回立ち上げるのはUbuntuです。<br>
