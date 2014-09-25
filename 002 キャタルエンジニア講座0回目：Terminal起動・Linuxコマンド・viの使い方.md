@@ -1,4 +1,5 @@
 ### 自宅学習
+* [作業環境設定](https://github.com/CatalEngineer03/Lessons/wiki/%E4%BD%9C%E6%A5%AD%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A)
 * [ターミナル起動方法紹介動画](http://youtu.be/GEp3pJa6Pr0)<br>
 * [Linuxコマンド](https://github.com/CatalEngineer03/Lessons/wiki/Linux%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)<br>
 * [viの使い方](https://github.com/CatalEngineer03/Lessons/wiki/vi%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)<br>
