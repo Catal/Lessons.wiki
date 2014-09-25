@@ -56,9 +56,56 @@ vim app/views/notes/new.html.erb
 ```
 
 >### コード解説<br>
-コントローラで作成した変数@noteを用いて新しく入力フォームを作成するためには以下のように記述します。
-```css
+コントローラで作成したモデルオブジェクト(@note)を用いて新しく入力フォームを作成するためには以下のように記述します。
+```
 <%= form_for(モデルオブジェクト) do |f| %>
  ...
 <% end %>
 ```
+次にNoteモデル内の各々のカラム(date,title,body)のラベルと入力フィールドを入力しています。
+```
+<%= f.入力フィールド :カラム名 %>
+```
+入力フィールドには以下があります。
+| 入力フィールド | 内容 |
+|:-------------:|:---:|
+
+
+
+フォームを生成(form_for/form_tag)
+チェックボックス(check_box)
+ラジオボックス(radio_button)
+テキストエリア(text_area)
+パスワード入力ボックス(password_field)
+隠しフィールド(hidden_field)
+ラベル(label)
+テキストボックス(text_field)
+ファイル選択ボックス(file_field)
+選択ボックス(select)
+配列・ハッシュから選択肢を生成(options_for_select)
+配列・ハッシュから作成した選択肢をグループ化(grouped_options_for_select)
+グループ分けされた選択肢を生成(option_groups_from_collection_for_select)
+データベースから動的に選択肢を生成(options_from_collection_for_select)
+データベースの情報を元に選択しを生成(collection_select)
+選択ボックスをグループ化(grouped_collection_select)
+メールアドレス入力ボックス(email_field)
+数値入力ボックス(number_field)
+範囲選択バー(range_field)
+検索ボックス(search_field)
+電話番号入力ボックス(telephone_field)
+URL入力ボックス(url_field)
+サブミットボタン(submit)
+日時選択ボックス(datetime_select)
+モデルを固定してフォームを生成(fields_for)
+フォームの要素をグループ化(field_set_tag)
+ボタンを生成(button)
+画像サブミットボタン(image_submit_tag)
+色の入力欄(color_field)
+日付の入力欄(date_field)
+日時の入力欄(datetime_field)
+ローカル日時の入力欄(datetime_local_field)
+月の入力欄(month_field)
+時間の入力欄(time_field)
+週の入力欄(week_field)
+日付選択ボックス(date_select)
+時間選択ボックス(time_select)
