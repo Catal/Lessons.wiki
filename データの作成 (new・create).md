@@ -54,3 +54,11 @@ vim app/views/notes/new.html.erb
   <%= f.text_area:body %>
 <% end %>
 ```
+
+>### コード解説<br>
+コントローラで作成した変数@noteを用いて新しく入力フォームを作成するためには以下のように記述します。
+```css
+<%= form_for(モデルオブジェクト) do |f| %>
+ ...
+<% end %>
+```
