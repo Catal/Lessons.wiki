@@ -129,5 +129,9 @@ class NotesController < ApplicationController
     end
   end
 
+  def note_params
+    params.require(:note).permit(:title, :body, :date)
+  end
+
 end
 ```
