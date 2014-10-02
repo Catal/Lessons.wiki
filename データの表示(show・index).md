@@ -152,3 +152,15 @@ vim app/views/notes/index.html.erb
 ```
 <%= link_to 'Show', note_path(note.id) %>
 ```
+`rake routes`の結果を見てみると...
+```
+   Prefix Verb   URI Pattern               Controller#Action
+    notes GET    /notes(.:format)          notes#index
+          POST   /notes(.:format)          notes#create
+ new_note GET    /notes/new(.:format)      notes#new
+edit_note GET    /notes/:id/edit(.:format) notes#edit
+   **note GET    /notes/:id(.:format)      notes#show**
+          PATCH  /notes/:id(.:format)      notes#update
+          PUT    /notes/:id(.:format)      notes#update
+          DELETE /notes/:id(.:format)      notes#destroy
+```
