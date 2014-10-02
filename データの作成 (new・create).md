@@ -118,11 +118,10 @@ class NotesController < ApplicationController
   /*以下を追加*/
   def create
     @note = Note.new(note_params)
-      if @note.save
-       redirect_to @note
-      else
-        render :new
-      end
+    if @note.save 
+      redirect_to @note
+    else
+      render :new
     end
   end
 
