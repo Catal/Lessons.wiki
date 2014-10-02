@@ -140,7 +140,7 @@ vim app/views/notes/index.html.erb
   </tbody>
 </table>
 
-<%= link_to '新規作成', new_note_path %>
+<%= link_to 'New', new_note_path %>
 ```
 
 >###コード解説
