@@ -27,7 +27,7 @@ class NotesController < ApplicationController
 end
 ```
 >### コード解説<br>
-データベースに保存されたものを検索するときには`find`を用います。そして`params[:id]`は渡されたidを示しています。データベースに保存する時には必ずidが入っており、そのidを指定することによってそのテーブルの内容を表示させることが出来るのです。つまり今@noteにはdate,title,そしてbodyが
+データベースに保存されたものを検索するときには`find`を用います。そして`params[:id]`は渡されたidを示しています。データベースに保存する時には必ずidが入っており、そのidを指定することによってそのテーブルの内容を表示させることが出来るのです。つまり今@noteにはdate,title,そしてbodyが格納されています。
 
 Notesテーブル
 
@@ -37,7 +37,7 @@ Notesテーブル
 | 2 | 2014/10/6 | 思い出 | 伊豆、超楽しかったー！ |
 | 3 | 2014/10/22 | 宿題 | やばい、終わらない |
 
-それではこれらを表示させるビューを作成しましょう。ターミナル上でshow.html.erbを作成して以下を記述してください。
+そんな@noteを表示させるビューを作成しましょう。ターミナル上でshow.html.erbを作成して以下を記述してください。
 ```
 vim app/views/notes/show.html.erb
 ```
@@ -52,5 +52,29 @@ vim app/views/notes/show.html.erb
 <%= @note.body.html_safe %>
 
 <br>
-<%= link_to 'Back', notes_path %>
 ```
+
+>コード解説
+以下のようにNoteモデルのカラム名を指定する事によって、各々のカラムの内容が表示されます。
+```
+<%= @note.カラム名 %>
+```
+@note.body.html_safeの`html_safe`はHTML特殊文字のエスケープを行わない場合に使います。詳細は[HTML特殊文字のエスケープ](http://www.rubylife.jp/rails/template/index7.html)
+
+それではRailsサーバーを起動しましょう！
+```
+rails s
+```
+その後にブラウザを開いて以下のURLを入力してください。
+```
+http://0.0.0.0:3000/notes/new
+```
+適当に各項目を入力して`作成`ボタンを押すと...
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/insert.jpg)
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/show_html_erb.jpg)
+表示されましたね！これは正しくデータベースに保存され、その内容が表示できたということです。<br>
+ちなみにURLを見てみると、
+````
+http://0.0.0.0:3000/notes/1
+```
+と書いてありますね。この`1`がidです！
