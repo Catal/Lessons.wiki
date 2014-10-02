@@ -104,3 +104,30 @@ http://0.0.0.0:3000/notes/new
 
 ### createアクションの実装
 上記のフォームで`作成`を押すと、createアクションがない！と怒られてしまいますね。これはフォームに記述した内容をデータベースに保存する(create)アクションを作成してないからです。
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/new_error.jpg)
+それではcreate アクションを作成しましょう。`vim`で`notes_controller.rb`を開き、以下のコードを入力してください。
+```
+vim app/controller/notes_controller.rb
+```
+```Ruby
+class NotesController < ApplicationController
+  def new
+    @note = Note.new
+  end
+
+  /*以下を追加*/
+  def create
+    @note = Note.new(note_params)
+    respond_to do |format|
+      if @note.save
+        format.html { redirect_to @note, notice: 'ノートが作成されました。' }
+        format.json { render :show, status: :created, location: @note }
+      else
+        format.html { render :new }
+        format.json { render json: @note.errors, status: :unprocessable_entity }
+      end
+    end
+  end
+
+end
+```
