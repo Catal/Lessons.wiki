@@ -133,14 +133,34 @@ class NotesController < ApplicationController
 end
 ```
 >### コード解説<br>
+createアクションによりデータベースに保存する場合にはstrong_parameterを設定しなければなりません。strong_parametersとは簡単に言えば、"このモデル(note)のこれらのカラム(title, body, date)はデータベースに保存してください！"というような命令です。
 ```
 def create
   @note = Note.new(note_params)
   ...
 end
-
+>
+/*Strong Parameterの設定*/
 def note_params
   params.require(:note).permit(:title, :body, :date)
 end
 ```
-createアクションによりデータベースに保存する場合にはstrong_parameterを設定しなければなりません。strong_parametersとは簡単に言えば、"このモデル(note)のこれらのカラム(title, body, date)はデータベースに保存してください！"というような命令です。
+@noteの保存が成功したら入力内容を表示する、保存に失敗したらnewアクションのフォームを表示するというコードを書いています。
+```
+def create
+ ...
+ if @note.save
+   redirect_to @note
+ else
+   render :new
+ end
+end
+```
+
+それではRailsサーバーを起動して確認してみましょう！
+```
+rails s
+```
+```
+http://0.0.0.0:3000/notes/new
+```
