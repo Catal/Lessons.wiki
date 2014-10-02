@@ -5,7 +5,7 @@ Ruby on Railsとは、Webアプリケーションプラットフォームです�
 Ruby on Railsをマスターすればこのようなサービスを自分で作れるようになるので、まずは自分のパソコンで使えるようにセッティングを行ってみましょう！
 
 * [Macユーザ](https://github.com/CatalEngineer03/Lessons/wiki/Ruby-on-Rails%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89#mac%E3%83%A6%E3%83%BC%E3%82%B6)<br>
-* [Windowsユーザ]()<br>
+* [Windowsユーザ](https://github.com/CatalEngineer03/Lessons/wiki/Ruby-on-Rails%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89#windows%E3%83%A6%E3%83%BC%E3%82%B6)<br>
 
 ***
 
