@@ -157,3 +157,17 @@ vim app/views/notes/index.html.erb
   note GET    /notes/:id(.:format)      notes#show
 ```
 とのルーティングとなっているので、左の`パス名_path`でリンクを貼る事が出来ます。showは`id`を必要としているので、`note_path(note.id)`のように`id`も入れます。
+
+それではRailsサーバーを起動しましょう！
+```
+rails s
+```
+その後にブラウザを開いて以下のURLを入力してください。
+```
+http://0.0.0.0:3000/notes
+```
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/index_html.jpg)
+一覧表示が表として表示できましたね！<br><br>
+
+
+お疲れ様です！
