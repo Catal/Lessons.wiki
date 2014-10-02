@@ -45,13 +45,17 @@ vim app/views/notes/new.html.erb
 ```css
 <%= form_for(@note) do |f| %>
   <h3><%= f.label :date %></h3>
+  <%# DateTime.now.strftime('%Y-%m-%d') %>
   <%= f.date_field :date %>
 
   <h3><%= f.label :title %></h3>
   <%= f.text_field :title, class: "form-control"%>
 
   <h3><%= f.label :body %></h3>
-  <%= f.text_area:body %>
+  <%= f.text_area :body %>
+
+  <br>
+  <%= f.submit "作成" %>
 <% end %>
 ```
 
@@ -79,3 +83,9 @@ vim app/views/notes/new.html.erb
 | label | ラベル |日時選択ボックス | datetime_select |
 | text_field | テキストボックス | date_select | 日付選択ボックス |
 | file_field | ファイル選択ボックス | time_select | 時間選択ボックス |
+
+>
+```
+<%= f.submit "作成" %>
+```
+これによって新しいボタンを作成し、ノートを登録することができるようになります。
