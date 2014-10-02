@@ -113,7 +113,7 @@ end
 ```
 vim app/views/notes/index.html.erb
 ```
-```
+```css
 <h3>Listing Notes</h3>
 
 <table>
