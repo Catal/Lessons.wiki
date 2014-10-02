@@ -98,13 +98,9 @@ Welcome aboard You’re riding Ruby on Rails!というページが表示がさ�
 ***
 
 #Windowsユーザ
-##Ruby on Railsをインストールする
-###インストール
-ターミナルで
-```
-$ gem install rails
-```
-と入力してRuby on Railsをインストールしてください。
+下記のリンクに従って環境設定を行ってください。
+[Ubuntu 14.04 LTS にRails4をインストールする](http://qiita.com/saito400/items/c7e83db54f2fdc9d145a)
+
 ###動作確認
 ターミナルで
 ```
