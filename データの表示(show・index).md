@@ -74,7 +74,7 @@ http://0.0.0.0:3000/notes/new
 ```
 適当に各項目を入力して`作成`ボタンを押すと...
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/insert.jpg)
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/show_html_erb.png)
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/show_html.jpg)
 表示されましたね！これは正しくデータベースに保存され、その内容が表示できたということです。<br>
 ちなみにURLを見てみると、
 ````
