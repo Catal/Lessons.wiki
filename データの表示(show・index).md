@@ -1,8 +1,8 @@
 ## データの表示とは？
 データの表示には２通りあります。今まで作成したデータを全て表示する(index), または1つずつ表示していく(show)。今回は以下のページのようなものを作成して行きます。
 
-(show) http://sensenote.herokuapp.com/notes/5<br>
-(index) http://sensenote.herokuapp.com/notes
+http://sensenote.herokuapp.com/notes/5<br>(show)
+http://sensenote.herokuapp.com/notes(index)
 
 **項目内容**<br>
 1. [showアクションの実装]()<br>
