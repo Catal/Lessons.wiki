@@ -5,7 +5,7 @@
 4. [Linuxコマンド](https://github.com/CatalEngineer03/Lessons/wiki/Linux%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)<br>
 5. [viの使い方](https://github.com/CatalEngineer03/Lessons/wiki/vi%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)<br>
 6. [Ruby on Rails 環境設定](https://github.com/CatalEngineer03/Lessons/wiki/Ruby-on-Rails%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)<br>
-7. [git 環境設定](https://github.com/CatalEngineer03/Lessons/wiki/git%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A)<br>
+7. [git 環境設定](https://github.com/CatalEngineer03/Lessons/wiki/%E8%AA%B2%E9%A1%8C%E6%8F%90%E5%87%BA%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A)<br>
 
 ### 講座課題
 ＊この課題では[ここ](https://github.com/CatalEngineer03/Lessons/wiki/git%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A)でインストールしたgithub for macを使います＊<br>
