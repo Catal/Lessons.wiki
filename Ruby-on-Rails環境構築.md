@@ -4,6 +4,13 @@ Ruby on Railsとは、Webアプリケーションプラットフォームです�
 [こちら](http://pb-times.jp/P_529d87c5b28d6)のサイトに紹介してあるように、日本ではクックパッドやWantedlyなどといった有名なサービスがこのRuby on Railsを採用しています。<br><br>
 Ruby on Railsをマスターすればこのようなサービスを自分で作れるようになるので、まずは自分のパソコンで使えるようにセッティングを行ってみましょう！
 
+* [Macユーザ]()<br>
+* [Windowsユーザ]()<br>
+
+***
+
+
+#Macユーザ
 ## Rubyのバージョン確認
 ターミナルを開き<br>
 ```
@@ -67,6 +74,30 @@ $ rbenv rehash
 
 ***
 
+##Ruby on Railsをインストールする
+###インストール
+ターミナルで
+```
+$ gem install rails
+```
+と入力してRuby on Railsをインストールしてください。
+###動作確認
+ターミナルで
+```
+$ rails new myTestApp
+```
+と入力し、処理が終了するまで少し待ってください。終了したら、そのまま
+```
+$ cd myTestApp
+$ rails s
+```
+と入力してください。<br>
+この状態でブラウザを開き、`http://localhost:3000/`にアクセスしてください。<br>
+Welcome aboard You’re riding Ruby on Rails!というページが表示がされれば完了です。
+
+***
+
+#Windowsユーザ
 ##Ruby on Railsをインストールする
 ###インストール
 ターミナルで
