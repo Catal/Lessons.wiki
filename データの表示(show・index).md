@@ -153,10 +153,12 @@ vim app/views/notes/index.html.erb
 次にこれはなんぞやと思うかもしれませんが、これはリンク先を貼っているだけです。
 ```
 <%= link_to 'Show', note_path(note.id) %>
+<%= link_to 'New', new_note_path %>
 ```
 `rake routes`の結果を見てみると...
 ```
   note GET    /notes/:id(.:format)      notes#show
+  new_note GET    /notes/new(.:format)      notes#new
 ```
 とのルーティングとなっているので、左の`パス名_path`でリンクを貼る事が出来ます。showは`id`を必要としているので、`note_path(note.id)`のように`id`も入れます。
 
@@ -168,7 +170,7 @@ rails s
 ```
 http://0.0.0.0:3000/notes
 ```
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/index_html.jpg)
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/index-html.jpg)
 一覧表示が表として表示できましたね！<br><br>
 
 
