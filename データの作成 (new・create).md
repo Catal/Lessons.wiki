@@ -36,8 +36,6 @@ end
 ```
 
 ではこの変数を用いてビューでフォームを作りましょう！<br>
-フォームは以下のような感じになります。
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/new_html_erb.jpg)
 `vim`で`new.html.erb`を新規作成し、以下のコードを入力してください。
 >コントローラのアクション名とビューのファイル名は連携しています。これもRailsの規則の一つです。ビューのファイル名はアクション名.html.erbにしましょう。
 
@@ -91,3 +89,14 @@ vim app/views/notes/new.html.erb
 <%= f.submit "作成" %>
 ```
 これによって新しいボタンを作成し、ノートを登録することができるようになります。
+
+それではこのフォームを確認してみましょう！
+ターミナル上で以下のコードを入力し、Railsサーバーを起動しましょう。*catalengineer2014ディレクトリ内にいること
+```
+rails s
+```
+その後にブラウザを開いて以下のURLを入力してください。
+```
+http://0.0.0.0:3000/notes/new
+```
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/new_html_erb.jpg)
