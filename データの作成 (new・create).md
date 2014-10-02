@@ -43,6 +43,8 @@ end
 vim app/views/notes/new.html.erb
 ```
 ```css
+<h1>New Note</h1>
+
 <%= form_for(@note) do |f| %>
   <h3><%= f.label :date %></h3>
   <%# DateTime.now.strftime('%Y-%m-%d') %>
