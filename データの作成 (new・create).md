@@ -37,7 +37,7 @@ end
 
 ではこの変数を用いてビューでフォームを作りましょう！<br>
 フォームは以下のような感じになります。
-[](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/lesson-3/images/new_html_erb.jpg)
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/new_html_erb.jpg)
 `vim`で`new.html.erb`を新規作成し、以下のコードを入力してください。
 >コントローラのアクション名とビューのファイル名は連携しています。これもRailsの規則の一つです。ビューのファイル名はアクション名.html.erbにしましょう。
 
