@@ -14,7 +14,7 @@ cd ~/Desktop/catalengineer2014
 ```
 ### showアクションの実装
 showアクションによって１つのノートの詳細(入力した内容)が見れるようになります。
-`vim`で`notes_controller.rb`を開き、以下のコードを入力してください。
+`vim`で`notes_controller.rb`を開き、以下のコードを追加入力してください。
 ```
 vim app/controller/notes_controller.rb
 ```
@@ -27,3 +27,4 @@ class NotesController < ApplicationController
 end
 ```
 >### コード解説<br>
+データベースに保存されたものを検索するときには`find`を用います。そして`params[:id]`とはこのidのデータが欲しい！と示しています。データベースに保存する時には必ずidが入っています。これは以下の通りです。
