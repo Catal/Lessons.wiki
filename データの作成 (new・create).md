@@ -8,7 +8,7 @@ http://sensenote.herokuapp.com/notes/new<br>
 ***
 まずはターミナルを開いてrailsプロジェクトの`catalengineer2014`ディレクトリに移動しましょう。
 ```
-cd catalengineer2014
+cd ~/Desktop/catalengineer2014
 ```
 ### newアクションの実装
 newアクションによって新しくノートを作成するための宣言、またフォームを作る事ができます。まずは、コントローラによって「新しくノートを作るよ！」と宣言します。<br>
