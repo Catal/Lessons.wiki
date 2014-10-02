@@ -128,8 +128,10 @@ edit_note GET    /notes/:id/edit(.:format) notes#edit
           PUT    /notes/:id(.:format)      notes#update
           DELETE /notes/:id(.:format)      notes#destroy
 ```
+`routes.rb`に一行を加えるだけで全てのアクションのルーティングをおこなってくれます！便利ですね。<br>
+それでは再度`http://0.0.0.0:3000/notes/new`にアクセスしてみると....
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/new_html.jpg)
-
+フォームができました！
 
 ### createアクションの実装
 上記のフォームで`作成`を押すと、createアクションがない！と怒られてしまいますね。これはフォームに記述した内容をデータベースに保存する(create)アクションを作成してないからです。
