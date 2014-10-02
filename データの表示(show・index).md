@@ -1,0 +1,172 @@
+## データの作成とは？
+http://sensenote.herokuapp.com/notes/new<br>
+上記のベージのように新しいノートを作成したい場合、new・createアクションが必要となってきます。本講義ではこの新しくノートを作成するための実装を行います。<br>
+
+**項目内容**<br>
+1. [newアクションの実装](https://github.com/CatalEngineer03/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%9C%E6%88%90-(new%E3%83%BBcreate)#new%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A3%85)<br>
+2. [createアクションの実装](https://github.com/CatalEngineer03/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%9C%E6%88%90-(new%E3%83%BBcreate)#create%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A3%85)<br>
+***
+まずはターミナルを開いてrailsプロジェクトの`catalengineer2014`ディレクトリに移動しましょう。
+```
+cd ~/Desktop/catalengineer2014
+```
+### newアクションの実装
+newアクションによって新しくノートを作成するための宣言、またフォームを作る事ができます。まずは、コントローラによって「新しくノートを作るよ！」と宣言します。<br>
+`vim`で`notes_controller.rb`を開き、以下のコードを入力してください。
+```
+vim app/controller/notes_controller.rb
+```
+```Ruby
+class NotesController < ApplicationController
+  def new
+    @note = Note.new
+  end
+end
+```
+>### コード解説<br>
+新しいアクションを作成する時には以下のように入力します。
+```
+def アクション名
+  処理
+end
+```
+また下記のように記述することによって、モデルオブジェクトを生成する事ができます。つまり、「新しいモデル(ノート)を作るよん！」ってことです。この任意の変数はビューでフォームを作る時に使います。
+```
+任意の変数 = モデル名.new
+```
+
+ではこの変数を用いてビューでフォームを作りましょう！<br>
+`vim`で`new.html.erb`を新規作成し、以下のコードを入力してください。
+>コントローラのアクション名とビューのファイル名は連携しています。これもRailsの規則の一つです。ビューのファイル名はアクション名.html.erbにしましょう。
+
+```
+vim app/views/notes/new.html.erb
+```
+```css
+<%= form_for(@note) do |f| %>
+  <h3><%= f.label :date %></h3>
+  <%# DateTime.now.strftime('%Y-%m-%d') %>
+  <%= f.date_field :date %>
+
+  <h3><%= f.label :title %></h3>
+  <%= f.text_field :title, class: "form-control"%>
+
+  <h3><%= f.label :body %></h3>
+  <%= f.text_area :body %>
+
+  <br>
+  <%= f.submit "作成" %>
+<% end %>
+```
+
+>### コード解説<br>
+コントローラで作成したモデルオブジェクト(@note)を用いて新しく入力フォームを作成するためには以下のように記述します。
+```
+<%= form_for(モデルオブジェクト) do |f| %>
+ ...
+<% end %>
+```
+次にNoteモデル内の各々のカラム(date,title,body)のラベルと入力フィールドを入力しています。
+```
+<%= f.入力フィールド :カラム名 %>
+```
+
+入力フィールドには以下があります。<br>
+
+| 入力フィールド | 内容 | 入力フィールド | 内容 |
+|:--------------|:----|:--------------|:----|
+| check_box | チェックボックス | select | 選択ボックス |
+| radio_button | ラジオボックス | email_field | メールアドレス入力ボックス |
+| text_area | テキストエリア | number_field | 数値入力ボックス |
+| password_field | パスワード入力ボックス | telephone_field | 電話番号入力ボックス |
+| hidden_field | 隠しフィールド | URL入力ボックス | url_field |
+| label | ラベル |日時選択ボックス | datetime_select |
+| text_field | テキストボックス | date_select | 日付選択ボックス |
+| file_field | ファイル選択ボックス | time_select | 時間選択ボックス |
+
+>
+```
+<%= f.submit "作成" %>
+```
+これによって新しいボタンを作成し、ノートを登録することができるようになります。
+
+それではこのフォームを確認してみましょう！
+ターミナル上で以下のコードを入力し、Railsサーバーを起動しましょう。
+*catalengineer2014ディレクトリ内にいること
+```
+rails s
+```
+その後にブラウザを開いて以下のURLを入力してください。
+```
+http://0.0.0.0:3000/notes/new
+```
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/new_html_erb.jpg)
+
+### createアクションの実装
+上記のフォームで`作成`を押すと、createアクションがない！と怒られてしまいますね。これはフォームに記述した内容をデータベースに保存する(create)アクションを作成してないからです。
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/new_error.jpg)
+それではcreate アクションを作成しましょう。`vim`で`notes_controller.rb`を開き、以下のコードを入力してください。
+```
+vim app/controller/notes_controller.rb
+```
+```Ruby
+class NotesController < ApplicationController
+  def new
+    @note = Note.new
+  end
+
+  /*以下を追加*/
+  def create
+    @note = Note.new(note_params)
+    if @note.save 
+      redirect_to @note
+    else
+      render :new
+    end
+  end
+
+  def note_params
+    params.require(:note).permit(:title, :body, :date)
+  end
+
+end
+```
+>### コード解説<br>
+createアクションによりデータベースに保存する場合にはstrong_parameterを設定しなければなりません。strong_parametersとは簡単に言えば、"このモデル(note)のこれらのカラム(title, body, date)はデータベースに保存してください！"というような命令です。
+```
+def create
+  @note = Note.new(note_params)
+  ...
+end
+>
+/*Strong Parameterの設定*/
+def note_params
+  params.require(:note).permit(:title, :body, :date)
+end
+```
+@noteの保存が成功したら入力内容を表示する、保存に失敗したらnewアクションのフォームを表示するというコードを書いています。
+```
+def create
+ ...
+ if @note.save
+   redirect_to @note
+ else
+   render :new
+ end
+end
+```
+
+それではRailsサーバーを起動しましょう！
+```
+rails s
+```
+その後にブラウザを開いて以下のURLを入力してください。
+```
+http://0.0.0.0:3000/notes/new
+```
+適当に各項目を入力して`作成`ボタンを押すと...
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/insert.jpg)
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/create_error.jpg)
+エラーが出ましたね！showアクションがないと怒られました。でもこれはオッケーです。先ほどcreateアクションを作成した時に、保存に成功したら入力内容を表示するとコードを書きましたね！そこで、"保存できたけど、表示できないですよ！"と表示するアクション(show)がないと言っているのです！これは次のindex/show講義で行います！<br><br>
+
+お疲れ様でした！
