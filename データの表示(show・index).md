@@ -107,7 +107,7 @@ end
 ```
 任意の変数 = モデル.all
 ```
-つまり@notesにはNoteデータベースの全ての情報が格納されています。
+つまり@notesにはNoteデータベースの全ての情報が配列として格納されています。
 
 それではこれらを全て表示させるビューを作成しましょう。ターミナル上でindex.html.erbを作成して以下を記述してください。
 ```
@@ -134,9 +134,21 @@ vim app/views/notes/index.html.erb
         <td><%= note.date.strftime('%Y-%m-%d') %></td>
         <td><%= note.title %></td>
         <td><%= note.body.html_safe %></td>
-        <td><%= link_to 'Show', note %></td>
+        <td><%= link_to 'Show', note_path(note.id) %></td>
       </tr>
     <% end %>
   </tbody>
 </table>
+```
+
+>###コード解説
+今回はテーブルを作成して一覧表示してみました。下記のように記述することによって、`@notes`の全ての情報の配列を要素ごとに`note`として取り出し、各々のカラムに入っているデータを表示しているのです。for文と同じメカニズムですね。
+```
+<% @notes.each do |note| %>
+...
+<% end %>
+```
+次にこれはなんぞやと思うかもしれませんが、これはリンク先を貼っているだけです。
+```
+<%= link_to 'Show', note_path(note.id) %>
 ```
