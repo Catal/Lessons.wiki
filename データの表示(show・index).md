@@ -114,7 +114,7 @@ end
 vim app/views/notes/index.html.erb
 ```
 ```css
-<h3>Listing Notes</h3>
+<h1>Listing Notes</h1>
 
 <table>
   <thead>
@@ -139,6 +139,8 @@ vim app/views/notes/index.html.erb
     <% end %>
   </tbody>
 </table>
+
+<%= link_to '新規作成', new_note_path %>
 ```
 
 >###コード解説
