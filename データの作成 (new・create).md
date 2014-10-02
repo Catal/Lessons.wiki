@@ -164,3 +164,8 @@ rails s
 ```
 http://0.0.0.0:3000/notes/new
 ```
+適当に各項目を入力して`作成`ボタンを押すと...
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/create_error.jpg)
+エラーが出ましたね！showアクションがないと怒られました。でもこれはオッケーです。先ほどcreateアクションを作成した時に、保存に成功したら入力内容を表示するとコードを書きましたね！そこで、"保存できたけど、表示できないですよ！"と表示するアクション(show)がないと言っているのです！これは次のindex/show講義で行います！<br><br>
+
+お疲れ様でした！
