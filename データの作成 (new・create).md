@@ -37,11 +37,11 @@ end
 
 ではこの変数を用いてビューでフォームを作りましょう！<br>
 `vim`で`new.html.erb`を新規作成し、以下のコードを入力してください。
->コントローラのアクション名とビューのファイル名は連携しています。これもRailsの規則の一つです。ビューのファイル名はアクション名.html.erbにしましょう。
-
 ```
 vim app/views/notes/new.html.erb
 ```
+>コントローラのアクション名とビューのファイル名は連携しています。これもRailsの規則の一つです。ビューのファイル名はアクション名.html.erbにしましょう。
+
 ```css
 <h1>New Note</h1>
 
@@ -101,7 +101,35 @@ rails s
 http://0.0.0.0:3000/notes/new
 ```
 
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/routing_error.jpg)
+ここでルーティングエラーが... これは/notes/newってどこにあるの？と戸惑っています。なので、ルーティングをして場所を教えて上げましょう。`routes.rb`ファイルを編集します。
+```
+vim config/routes.rb
+```
+```ruby
+Rails.application.routes.draw do
+  /*以下の一行を追加*/
+　resources :notes
+  ....
+```
+簡単ですね！それでは実際にルーティングを確認してみましょう。ターミナル上で以下のコマンドを入力してください。
+```
+rake routes
+```
+>実行結果
+```
+   Prefix Verb   URI Pattern               Controller#Action
+    notes GET    /notes(.:format)          notes#index
+          POST   /notes(.:format)          notes#create
+ new_note GET    /notes/new(.:format)      notes#new
+edit_note GET    /notes/:id/edit(.:format) notes#edit
+     note GET    /notes/:id(.:format)      notes#show
+          PATCH  /notes/:id(.:format)      notes#update
+          PUT    /notes/:id(.:format)      notes#update
+          DELETE /notes/:id(.:format)      notes#destroy
+```
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/new_html.jpg)
+
 
 ### createアクションの実装
 上記のフォームで`作成`を押すと、createアクションがない！と怒られてしまいますね。これはフォームに記述した内容をデータベースに保存する(create)アクションを作成してないからです。
