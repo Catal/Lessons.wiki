@@ -48,7 +48,7 @@ vim app/views/notes/show.html.erb
 <%= @note.title %>
 
 <h3>Date</h3>
-<%= @note.date %>
+<%= @note.date.strftime('%Y-%m-%d') %>
 
 <h3>Body</h3>
 <%= @note.body.html_safe %>
@@ -61,7 +61,8 @@ vim app/views/notes/show.html.erb
 ```
 <%= @note.カラム名 %>
 ```
-@note.body.html_safeの`html_safe`はHTML特殊文字のエスケープを行わない場合に使います。詳細は[HTML特殊文字のエスケープ](http://www.rubylife.jp/rails/template/index7.html)
+@note.body.html_safeの`html_safe`はHTML特殊文字のエスケープを行わない場合に使います。詳細は[HTML特殊文字のエスケープ](http://www.rubylife.jp/rails/template/index7.html)<br>
+@note.date.strftime('%Y-%m-%d')の`strftime('%Y-%m-%d')`は年-月-日のみを表示させるために用いています。*これを書かなければ、時間も表示されてしまう。ex. `2014-10-14 00:00:00 UTC`
 
 それではRailsサーバーを起動しましょう！
 ```
