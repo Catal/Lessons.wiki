@@ -101,8 +101,6 @@ rails s
 http://0.0.0.0:3000/notes/new
 ```
 
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/routing_error.jpg)
-
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/new_html_erb.jpg)
 
 ### createアクションの実装
