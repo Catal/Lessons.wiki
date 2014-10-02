@@ -98,7 +98,7 @@ Welcome aboard You’re riding Ruby on Rails!というページが表示がさ�
 ***
 
 #Windowsユーザ
-下記のリンクに従って環境設定を行ってください。
+下記のリンクに従って環境設定を行ってください。<br>
 [Ubuntu 14.04 LTS にRails4をインストールする](http://qiita.com/saito400/items/c7e83db54f2fdc9d145a)
 
 ###動作確認
