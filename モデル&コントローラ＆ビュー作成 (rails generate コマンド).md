@@ -6,8 +6,10 @@
 ## Railsアプリケーション作成
 Railsで何かを作る際はプロジェクトが一つ必要となってきます。デスクトップ上にRailsのプロジェクトを作成しましょう。<br>
 ターミナルで以下のコードを入力してください。
-```ruby
+```
 cd ~/Desktop/
+```
+```ruby
 rails new catalengineer2014
 ```
 ```ruby
