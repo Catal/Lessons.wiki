@@ -5,7 +5,7 @@ http://sensenote.herokuapp.com/notes/7 (show) <br>
 http://sensenote.herokuapp.com/notes (index)
 
 **項目内容**<br>
-1. [showアクションの実装]()<br>
+1. [showアクションの実装](https://github.com/CatalEngineer03/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E8%A1%A8%E7%A4%BA(show%E3%83%BBindex)#show%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A3%85)<br>
 2. [indexアクションの実装]()<br>
 ***
 まずはターミナルを開いてrailsプロジェクトの`catalengineer2014`ディレクトリに移動しましょう。
@@ -20,10 +20,12 @@ vim app/controller/notes_controller.rb
 ```
 ```Ruby
 class NotesController < ApplicationController
-  ...
   def show
     @note = Note.find(params[:id])
   end
+
+  ...
+ 
 end
 ```
 >### コード解説<br>
@@ -83,3 +85,33 @@ http://0.0.0.0:3000/notes/1
 ```
 
 ### indexアクションの実装
+最後にindexを追加しましょう！indexはあるテーブルの全てのデータベースの内容を一覧表示するためのアクションです。<br>
+早速コードを書いて行きましょう。
+`vim`で`notes_controller.rb`を開き、以下のコードを追加入力してください。
+```
+vim app/controller/notes_controller.rb
+```
+```Ruby
+class NotesController < ApplicationController
+  def index
+    @notes = Note.all
+  end
+
+  ...
+
+end
+```
+>### コード解説 <br>
+あるモデルのデータベースの全てのデータを取り出したい場合は以下のように定義します。
+```
+任意の変数 = モデル.all
+```
+つまり@notesにはNoteデータベースの全ての情報が格納されています。
+
+それではこれらを全て表示させるビューを作成しましょう。ターミナル上でindex.html.erbを作成して以下を記述してください。
+```
+vim app/views/notes/index.html.erb
+```
+```
+
+```
