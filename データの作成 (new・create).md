@@ -118,13 +118,10 @@ class NotesController < ApplicationController
   /*以下を追加*/
   def create
     @note = Note.new(note_params)
-    respond_to do |format|
       if @note.save
-        format.html { redirect_to @note, notice: 'ノートが作成されました。' }
-        format.json { render :show, status: :created, location: @note }
+       redirect_to @note
       else
-        format.html { render :new }
-        format.json { render json: @note.errors, status: :unprocessable_entity }
+        render :new
       end
     end
   end
@@ -135,3 +132,15 @@ class NotesController < ApplicationController
 
 end
 ```
+>### コード解説<br>
+```
+def create
+  @note = Note.new(note_params)
+  ...
+end
+
+def note_params
+  params.require(:note).permit(:title, :body, :date)
+end
+```
+createアクションによりデータベースに保存する場合にはstrong_parameterを設定しなければなりません。strong_parametersとは簡単に言えば、"このモデル(note)のこれらのカラム(title, body, date)はデータベースに保存してください！"というような命令です。
