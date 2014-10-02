@@ -91,7 +91,8 @@ vim app/views/notes/new.html.erb
 これによって新しいボタンを作成し、ノートを登録することができるようになります。
 
 それではこのフォームを確認してみましょう！
-ターミナル上で以下のコードを入力し、Railsサーバーを起動しましょう。*catalengineer2014ディレクトリ内にいること
+ターミナル上で以下のコードを入力し、Railsサーバーを起動しましょう。
+*catalengineer2014ディレクトリ内にいること
 ```
 rails s
 ```
@@ -100,3 +101,6 @@ rails s
 http://0.0.0.0:3000/notes/new
 ```
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/new_html_erb.jpg)
+
+### createアクションの実装
+上記のフォームで`作成`を押すと、createアクションがない！と怒られてしまいますね。これはフォームに記述した内容をデータベースに保存する(create)アクションを作成してないからです。
