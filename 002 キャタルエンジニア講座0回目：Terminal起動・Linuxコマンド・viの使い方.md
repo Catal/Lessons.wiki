@@ -1,8 +1,8 @@
 ### 自宅学習
 * [Linux環境設定（Windowsユーザのみ）](https://github.com/CatalEngineer03/Lessons/wiki/Linux%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A(Windows%E3%83%A6%E3%83%BC%E3%82%B6%E3%81%AE%E3%81%BF))<br>
+* [ターミナル起動方法紹介動画(Macユーザ)](http://youtu.be/GEp3pJa6Pr0)<br>
 * [Ruby on Rails 環境設定](https://github.com/CatalEngineer03/Lessons/wiki/Ruby-on-Rails%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)<br>
 * [git 環境設定](https://github.com/CatalEngineer03/Lessons/wiki/git%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A)<br>
-* [ターミナル起動方法紹介動画](http://youtu.be/GEp3pJa6Pr0)<br>
 * [Linuxコマンド](https://github.com/CatalEngineer03/Lessons/wiki/Linux%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)<br>
 * [viの使い方](https://github.com/CatalEngineer03/Lessons/wiki/vi%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)<br>
 
