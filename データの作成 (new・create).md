@@ -109,7 +109,7 @@ vim config/routes.rb
 ```ruby
 Rails.application.routes.draw do
   /*以下の一行を追加*/
-　resources :notes
+  resources :notes
   ....
 ```
 簡単ですね！それでは実際にルーティングを確認してみましょう。ターミナル上で以下のコマンドを入力してください。
