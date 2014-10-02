@@ -4,7 +4,7 @@ Ruby on Railsとは、Webアプリケーションプラットフォームです�
 [こちら](http://pb-times.jp/P_529d87c5b28d6)のサイトに紹介してあるように、日本ではクックパッドやWantedlyなどといった有名なサービスがこのRuby on Railsを採用しています。<br><br>
 Ruby on Railsをマスターすればこのようなサービスを自分で作れるようになるので、まずは自分のパソコンで使えるようにセッティングを行ってみましょう！
 
-* [Macユーザ]()<br>
+* [Macユーザ](https://github.com/CatalEngineer03/Lessons/wiki/Ruby-on-Rails%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89#mac%E3%83%A6%E3%83%BC%E3%82%B6)<br>
 * [Windowsユーザ]()<br>
 
 ***
