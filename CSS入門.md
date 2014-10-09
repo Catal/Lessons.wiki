@@ -123,14 +123,14 @@ Twitter Bootstrapとは、自分のウェブサイトを簡単にかっこよく
 <html>
   <head>
     <title>This is the title</title>
-    <link rel="stylesheet" href="./bootstrap/css/bootstrap/bootstrap.min.css" type="text/css">
+    <link rel="stylesheet" href="./bootstrap/css/bootstrap.min.css" type="text/css">
   </head>
   <body>
     <h1>Hello World!</h1>
   </body>
 </html>
 ```
-headタグの中の、`<link rel="stylesheet" href="main.css" type="text/css">`の箇所が`<link rel="stylesheet" href="./bootstrap/css/bootstrap/bootstrap.min.css">`に変わっているのがわかります。<br><br>
+headタグの中の、`<link rel="stylesheet" href="main.css" type="text/css">`の箇所が`<link rel="stylesheet" href="./bootstrap/css/bootstrap.min.css">`に変わっているのがわかります。<br><br>
 
 これは、このページにアクセスする際に、`bootstrap.min.css`というCSSファイルにアクセスし、これを使うという処理が書かれています。これでTwitter Bootstrapが使えるようになりました。<br><br>
 
