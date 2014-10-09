@@ -5,7 +5,7 @@ http://sensenote.herokuapp.com/notes<br>
 **項目内容**<br>
 1. [editアクションの実装](https://github.com/CatalEngineer03/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E6%9B%B4%E6%96%B0(edit%E3%83%BBupdate)#edit%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A3%85)<br>
 2. [index画面からedit画面に飛ぶ]()<br>
-3. [updateアクションの実装]()<br>
+3. [updateアクションの実装](https://github.com/CatalEngineer03/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E6%9B%B4%E6%96%B0(edit%E3%83%BBupdate)#update%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A3%85)<br>
 
 ***
 
