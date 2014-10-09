@@ -233,7 +233,7 @@ open index.html
 ### ドロップダウンボタンのスタイル変化させる
 次はドロップダウンのボタンの色を変化させてみましょう。<br>
 Twitter Bootstrapの上のメニューのBase CSSをクリックし、飛んだページの左メニューからButtonsをクリックして以下のページに飛びましょう。
-[Button Vars](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-1/images/css/TwitterBootstrapDemoButtons.png)
+![Button Vars](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-1/images/css/TwitterBootstrapDemoButtons.png)
 ここのページでは、様々な色のボタンの実装の方法を紹介しています。<br>
 このページによると、btnクラスが適用された箇所に追加すれば実装できるように書いてあることがわかります。<br>
 btnクラスが適用された箇所とは、これまで書いてきたhtmlファイルのなかの
