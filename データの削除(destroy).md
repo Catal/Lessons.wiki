@@ -3,7 +3,7 @@
 上のページに表示される作成したノートを削除したい場合、deleteアクションというものが必要になってきます。本講義では作成したノートを削除するための機能実装を行います。
 
 **項目内容**<br>
-1. [destroyアクションの実装]()<br>
+1. [destroyアクションの実装](https://github.com/CatalEngineer03/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E5%89%8A%E9%99%A4(destroy)#destroy%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A3%85)<br>
 2. [index画面からdestroyを実行する]()<br>
 ***
 
