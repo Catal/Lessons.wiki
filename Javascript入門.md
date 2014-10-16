@@ -81,7 +81,7 @@ $ vim example2.html
 <html>
   <body>
     <script type="text/javascript">
-      document.write(2*3);
+      document.write(2*15);
     </script>
   </body>
 </html>
