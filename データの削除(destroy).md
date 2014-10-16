@@ -4,7 +4,7 @@
 
 **項目内容**<br>
 1. [destroyアクションの実装](https://github.com/CatalEngineer03/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E5%89%8A%E9%99%A4(destroy)#destroy%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A3%85)<br>
-2. [index画面からdestroyを実行する]()<br>
+2. [index画面からdestroyを実行する](https://github.com/CatalEngineer03/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E5%89%8A%E9%99%A4(destroy)#index%E7%94%BB%E9%9D%A2%E3%81%8B%E3%82%89delete%E3%82%92%E5%AE%9F%E8%A1%8C%E3%81%99%E3%82%8B)<br>
 ***
 
 今回もまずターミナルを開いてrailsプロジェクトのcatalengineer2014ディレクトリに移動しましょう。
