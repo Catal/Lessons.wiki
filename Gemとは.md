@@ -1,9 +1,40 @@
 **項目内容**<br>
 1. [Gem]()<br>
 2. [Gemfile]()<br>
+3. [Bundler]()<br>
+
 ## Gem
 Ruby on Railsでの開発においてgemは非常に便利なものです。gemとはRubyで使用されるライブラリやアプリケーションのパッケージです。例えばカレンダーを作成したい、認証機能を追加したい、画像をアップロード・表示させたいなどの要望があった場合にGemを検索してインストールをすれば容易に要望を叶うことができます。これらは[RubyGems](https://rubygems.org/)と呼ばれるパッケージ管理ツールを用いてGemを検索し、ダウンロード、インストールをすることができます。
 
 ## Gemfile
-現段階において皆さんはすでにたくさんのGemをインストールしています。それでは確認してみましょう。ターミナルを開いて`Gemfile`を開いてください。
-``` ```
+現段階において皆さんはすでにたくさんのGemをインストールしています。それでは確認してみましょう。<br>
+`catalengineer2014`ディレクトリに移動し、ターミナルを開いて`Gemfile`を開いてください。
+```
+vim Gemfile
+```
+```ruby
+source 'https://rubygems.org'
+
+# Bundle edge Rails instead: gem 'rails', github: 'rails/rails'
+gem 'rails', '4.1.1'
+# Use sqlite3 as the database for Active Record
+gem 'sqlite3'
+# Use SCSS for stylesheets
+gem 'sass-rails', '~> 4.0.3'
+# Use Uglifier as compressor for JavaScript assets
+gem 'uglifier', '>= 1.3.0'
+# Use CoffeeScript for .js.coffee assets and views
+gem 'coffee-rails', '~> 4.0.0'
+# See https://github.com/sstephenson/execjs#readme for more supported runtimes
+# gem 'therubyracer',  platforms: :ruby
+
+# Use jquery as the JavaScript library
+gem 'jquery-rails'
+
+...
+```
+このようにGemfileの中にはたくさんのgemパッケージの種類とバージョンが管理されています。新しいRailsプロジェクトを作成するだけでこんなにもたくさんのGemが必要なんですね！これから必要なgemがあればこの`Gemfile`に記述していきます。
+
+## Bundler
+Gemfileに記述されたパッケージを実際にインストールするためにはBundlerを用います。Bundlerを用いることによってGemパッケージの種類やバージョンを管理し、それらをインストールしてくれます。
+
