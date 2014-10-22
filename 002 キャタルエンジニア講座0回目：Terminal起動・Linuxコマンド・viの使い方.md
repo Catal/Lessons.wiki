@@ -21,7 +21,7 @@ cd ~/Desktop/catalengineer2014_homework
 ```
 
 ここで以下の作業をしてください<br>
-[Macユーザ手順](aaa)<br>
+[Macユーザ手順](https://github.com/CatalEngineer03/Lessons/wiki/002-%E3%82%AD%E3%83%A3%E3%82%BF%E3%83%AB%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E8%AC%9B%E5%BA%A70%E5%9B%9E%E7%9B%AE%EF%BC%9ATerminal%E8%B5%B7%E5%8B%95%E3%83%BBLinux%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%83%BBvi%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9#mac%E3%83%A6%E3%83%BC%E3%82%B6%E6%89%8B%E9%A0%86)<br>
 [Windowsユーザ手順](aaa)<br>
 
 ***
