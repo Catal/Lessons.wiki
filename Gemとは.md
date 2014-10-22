@@ -13,6 +13,7 @@ Ruby on Railsでの開発においてgemは非常に便利なものです。gem�
 vim Gemfile
 ```
 ```ruby
+//実行結果
 source 'https://rubygems.org'
 
 # Bundle edge Rails instead: gem 'rails', github: 'rails/rails'
@@ -36,5 +37,27 @@ gem 'jquery-rails'
 このようにGemfileの中にはたくさんのgemパッケージの種類とバージョンが管理されています。新しいRailsプロジェクトを作成するだけでこんなにもたくさんのGemが必要なんですね！これから必要なgemがあればこの`Gemfile`に記述していきます。
 
 ## Bundler
-Gemfileに記述されたパッケージを実際にインストールするためにはBundlerを用います。Bundlerを用いることによってGemパッケージの種類やバージョンを管理し、それらをインストールしてくれます。
+Gemfileに記述されたパッケージを実際にインストールするためにはBundlerを用います。Bundlerを用いることによってGemパッケージの種類やバージョンを管理し、それらをインストールしてくれます。それではBundlerを用いてGemfile内のGemパッケージをインストールしましょう！CatalEngineerディレクトリ内で以下のコマンドを実行してください。
+```
+bundle install
+```
+```ruby
+//実行結果
+Using rake 10.3.2
+Using i18n 0.6.11
+Using json 1.8.1
+Using minitest 5.4.1
+Using thread_safe 0.3.4
+Using tzinfo 1.2.2
+Using activesupport 4.1.1
 
+...
+Using sdoc 0.4.1
+Using spring 1.1.3
+Using sqlite3 1.3.9
+Using turbolinks 2.3.0
+Using uglifier 2.5.3
+Your bundle is complete!
+Use `bundle show [gemname]` to see where a bundled gem is installed.
+```
+実はRailsプロジェクトを作成した時(`rails new catalengineer2014`)にBundlerが起動し、全てのパッケージをダウンロードしてくれていたのです。これから新しくGemパッケージをインストールしたい時にはGemfileに記入し、`bundle install`と実行をすればインストール完了です！
