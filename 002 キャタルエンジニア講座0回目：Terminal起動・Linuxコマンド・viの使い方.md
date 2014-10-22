@@ -21,7 +21,12 @@ cd ~/Desktop/catalengineer2014_homework
 ```
 
 ここで以下の作業をしてください<br>
+[Macユーザ手順](aaa)<br>
+[Windowsユーザ手順](aaa)<br>
 
+***
+
+### Macユーザ手順
 ```
 1. 自分の名前のディレクトリを作成
 2. 自分の名前のディレクトリ内にAboutMeディレクトリを作成
@@ -59,3 +64,16 @@ github for macを見ると
 ![committed](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-0/images/gitformac_committed.png)
 このようになるかと思います。ここで下の方のUnsynced Commitsと書かれている箇所のSyncボタンをクリックしてください。<br>
 これで課題提出が完了です。お疲れ様でした！
+
+
+***
+
+### Windowsユーザ手順
+以下の手順をとってアップロードを行ってください
+```
+1. 自分の名前のディレクトリに移動する
+2. ターミナルでgit pull origin masterと入力し、アップロード先のファイルと自分のファイルの同期作業を行う
+3. git add . をターミナルで入力する
+4. git commit -t "message" をターミナルで入力する(messageは自分のアップロードに対するコメント)
+5. git push origin master でアップロードを行う
+```
