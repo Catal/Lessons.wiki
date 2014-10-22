@@ -3,4 +3,4 @@
 * [データの作成 (new・create)](https://github.com/CatalEngineer03/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%9C%E6%88%90-(new%E3%83%BBcreate))
 * [データの表示 (show・index)](https://github.com/CatalEngineer03/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E8%A1%A8%E7%A4%BA(show%E3%83%BBindex))
 
-### 課題
+### 講座課題
