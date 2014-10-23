@@ -185,7 +185,7 @@ rails g devise:views
       invoke  Devise::Generators::SharedViewsGenerator
       create    app/views/devise/shared
       create    app/views/devise/shared/_links.html.erb
-      invoke  form_for
+      invoke    form_for
       create    app/views/devise/confirmations
       create    app/views/devise/confirmations/new.html.erb
       create    app/views/devise/passwords
@@ -198,7 +198,7 @@ rails g devise:views
       create    app/views/devise/sessions/new.html.erb
       create    app/views/devise/unlocks
       create    app/views/devise/unlocks/new.html.erb
-      invoke  erb
+      invoke    erb
       create    app/views/devise/mailer
       create    app/views/devise/mailer/confirmation_instructions.html.erb
       create    app/views/devise/mailer/reset_password_instructions.html.erb
