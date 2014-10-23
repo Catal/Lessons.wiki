@@ -5,7 +5,7 @@
 
 ### 講座課題
 Group,Profileモデルのnew, create, show, indexを作成してください。<br>
-*createアクションはデータベースに格納できるよう設定してください。<br>
+ -createアクションはデータベースに格納できるよう設定してください。<br>
 **Group new**
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/group_new.jpg)
 **Group show**
