@@ -12,9 +12,9 @@
 ```
 vim Gemfile
 ```
-```
+```ruby
 source 'https://rubygems.org'
-//下記を追記
+#下記を追記
 gem 'devise`
 ...
 ```
@@ -76,3 +76,14 @@ Some setup you must do manually if you haven't yet:
 ```
 このように手動でセットアップしてくださいとのメッセージが表示されました。一つずつセットアップを行いましょう！
 ###セットアップ
+1. RailsプロジェクトのデフォルトのURLを指定しましょう。`catalengineer2014`ディレクトリに移動して`development.rb`に以下を記述してください。
+```
+vim config/environments/development.rb
+```
+```ruby
+Rails.application.configure do
+#下記を追記
+config.action_mailer.default_url_options = { host: 'localhost', port: 3000 }
+...
+end
+```
