@@ -6,7 +6,8 @@
 2. [Userモデルの作成と連携]()<br>
 3. [ヘルパーメソッド]()<br>
 
-## Deviseのインストール
+## Deviseのインストール+セットアップ
+###インストール
 まずはDeviseのGemを入れましょう。`catalengineer2014`ディレクトリに移動をしGemfileに記述しましょう。
 ```
 vim Gemfile
@@ -34,6 +35,9 @@ Use `bundle show [gemname]` to see where a bundled gem is installed.
 rails g devise:install
 ```
 ```
+#実行結果
+      create  config/initializers/devise.rb
+      create  config/locales/devise.en.yml
 ===============================================================================
 
 Some setup you must do manually if you haven't yet:
@@ -70,3 +74,5 @@ Some setup you must do manually if you haven't yet:
 
 ===============================================================================
 ```
+このように手動でセットアップしてくださいとのメッセージが表示されました。一つずつセットアップを行いましょう！
+###セットアップ
