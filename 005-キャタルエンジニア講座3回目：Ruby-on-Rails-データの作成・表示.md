@@ -6,15 +6,14 @@
 ### 講座課題
 Group,Profileモデルのnew, create, show, indexを作成してください。
 **Group new**
-https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/group_new.jpg
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/group_new.jpg)
 **Group show**
-https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/group_show.jpg
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/group_show.jpg)
 **Group index**
-https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/group_index.jpg
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/group_index.jpg)
 **Profile new**
-https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/profile_new.jpg
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/profile_new.jpg)
 **Profile show**
-https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/profile_show.jpg
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/profile_show.jpg)
 **Profile index**
-https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/profile_index.jpg
-
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/profile_index.jpg)
