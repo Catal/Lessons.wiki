@@ -82,13 +82,27 @@ rails generate devise User
 ```ruby
 #実行結果
   invoke  active_record
-  create    db/migrate/20141023045109_devise_create_users.rb
-  create    app/models/user.rb
-  invoke    test_unit
-  create      test/models/user_test.rb
-  create      test/fixtures/users.yml
-  insert    app/models/user.rb
-  route  devise_for :users
+  create  db/migrate/20141023045109_devise_create_users.rb
+  create  app/models/user.rb
+  invoke  test_unit
+  create  test/models/user_test.rb
+  create  test/fixtures/users.yml
+  insert  app/models/user.rb
+  route   devise_for :users
+```
+```
+rake db:migrate
+```
+```ruby
+#実行結果
+== 20141023045109 DeviseCreateUsers: migrating ================================
+-- create_table(:users)
+   -> 0.0126s
+-- add_index(:users, :email, {:unique=>true})
+   -> 0.0027s
+-- add_index(:users, :reset_password_token, {:unique=>true})
+   -> 0.0017s
+== 20141023045109 DeviseCreateUsers: migrated (0.0177s) =======================
 ```
 
 ###セットアップ
