@@ -119,7 +119,7 @@ User(id: integer, email: string, encrypted_password: string, reset_password_toke
 ##Deviseのセットアップ
 `catalengineer2014`ディレクトリに移動してください。<br>
 
-**1.** RailsプロジェクトのデフォルトのURLを指定しましょう。
+###1. RailsプロジェクトのデフォルトのURLを指定しましょう。###
 ```
 vim config/environments/development.rb
 ```
@@ -131,7 +131,8 @@ Rails.application.configure do
 end
 ```
 
-**2.** Rails起動時のルートURLを指定しましょう。今現段階で`rails server`コマンドによりRailsプロジェクトを起動し、`http://localhost:3000`にアクセスすると下記の画面になると思います。
+###2. Rails起動時のルートURLを指定しましょう。###
+今現段階で`rails server`コマンドによりRailsプロジェクトを起動し、`http://localhost:3000`にアクセスすると下記の画面になると思います。
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/root_rails_page.jpg)<br>
 これはRailsのデフォルトページですね。`http://localhost:3000`にアクセスしたら自分のサービスのページを表示して欲しいですよね。その設定を行いましょう。
 ```
@@ -148,7 +149,8 @@ end
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/root_note_index.jpg)<br>
 Noteモデルの一覧ページ(index)が表示されるようになりましたね！<br>
 
-**3.** Notice, Alertメッセージを表示させよう。Userがパスワードを入力した時などAlertメッセージを出したいですね。さらにログインした時などNoticeメッセージを表示させたいですね。<br>
+###3. Notice, Alertメッセージを表示させよう。###
+Userがパスワードの入力を誤った時などAlertメッセージを出したいですね。さらにログインした時にNoticeメッセージを表示させたいですね。<br>
 **Alertの一例**<br>
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/alert.jpg)<br>
 **Noticeの一例**<br>
@@ -176,7 +178,8 @@ vim app/views/layouts/application.html.erb
 **Notice**<br>
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/notice_local.jpg)<br>
 
-**4.** Viewを編集できるようにしよう。これらのログイン画面やサインアップ画面はCSSなど適用されていないので地味ですね。これらを編集するためにViewをカスタマイズするためにDeviseのViewを作成しましょう！
+###4. Viewを編集できるようにしよう。###
+これらのログイン画面やサインアップ画面はCSSなど適用されていないので地味ですね。これらを編集するためにViewをカスタマイズするためにDeviseのViewを作成しましょう！
 ```
 rails g devise:views
 ```
