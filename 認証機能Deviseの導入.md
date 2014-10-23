@@ -114,8 +114,18 @@ Noteモデルの一覧ページ(index)が表示されるようになりました
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/notice.jpg)
 それでは設定を行いましょう。
 ```
-vim 
+vim app/views/layouts/application.html.erb
 ```
-```
+```ruby
+...
+<body>
+  #下記の２行を追記
+  <p class="notice"><%= notice %></p>
+  <p class="alert"><%= alert %></p>
+　
+  <%= yield %>
+
+</body>
+...
 
 ```
