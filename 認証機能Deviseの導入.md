@@ -205,3 +205,5 @@ rails g devise:views
       create    app/views/devise/mailer/unlock_instructions.html.erb
 ```
 たくさんのViewが作成されました！これららのViewを編集することでカスタマイズができます。
+
+##ヘルパーメソッド
