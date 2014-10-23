@@ -275,7 +275,7 @@ vim app/views/layouts/application.html.erb
 
 >###コード解説
 ユーザがサインインしたかどうかを判断し、サインインしていたらそのユーザのemailアドレスを表示し、Sign outボタンを押すことによってサインアウトできるようにしています。サインアウトの際は`link_to`メソッドを使用してページ遷移しています。
-```css
+```
 <%= link_to リンクを設定する文字列, リンク先のURL、オプション %>
 ```
 `user_signed_in?`, `current_user`はヘルパーメソッドを参照<br>
