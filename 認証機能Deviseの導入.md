@@ -90,6 +90,7 @@ rails generate devise User
   insert  app/models/user.rb
   route   devise_for :users
 ```
+Userモデルの作成、マイグレーションファイルの作成、ルーティングの登録などを行ってくれていますね！これのマイグレーションファイルを実行してデータベースにテーブルを作成しましょう。
 ```
 rake db:migrate
 ```
@@ -104,7 +105,15 @@ rake db:migrate
    -> 0.0017s
 == 20141023045109 DeviseCreateUsers: migrated (0.0177s) =======================
 ```
+Userテーブルの中を見てみると、たくさんのカラムが自動作成してくれています！
+```ruby
+User(id: integer, email: string, encrypted_password: string, reset_password_token: string, reset_password_sent_at: datetime, remember_created_at: datetime, sign_in_count: integer, current_sign_in_at: datetime, last_sign_in_at: datetime, current_sign_in_ip: string, last_sign_in_ip: string, created_at: datetime, updated_at: datetime)
+```
+これで完了です！それではログイン画面を見てみましょう！<br>
+`rails s`でRailsサーバーを起動して`http://localhost:3000/users/sign_in`にアクセスしてください。
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/users_sign_in.jpg)
 
+できた！
 ###セットアップ
 `catalengineer2014`ディレクトリに移動してください。
 1. RailsプロジェクトのデフォルトのURLを指定しましょう。
