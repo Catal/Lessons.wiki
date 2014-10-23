@@ -5,7 +5,7 @@
 1. [Deviseのインストール](https://github.com/CatalEngineer03/Lessons/wiki/%E8%AA%8D%E8%A8%BC%E6%A9%9F%E8%83%BDDevise%E3%81%AE%E5%B0%8E%E5%85%A5#devise%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)<br>
 2. [ユーザモデルの作成と連携](https://github.com/CatalEngineer03/Lessons/wiki/%E8%AA%8D%E8%A8%BC%E6%A9%9F%E8%83%BDDevise%E3%81%AE%E5%B0%8E%E5%85%A5#%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E4%BD%9C%E6%88%90%E3%81%A8%E9%80%A3%E6%90%BA)<br>
 3. [Deviseのセットアップ](https://github.com/CatalEngineer03/Lessons/wiki/%E8%AA%8D%E8%A8%BC%E6%A9%9F%E8%83%BDDevise%E3%81%AE%E5%B0%8E%E5%85%A5#devise%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)<br>
-4. [ヘルパーメソッド]()<br>
+4. [ヘルパーメソッド](https://github.com/CatalEngineer03/Lessons/wiki/%E8%AA%8D%E8%A8%BC%E6%A9%9F%E8%83%BDDevise%E3%81%AE%E5%B0%8E%E5%85%A5#%E3%83%98%E3%83%AB%E3%83%91%E3%83%BC%E3%83%A1%E3%82%BD%E3%83%83%E3%83%89)<br>
 
 ## Deviseのインストール
 まずはDeviseのGemを入れましょう。`catalengineer2014`ディレクトリに移動をしGemfileに記述しましょう。
