@@ -15,7 +15,7 @@ Ruby on Railsでの開発においてgemは非常に便利なものです。gem�
 vim Gemfile
 ```
 ```ruby
-//実行結果
+#実行結果
 source 'https://rubygems.org'
 
 # Bundle edge Rails instead: gem 'rails', github: 'rails/rails'
@@ -44,7 +44,7 @@ Gemfileに記述されたパッケージを実際にインストールするた�
 bundle install
 ```
 ```ruby
-//実行結果
+#実行結果
 Using rake 10.3.2
 Using i18n 0.6.11
 Using json 1.8.1
