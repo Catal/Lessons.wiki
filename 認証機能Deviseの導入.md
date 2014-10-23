@@ -90,7 +90,7 @@ end
 ```
 
 2. Rails起動時のルートURLを指定しましょう。今現段階で`rails server`コマンドによりRailsプロジェクトを起動し、`http://localhost:3000`にアクセスすると下記の画面になると思います。
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/root_page.jpg)
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/root_rails_page.jpg)
 これはRailsのデフォルトページですね。`http://localhost:3000`にアクセスしたら自分のサービスのページを表示して欲しいですよね。その設定を行いましょう。
 ```
 vim config/routes.rb
