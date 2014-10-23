@@ -79,6 +79,17 @@ Some setup you must do manually if you haven't yet:
 ```
 rails generate devise User
 ```
+```ruby
+#実行結果
+  invoke  active_record
+  create    db/migrate/20141023045109_devise_create_users.rb
+  create    app/models/user.rb
+  invoke    test_unit
+  create      test/models/user_test.rb
+  create      test/fixtures/users.yml
+  insert    app/models/user.rb
+  route  devise_for :users
+```
 
 ###セットアップ
 `catalengineer2014`ディレクトリに移動してください。
