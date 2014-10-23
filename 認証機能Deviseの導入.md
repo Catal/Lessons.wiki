@@ -116,7 +116,7 @@ User(id: integer, email: string, encrypted_password: string, reset_password_toke
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/users_sign_in.jpg)
 
 できた！
-##セットアップ
+##Deviseのセットアップ
 `catalengineer2014`ディレクトリに移動してください。<br>
 
 **1.** RailsプロジェクトのデフォルトのURLを指定しましょう。
