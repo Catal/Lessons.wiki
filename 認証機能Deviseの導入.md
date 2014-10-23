@@ -253,7 +253,7 @@ vim app/controllers/application_controller.rb
 ```ruby
 class ApplicationController < ActionController::Base
   #下記の1行を追記
-　before_action :authenticate_user!
+  before_action :authenticate_user!
   
   ...
 end
@@ -272,4 +272,35 @@ vim app/views/layouts/application.html.erb
 
 </html>
 ```
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/sign_out.jpg)<br>
+できました！
+
 ##ヘルパーメソッド
+上記のコードでも使用しましたが、Deviseにはたくさんの便利なヘルパーメソッドがあります。下記が一覧です。
+```ruby
+#ユーザのログイン認証
+before_filter :authenticate_user!
+```
+```ruby
+#ユーザがサインインしているか判断
+user_signed_in?
+```
+```ruby
+#現在サインインしているユーザの情報を取得
+current_user
+```
+```ruby
+#ユーザーのセッション情報
+user_session
+```
+```ruby
+#サインインした後のリダイレクト先
+after_sign_in_path_for
+```
+```ruby
+#サインアウトした後のリダイレクト先
+after_sign_out_path_for
+```
+これらは非常に便利ですので、これからたくさん使っていきます！<br><br>
+
+お疲れ様でした！
