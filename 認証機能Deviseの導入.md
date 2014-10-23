@@ -3,8 +3,7 @@
 
 **項目内容**<br>
 1. [Deviseのインストール+セットアップ]()<br>
-2. [Userモデルの作成と連携]()<br>
-3. [ヘルパーメソッド]()<br>
+2. [ヘルパーメソッド]()<br>
 
 ## Deviseのインストール+セットアップ
 ###インストール
@@ -74,7 +73,9 @@ Some setup you must do manually if you haven't yet:
 
 ===============================================================================
 ```
-このように手動でセットアップしてくださいとのメッセージが表示されました。一つずつセットアップを行いましょう！
+このように手動でセットアップしてくださいとのメッセージが表示されました。一つずつセットアップを行いましょう！<br><br>
+
+その前に
 ###セットアップ
 `catalengineer2014`ディレクトリに移動してください。
 1. RailsプロジェクトのデフォルトのURLを指定しましょう。
@@ -104,3 +105,17 @@ end
 ```
 `rails server`コマンドでRailsサーバーを起動して`http://localhost:3000`にアクセスしてみてください。
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/root_note_index.jpg)
+Noteモデルの一覧ページ(index)が表示されるようになりましたね！
+
+3. Notice, Alertメッセージを表示させよう。Userがパスワードを入力した時などAlertメッセージを出したいですね。さらにログインした時などNoticeメッセージを表示させたいですね。
+* Alertの一例
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/alert.jpg)
+* Noticeの一例
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/notice.jpg)
+それでは設定を行いましょう。
+```
+vim 
+```
+```
+
+```
