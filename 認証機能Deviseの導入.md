@@ -95,10 +95,12 @@ end
 ```
 vim config/routes.rb
 ```
-```
+```ruby
 Rails.application.routes.draw do
   #下記を追記
   root :to => "notes#index"
   ...
 end
 ```
+`rails server`コマンドでRailsサーバーを起動して`http://localhost:3000`にアクセスしてみてください。
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/root_note_index.jpg)
