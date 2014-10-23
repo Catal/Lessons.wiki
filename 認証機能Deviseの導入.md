@@ -15,7 +15,7 @@ vim Gemfile
 ```ruby
 source 'https://rubygems.org'
   #下記を追記
-  gem 'devise`
+  gem `devise`
   ...
 ```
 次にBundlerを用いてこのGemをインストールします。
