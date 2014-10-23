@@ -2,11 +2,12 @@
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/login.jpg)
 
 **項目内容**<br>
-1. [Deviseのインストール+セットアップ]()<br>
-2. [ヘルパーメソッド]()<br>
+1. [Deviseのインストール]()<br>
+2. [ユーザモデルの作成と連携]()<br>
+3. [Deviseのセットアップ]()<br>
+4. [ヘルパーメソッド]()<br>
 
-## Deviseのインストール+セットアップ
-###インストール
+## Deviseのインストール
 まずはDeviseのGemを入れましょう。`catalengineer2014`ディレクトリに移動をしGemfileに記述しましょう。
 ```
 vim Gemfile
@@ -73,9 +74,10 @@ Some setup you must do manually if you haven't yet:
 
 ===============================================================================
 ```
-このように手動でセットアップしてくださいとのメッセージが表示されました。一つずつセットアップをやりましょう！<br><br>
+このように手動でセットアップしてくださいとのメッセージが表示されました。一つずつのセットアップを行なっていきます！<br><br>
 
-**その前に**ログイン画面を作っちゃいましょう！　まずログインに必要なのはUserの情報ですね。メールアドレスやパスワードなどが必須となってきます。実はDeviseはものすごく便利でUserモデルと連携することによってメールアドレス・パスワードなどのカラムの追加、ログイン画面の作成、その他たくさんの設定を全て自動的に行ってくれます。ユーザモデルを作成してDeviseと連携させます。
+## ユーザモデルの作成と連携
+セットアップを行う前にログイン画面を作っちゃいましょう！　まずログインに必要なのはUserの情報ですね。メールアドレスやパスワードなどが必須となってきます。実はDeviseはものすごく便利でUserモデルと連携することによってメールアドレス・パスワードなどのカラムの追加、ログイン画面の作成、その他たくさんの設定を全て自動的に行ってくれます。ユーザモデルを作成してDeviseと連携させます。
 ```
 rails generate devise User
 ```
@@ -114,10 +116,10 @@ User(id: integer, email: string, encrypted_password: string, reset_password_toke
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/users_sign_in.jpg)
 
 できた！
-###セットアップ
+##セットアップ
 `catalengineer2014`ディレクトリに移動してください。<br>
 
-(1) RailsプロジェクトのデフォルトのURLを指定しましょう。
+**1.** RailsプロジェクトのデフォルトのURLを指定しましょう。
 ```
 vim config/environments/development.rb
 ```
@@ -129,7 +131,7 @@ Rails.application.configure do
 end
 ```
 
-(2) Rails起動時のルートURLを指定しましょう。今現段階で`rails server`コマンドによりRailsプロジェクトを起動し、`http://localhost:3000`にアクセスすると下記の画面になると思います。
+**2.** Rails起動時のルートURLを指定しましょう。今現段階で`rails server`コマンドによりRailsプロジェクトを起動し、`http://localhost:3000`にアクセスすると下記の画面になると思います。
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/root_rails_page.jpg)<br>
 これはRailsのデフォルトページですね。`http://localhost:3000`にアクセスしたら自分のサービスのページを表示して欲しいですよね。その設定を行いましょう。
 ```
@@ -146,7 +148,7 @@ end
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/root_note_index.jpg)<br>
 Noteモデルの一覧ページ(index)が表示されるようになりましたね！<br>
 
-(3) Notice, Alertメッセージを表示させよう。Userがパスワードを入力した時などAlertメッセージを出したいですね。さらにログインした時などNoticeメッセージを表示させたいですね。<br>
+**3.** Notice, Alertメッセージを表示させよう。Userがパスワードを入力した時などAlertメッセージを出したいですね。さらにログインした時などNoticeメッセージを表示させたいですね。<br>
 **Alertの一例**<br>
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/alert.jpg)<br>
 **Noticeの一例**<br>
@@ -174,7 +176,7 @@ vim app/views/layouts/application.html.erb
 **Notice**<br>
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/notice_local.jpg)<br>
 
-(4) Viewを編集できるようにしよう。これらのログイン画面やサインアップ画面はCSSなど適用されていないので地味ですね。これらを編集するためにViewをカスタマイズするためにDeviseのViewを作成しましょう！
+**4.** Viewを編集できるようにしよう。これらのログイン画面やサインアップ画面はCSSなど適用されていないので地味ですね。これらを編集するためにViewをカスタマイズするためにDeviseのViewを作成しましょう！
 ```
 rails g devise:views
 ```
@@ -202,4 +204,4 @@ rails g devise:views
       create    app/views/devise/mailer/reset_password_instructions.html.erb
       create    app/views/devise/mailer/unlock_instructions.html.erb
 ```
-たくさんのViewが作成されました！
+たくさんのViewが作成されました！これららのViewを編集することでカスタマイズができます。
