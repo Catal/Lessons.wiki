@@ -259,7 +259,7 @@ class ApplicationController < ActionController::Base
 end
 ```
 <br>
-次に全てのページにSign Outのリンクを表示させましょう。
+次にログインした後、全てのページにSign Outのリンクが表示させるように設定しましょう。
 ```
 vim app/views/layouts/application.html.erb 
 ```
@@ -272,6 +272,14 @@ vim app/views/layouts/application.html.erb
 
 </html>
 ```
+
+>###コード解説
+ユーザがサインインしたかどうかを判断し、サインインしていたらそのユーザのemailアドレスを表示し、Sign outボタンを押すことによってサインアウトできるようにしています。サインアウトの際は`link_to`メソッドを使用してページ遷移しています。
+```css
+<%= link_to リンクを設定する文字列, リンク先のURL、オプション %>
+```
+`user_signed_in?`, `current_user`はヘルパーメソッドを参照<br>
+
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/sign_out.jpg)<br>
 できました！
 
