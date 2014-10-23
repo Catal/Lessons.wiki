@@ -14,9 +14,9 @@ vim Gemfile
 ```
 ```ruby
 source 'https://rubygems.org'
-#下記を追記
-gem 'devise`
-...
+  #下記を追記
+  gem 'devise`
+  ...
 ```
 次にBundlerを用いてこのGemをインストールします。
 ```
@@ -76,14 +76,29 @@ Some setup you must do manually if you haven't yet:
 ```
 このように手動でセットアップしてくださいとのメッセージが表示されました。一つずつセットアップを行いましょう！
 ###セットアップ
-1. RailsプロジェクトのデフォルトのURLを指定しましょう。`catalengineer2014`ディレクトリに移動して`development.rb`に以下を記述してください。
+`catalengineer2014`ディレクトリに移動してください。
+1. RailsプロジェクトのデフォルトのURLを指定しましょう。
 ```
 vim config/environments/development.rb
 ```
 ```ruby
 Rails.application.configure do
-#下記を追記
-config.action_mailer.default_url_options = { host: 'localhost', port: 3000 }
+  #下記を追記
+  config.action_mailer.default_url_options = { host: 'localhost', port: 3000 }
 ...
+end
+```
+
+2. Rails起動時のルートURLを指定しましょう。今現段階で`rails server`コマンドによりRailsプロジェクトを起動し、`http://localhost:3000`にアクセスすると下記の画面になると思います。
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/root_page.jpg)
+これはRailsのデフォルトページですね。`http://localhost:3000`にアクセスしたら自分のサービスのページを表示して欲しいですよね。その設定を行いましょう。
+```
+vim config/routes.rb
+```
+```
+Rails.application.routes.draw do
+  #下記を追記
+  root :to => "notes#index"
+  ...
 end
 ```
