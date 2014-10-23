@@ -246,7 +246,8 @@ rails g devise:views
 ```
 たくさんのViewが作成されました！これららのViewを編集することでカスタマイズができます。
 ###5. ログインユーザの認証 + Sign Outリンクの追加###
-ログインしたユーザのみ自分が作成したページにアクセスできるようにするためには`application_controller.rb`で以下の設定を行います。`application_controller.rb`に記述することによって全てのコントローラで適用されるようになります。
+ログインしたユーザのみ自分が作成したページにアクセスできるようにするためには`application_controller.rb`で以下の設定を行います`application_controller.rb`に記述することによって全てのコントローラで適用されるようになります。
+
 ```
 vim app/controllers/application_controller.rb
 ```
