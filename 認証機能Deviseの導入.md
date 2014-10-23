@@ -245,5 +245,6 @@ rails g devise:views
       create    app/views/devise/mailer/unlock_instructions.html.erb
 ```
 たくさんのViewが作成されました！これららのViewを編集することでカスタマイズができます。
+###5. ログインユーザの認証 + Sign Outリンクの追加###
 
 ##ヘルパーメソッド
