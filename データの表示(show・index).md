@@ -16,7 +16,7 @@ cd ~/Desktop/catalengineer2014
 showアクションによって１つのノートの詳細(入力した内容)が見れるようになります。
 `vim`で`notes_controller.rb`を開き、以下のコードを追加入力してください。
 ```
-vim app/controller/notes_controller.rb
+vim app/controllers/notes_controller.rb
 ```
 ```Ruby
 class NotesController < ApplicationController
