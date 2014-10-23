@@ -14,7 +14,7 @@ cd ~/Desktop/catalengineer2014
 newアクションによって新しくノートを作成するための宣言、またフォームを作る事ができます。まずは、コントローラによって「新しくノートを作るよ！」と宣言します。<br>
 `vim`で`notes_controller.rb`を開き、以下のコードを入力してください。
 ```
-vim app/controller/notes_controller.rb
+vim app/controllers/notes_controller.rb
 ```
 ```Ruby
 class NotesController < ApplicationController
@@ -138,7 +138,7 @@ edit_note GET    /notes/:id/edit(.:format) notes#edit
 ![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/new_error.jpg)
 それではcreate アクションを作成しましょう。`vim`で`notes_controller.rb`を開き、以下のコードを入力してください。
 ```
-vim app/controller/notes_controller.rb
+vim app/controllers/notes_controller.rb
 ```
 ```Ruby
 class NotesController < ApplicationController
