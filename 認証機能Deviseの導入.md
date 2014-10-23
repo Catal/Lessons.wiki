@@ -115,8 +115,9 @@ User(id: integer, email: string, encrypted_password: string, reset_password_toke
 
 できた！
 ###セットアップ
-`catalengineer2014`ディレクトリに移動してください。
-1. RailsプロジェクトのデフォルトのURLを指定しましょう。
+`catalengineer2014`ディレクトリに移動してください。<br>
+
+(1) RailsプロジェクトのデフォルトのURLを指定しましょう。
 ```
 vim config/environments/development.rb
 ```
@@ -128,8 +129,8 @@ Rails.application.configure do
 end
 ```
 
-2. Rails起動時のルートURLを指定しましょう。今現段階で`rails server`コマンドによりRailsプロジェクトを起動し、`http://localhost:3000`にアクセスすると下記の画面になると思います。
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/root_rails_page.jpg)
+(2) Rails起動時のルートURLを指定しましょう。今現段階で`rails server`コマンドによりRailsプロジェクトを起動し、`http://localhost:3000`にアクセスすると下記の画面になると思います。
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/root_rails_page.jpg)<br>
 これはRailsのデフォルトページですね。`http://localhost:3000`にアクセスしたら自分のサービスのページを表示して欲しいですよね。その設定を行いましょう。
 ```
 vim config/routes.rb
@@ -142,14 +143,15 @@ Rails.application.routes.draw do
 end
 ```
 `rails server`コマンドでRailsサーバーを起動して`http://localhost:3000`にアクセスしてみてください。
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/root_note_index.jpg)
-Noteモデルの一覧ページ(index)が表示されるようになりましたね！
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/root_note_index.jpg)<br>
+Noteモデルの一覧ページ(index)が表示されるようになりましたね！<br>
 
-3. Notice, Alertメッセージを表示させよう。Userがパスワードを入力した時などAlertメッセージを出したいですね。さらにログインした時などNoticeメッセージを表示させたいですね。
-* Alertの一例
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/alert.jpg)
-* Noticeの一例
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/notice.jpg)
+(3) Notice, Alertメッセージを表示させよう。Userがパスワードを入力した時などAlertメッセージを出したいですね。さらにログインした時などNoticeメッセージを表示させたいですね。<br>
+**Alertの一例**<br>
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/alert.jpg)<br>
+**Noticeの一例**<br>
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/notice.jpg)<br>
+
 それでは設定を行いましょう。
 ```
 vim app/views/layouts/application.html.erb
@@ -165,5 +167,39 @@ vim app/views/layouts/application.html.erb
 
 </body>
 ...
-
 ```
+これでオッケーです！<br>
+**Alert**<br>
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/alert_local.jpg)<br>
+**Notice**<br>
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/notice_local.jpg)<br>
+
+(4) Viewを編集できるようにしよう。これらのログイン画面やサインアップ画面はCSSなど適用されていないので地味ですね。これらを編集するためにViewをカスタマイズするためにDeviseのViewを作成しましょう！
+```
+rails g devise:views
+```
+```ruby
+#実行結果
+      invoke  Devise::Generators::SharedViewsGenerator
+      create    app/views/devise/shared
+      create    app/views/devise/shared/_links.html.erb
+      invoke  form_for
+      create    app/views/devise/confirmations
+      create    app/views/devise/confirmations/new.html.erb
+      create    app/views/devise/passwords
+      create    app/views/devise/passwords/edit.html.erb
+      create    app/views/devise/passwords/new.html.erb
+      create    app/views/devise/registrations
+      create    app/views/devise/registrations/edit.html.erb
+      create    app/views/devise/registrations/new.html.erb
+      create    app/views/devise/sessions
+      create    app/views/devise/sessions/new.html.erb
+      create    app/views/devise/unlocks
+      create    app/views/devise/unlocks/new.html.erb
+      invoke  erb
+      create    app/views/devise/mailer
+      create    app/views/devise/mailer/confirmation_instructions.html.erb
+      create    app/views/devise/mailer/reset_password_instructions.html.erb
+      create    app/views/devise/mailer/unlock_instructions.html.erb
+```
+たくさんのViewが作成されました！
