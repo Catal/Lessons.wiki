@@ -116,13 +116,13 @@ Noteモデルの一覧ページ(index)が表示されるようになりました
 ```
 vim app/views/layouts/application.html.erb
 ```
-```ruby
+```css
 ...
 <body>
-  #下記の２行を追記
+  //下記の２行を追記
   <p class="notice"><%= notice %></p>
   <p class="alert"><%= alert %></p>
-　
+  
   <%= yield %>
 
 </body>
