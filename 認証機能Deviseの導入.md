@@ -119,7 +119,7 @@ vim app/views/layouts/application.html.erb
 ```css
 ...
 <body>
-  //下記の２行を追記
+  /*下記の２行を追記*/
   <p class="notice"><%= notice %></p>
   <p class="alert"><%= alert %></p>
   
