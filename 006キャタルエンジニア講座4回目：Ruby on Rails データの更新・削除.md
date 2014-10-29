@@ -4,3 +4,4 @@
 * [データの削除(destroy)](https://github.com/CatalEngineer03/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E5%89%8A%E9%99%A4(destroy))
 
 ### 講座課題
+Group,Profileモデルのedit, update, destroyを自宅学習で実装したNoteモデルのedit, update, destroyを参考にして作成してください。<br>
