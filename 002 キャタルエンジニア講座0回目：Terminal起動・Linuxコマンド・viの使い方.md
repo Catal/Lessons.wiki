@@ -74,6 +74,6 @@ github for macを見ると
 1. 自分の名前のディレクトリに移動する
 2. ターミナルでgit pull origin masterと入力し、アップロード先のファイルと自分のファイルの同期作業を行う
 3. git add . をターミナルで入力する
-4. git commit -t "message" をターミナルで入力する(messageは自分のアップロードに対するコメント)
+4. git commit -m "message" をターミナルで入力する(messageは自分のアップロードに対するコメント)
 5. git push origin master でアップロードを行う
 ```
