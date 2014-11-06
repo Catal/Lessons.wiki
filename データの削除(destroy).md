@@ -22,6 +22,7 @@ def destroy
   @note = Note.find(params[:id])
   @note.destroy
   redirect_to notes_path
+end
 ```
 > ## コード解説
 > 今回は保存されているノートの情報を1つ削除するので、前回と同様に、まずfindを使って削除するノートのオブジェクトをNoteモデルのidで検索します。<br>
