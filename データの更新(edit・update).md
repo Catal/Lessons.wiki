@@ -44,7 +44,6 @@ vim app/views/notes/edit.html.erb
 
 <%= form_for(@note) do |f| %>
   <h3><%= f.label :date %></h3>
-  <%# DateTime.now.strftime('%Y-%m-%d') %>
   <%= f.date_select :date %>
 
   <h3><%= f.label :title %></h3>
