@@ -31,7 +31,7 @@ rake routes
 ```
 このようにHTTPメソッドがそれぞれ指定されていますね！
 
-**その2　１つのアクション(Getメソッド)に１つのページが存在する**
+**その2　１つのアクション(Getメソッド)に１つのページが存在する**<br>
 あるコントローラに新しいアクションを記述すると、それがGetメソッドであればそのアクションに相当するビューのページが存在します。アクションは以下のように記述します。
 ```ruby
 #コントローラ内
@@ -41,7 +41,7 @@ end
 ```
 コントローラに記述されているindex, show, edit, newは全てGetメソッドのアクションでありそのページは必ず存在しますね！ちなみにcreate, update, destroyアクションはそれぞれPOST,PUT,DELETEメソッドであるので内部の処理となります。<br>
 それでは新しいアクションをNoteコントローラに作成しましょう！新しいアクションの作成は3ステップあります！
-ターミナルを開いてRailsプロジェクトのディレクトリに移動をし以下のコマンドを入力してください。<br>
+ターミナルを開いてRailsプロジェクトのディレクトリに移動をし以下のコマンドを入力してください。*下記の全ての'takeshi'という文字列は自分の名前に置き換えてください！<br>
 _Step 1. コントローラにアクションを記述する_<br>
 ```
 vim app/controller/notes_controller.rb
@@ -74,17 +74,47 @@ _Step 3. ビューの作成_
 vim app/views/notes/takeshi.html.erb
 ```
 ```ruby
-<html>
-  <body>
-    Hello, my name is takeshi
-  </body>
-</html>
+  Hello, my name is takeshi
 ```
 これで完成です！それではルーティングで設定したURLにアクセスしてみましょう！<br>
-```
+```ruby
 localhost:3000/notes/takeshi
 ```
 https://github.com/CatalEngineer03/Lessons/blob/master/lesson-sensenoteclone1/:notes:takeshi.png
 完成です！
 ![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/lesson-1/images/class_work.png)<br>
-###Railsコンソールを使ってみよう！
+**その3　１つのアクションに使われた変数はそのアクションのビューで使用できる***<br>
+先ほど作成した自分の名前のアクションはNoteコントローラに記述されていますね。<br>
+例えばnoteテーブルの中の情報を全て表示したい時、以下のように記述します。*事前に`localhost:3000/notes/new`で複数のレコードを作成しといてください！
+```
+vim app/controller/notes_controller.rb
+```
+```
+def takeshi
+  @takeshi_notes = Note.all
+end
+```
+ここで`@muto`はオブジェクトと呼び、Noteモデルの全てのレコードをこの変数の中に格納しています。名前はなんでも良いのです！このオブジェクトの中に全ての情報が入っているということで、これらをビューで出力しましょう。ちなみに`@muto`はそのアクションのビュー(takeshi.html.erb)でしか使用することができません！
+```
+vim app/views/notes/takeshi.html.erb
+```
+```
+<% @takeshi_notes.each do |note| %>
+  <%= note.body %><br>
+<% end %>
+```
+> コード解説
+```
+<% オブジェクト.each do |変数| %>
+  ...
+<% end %>
+```
+これはJavascriptでいうfor文と同じ仕組みです。全ての情報がオブジェクトに入っているので、1つずつの要素を抽出して変数として格納し、1つずつ表示するようにしています！
+
+```
+localhost:3000/notes/takeshi
+```
+にアクセスしてみてください！
+
+
+良く理解できたでしょうか？コントローラとビューは関係性があり、それに沿って作成していかなくてはならないのです。
