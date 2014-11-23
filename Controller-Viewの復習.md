@@ -33,7 +33,7 @@ rake routes
 
 **その2　１つのアクション(Getメソッド)に１つのページが存在する**
 あるコントローラに新しいアクションを記述すると、それがGetメソッドであればそのアクションに相当するビューのページが存在します。アクションは以下のように記述します。
-```
+```ruby
 #コントローラ内
 def アクション
  処理
@@ -61,7 +61,7 @@ _Step 2.  ルーティングを設定する_
 ```
 vim config/routes.rb
 ```
-```
+```ruby
 Rails.application.routes.draw do
   ...
   get '/notes/takeshi', to: 'notes#takeshi'
@@ -73,7 +73,7 @@ _Step 3. ビューの作成_
 ```
 vim app/views/notes/takeshi.html.erb
 ```
-```
+```ruby
 <html>
   <body>
     Hello, my name is takeshi
