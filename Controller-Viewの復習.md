@@ -40,7 +40,9 @@ def アクション
 end
 ```
 コントローラに記述されているindex, show, edit, newは全てGetメソッドのアクションでありそのページは必ず存在しますね！ちなみにcreate, update, destroyアクションはそれぞれPOST,PUT,DELETEメソッドであるので内部の処理となります。<br>
-それでは新しいアクションをNoteコントローラに記述しましょう。ターミナルを開いてRailsプロジェクトのディレクトリに移動をし以下のコマンドを入力してください。<br>
+それでは新しいアクションをNoteコントローラに記述しましょう。新しいアクションの作成は3ステップあります！
+ターミナルを開いてRailsプロジェクトのディレクトリに移動をし以下のコマンドを入力してください。<br>
+_Step 1. コントローラにアクションを記述する_
 ```
 vim app/controller/notes_controller.rb
 ```
@@ -54,9 +56,11 @@ class NotesController < ApplicationController
   ...
 end
 ```
+_Step 2.  ルーティングを設定する_
 自分の名前のアクションのルーティングを設定しなければならないので、Getメソッドで指定しましょう。
 ```
 vim config/routes.rb
+```
 ```
 Rails.application.routes.draw do
   ...
@@ -64,11 +68,16 @@ Rails.application.routes.draw do
   ...
 end
 ```
+_Step 3. ビューの作成_
 そして最後にビューを作成しましょう。
 ```
 vim app/views/notes/takeshi.html.erb
 ```
-```html
-hello my name is takeshi
+```
+<html>
+  <body>
+    Hello, my name is takeshi
+  </body>
+</html>
 ```
 ###Railsコンソールを使ってみよう！
