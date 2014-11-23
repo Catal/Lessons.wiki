@@ -1,4 +1,4 @@
-## ControllerとViewの関係を深く探ろう！
+## ControllerとViewを深く探ろう！
 皆さん今までの講義からコントローラとビューの関係をどのくらい理解できたでしょうか。多分まだ良く理解できていない所もあると思います。Railsには多くの規則があるのですが、Model(モデルは次回以降で説明します。)とControllerとViewを理解することが出来れば自分でサービスを作ることができます！そして、複雑に見えるかもしれないのですが、「なんだし！」というほど実はとても簡単なんです。この講義は今まで以上に考えながら慎重にやってみてください<br>
 
 **項目内容**<br>
@@ -40,9 +40,9 @@ def アクション
 end
 ```
 コントローラに記述されているindex, show, edit, newは全てGetメソッドのアクションでありそのページは必ず存在しますね！ちなみにcreate, update, destroyアクションはそれぞれPOST,PUT,DELETEメソッドであるので内部の処理となります。<br>
-それでは新しいアクションをNoteコントローラに記述しましょう。新しいアクションの作成は3ステップあります！
+それでは新しいアクションをNoteコントローラに作成しましょう！新しいアクションの作成は3ステップあります！
 ターミナルを開いてRailsプロジェクトのディレクトリに移動をし以下のコマンドを入力してください。<br>
-_Step 1. コントローラにアクションを記述する_
+_Step 1. コントローラにアクションを記述する_<br>
 ```
 vim app/controller/notes_controller.rb
 ```
@@ -56,7 +56,7 @@ class NotesController < ApplicationController
   ...
 end
 ```
-_Step 2.  ルーティングを設定する_
+_Step 2.  ルーティングを設定する_<br>
 自分の名前のアクションのルーティングを設定しなければならないので、Getメソッドで指定しましょう。
 ```
 vim config/routes.rb
@@ -64,12 +64,12 @@ vim config/routes.rb
 ```ruby
 Rails.application.routes.draw do
   ...
+  #get 'URL', to: 'コントローラ名#アクション名'
   get '/notes/takeshi', to: 'notes#takeshi'
   ...
 end
 ```
 _Step 3. ビューの作成_
-そして最後にビューを作成しましょう。
 ```
 vim app/views/notes/takeshi.html.erb
 ```
@@ -80,4 +80,11 @@ vim app/views/notes/takeshi.html.erb
   </body>
 </html>
 ```
+これで完成です！それではルーティングで設定したURLにアクセスしてみましょう！<br>
+```
+localhost:3000/notes/takeshi
+```
+https://github.com/CatalEngineer03/Lessons/blob/master/lesson-sensenoteclone1/:notes:takeshi.png
+完成です！
+![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/lesson-1/images/class_work.png)<br>
 ###Railsコンソールを使ってみよう！
