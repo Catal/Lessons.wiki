@@ -54,4 +54,21 @@ class NotesController < ApplicationController
   ...
 end
 ```
+自分の名前のアクションのルーティングを設定しなければならないので、Getメソッドで指定しましょう。
+```
+vim config/routes.rb
+```
+Rails.application.routes.draw do
+  ...
+  get '/notes/takeshi', to: 'notes#takeshi'
+  ...
+end
+```
+そして最後にビューを作成しましょう。
+```
+vim app/views/notes/takeshi.html.erb
+```
+```
+hello my name is takeshi
+```
 ###Railsコンソールを使ってみよう！
