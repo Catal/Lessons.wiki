@@ -3,7 +3,6 @@
 
 **項目内容**<br>
 1. [ControllerとViewを深く知ろう！！](https://github.com/CatalEngineer03/Lessons/wiki/Controller-Viewの復習#ControllerとViewを深く知ろう！)<br>
-2. [Railsコンソールを使ってみよう!](https://github.com/CatalEngineer03/Lessons/wiki/Controller-Viewの復習#railsコンソールを使ってみよう)<br>
 ***
 
 ###ControllerとViewを深く知ろう！
