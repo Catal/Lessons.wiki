@@ -68,7 +68,7 @@ end
 ```
 vim app/views/notes/takeshi.html.erb
 ```
-```
+```html
 hello my name is takeshi
 ```
 ###Railsコンソールを使ってみよう！
