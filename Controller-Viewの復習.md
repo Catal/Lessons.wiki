@@ -80,9 +80,9 @@ vim app/views/notes/takeshi.html.erb
 ```ruby
 localhost:3000/notes/takeshi
 ```
-https://github.com/CatalEngineer03/Lessons/blob/master/lesson-sensenoteclone1/:notes:takeshi.png
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-sensenoteclone1/:notes:takeshi.png)<br>
 完成です！
-![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/lesson-1/images/class_work.png)<br>
+
 **その3　１つのアクションに使われた変数はそのアクションのビューで使用できる***<br>
 先ほど作成した自分の名前のアクションはNoteコントローラに記述されていますね。<br>
 例えばnoteテーブルの中の情報を全て表示したい時、以下のように記述します。*事前に`localhost:3000/notes/new`で複数のレコードを作成しといてください！
