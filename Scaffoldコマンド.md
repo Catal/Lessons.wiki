@@ -6,7 +6,7 @@
 **項目内容**<br>
 1. [Scaffoldを使って爆速でMVCを作る](https://github.com/CatalEngineer03/Lessons/wiki/Scaffold%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89#scaffold%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E7%88%86%E9%80%9F%E3%81%A7mvc%E3%82%92%E4%BD%9C%E3%82%8B)<br>
 2. [bootswatchを適用させる](https://github.com/CatalEngineer03/Lessons/wiki/Scaffold%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89#bootswatch%E3%82%92%E9%81%A9%E7%94%A8%E3%81%95%E3%81%9B%E3%82%8B)<br>
-3. [テーブルにカラムを追加してみる]()
+3. [テーブルにカラムを追加してみる](https://github.com/CatalEngineer03/Lessons/wiki/Scaffold%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89#%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E3%81%AB%E3%82%AB%E3%83%A9%E3%83%A0%E3%82%92%E8%BF%BD%E5%8A%A0%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B)
 ***
 
 ### Scaffoldを使って爆速でMVCを作る
