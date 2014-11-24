@@ -5,7 +5,7 @@
 
 **項目内容**<br>
 1. [Scaffoldを使って爆速でMVCを作る]()<br>
-2. [bootstrapを一瞬で適用させる]()<br>
+2. [bootstrapを適用させる]()<br>
 3. [テーブルにカラムを追加してみる]()
 ***
 
@@ -34,7 +34,21 @@
 これでNote、Group、ProfileのMVCが実装できました！<br>
 このようにRuby on Railsには便利なコマンドがたくさんあるので、調べてみると自分がやりたいことのショートカットが見つかるかもしれません！
 
-### bootstrapを一瞬で適用させる
+### bootswatchを適用させる
+今回はこの新しく作ったプロジェクトにbootswatchというデザインを一瞬で適用させてみたいと思います！<br>
+[bootswatch](http://bootswatch.com/)は様々なデザインのセットを提供しており、どのようなデザインのサイトを作りたいかによってデザインのテンプレートを選べるような形式になっています。今回はsensenoteでも使われているlumenというデザインを使って説明していきたいと思いますが、自分が気に入ったデザインがあればこれから先のコマンドやコードでlumenというのが出てきた場合、そこを自分が気に入ったデザインの名前に置き換えれば実装できます！<br>
+<br>
+まずbootswatchを導入しましょう！Gemfileを編集し、
+```
+gem 'twitter-bootswatch-rails', '~> 3.1.1'
+gem 'twitter-bootswatch-rails-helpers'
+gem 'less-rails'
+gem 'therubyracer', platforms: :ruby
+```
+を追記して`bundle install`コマンドを入力してください！<br>
+> もし`variable @zindex-modal-background is undefined`のようなエラーが出た場合、`app/assets/stylesheets/lumen`の中の`variable.less`に以下の画像の様に`@zindex-modal:`の下に追記してください。
+
+次にbootswatchのジェネレータを使ってテーマを適用するために必要なファイルを生成しましょう。
 
 
 ### テーブルにカラムを追加してみる
