@@ -4,7 +4,7 @@
 ぜひこのコマンドを試してみて、Ruby on Railsの力を見てみましょう！
 
 **項目内容**<br>
-1. [Scaffoldを使って爆速でMVCを作る]()<br>
+1. [Scaffoldを使って爆速でMVCを作る](https://github.com/CatalEngineer03/Lessons/wiki/Scaffold%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89#scaffold%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E7%88%86%E9%80%9F%E3%81%A7mvc%E3%82%92%E4%BD%9C%E3%82%8B)<br>
 2. [bootstrapを適用させる]()<br>
 3. [テーブルにカラムを追加してみる]()
 ***
