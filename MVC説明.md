@@ -29,3 +29,6 @@ Viewはページの表示に特化した要素です。ウェブのページの�
 ## Controllerとは
 Controllerはユーザの入力を受け取り、必要に応じてModelやViewにその情報を受け渡すための要素です。<br>
 Controllerではデータのやりとりをするための架け橋になるような要素なので、データの書き換え、実際のページの表示などは行いません。
+
+## MVCのイメージ図
+![MVCimage](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-2/images/MVCfig.001.jpg)
