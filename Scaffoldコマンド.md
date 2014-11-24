@@ -31,6 +31,11 @@
 ![profile scaffold](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-sensenoteclone1/scaffold_profile.png)
 **Profile Scaffold出力**
 ![profile scaffold output](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-sensenoteclone1/profile_scaffold_output.png)
+次に`rake db:migrate`コマンドを使ってgenerateコマンドから作成したmigrationファイルを用いてデータベースに反映させましょう！以下は実行したあとの出力です。
+![rake migration file](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-sensenoteclone1/migrate.png)
+最後にconfigの中のroutes.rbに`root 'notes#index'`と以下のように追記します。
+![routeconfig](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-sensenoteclone1/routeconfig_root.png)
+
 これでNote、Group、ProfileのMVCが実装できました！<br>
 このようにRuby on Railsには便利なコマンドがたくさんあるので、調べてみると自分がやりたいことのショートカットが見つかるかもしれません！
 
@@ -48,7 +53,36 @@ gem 'therubyracer', platforms: :ruby
 を追記して`bundle install`コマンドを入力してください！<br>
 > もし`variable @zindex-modal-background is undefined`のようなエラーが出た場合、`app/assets/stylesheets/lumen`の中の`variable.less`に以下の画像の様に`@zindex-modal:`の下に追記してください。
 
-次にbootswatchのジェネレータを使ってテーマを適用するために必要なファイルを生成しましょう。
+![@zindex-modal-background](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-sensenoteclone1/%40zindex-modal-background.png)
 
+次にbootswatchのジェネレータを使ってテーマを適用するために必要なファイルを生成しましょう。
+```
+rails g bootswatch:install lumen
+rails g bootswatch:import lumen
+rails g bootswatch:layout lumen
+```
+> 実行中に上書きをするかどうか聞かれる場合もありますが、上書きするようにしてください。
+次にapp/assets/stylesheetsのapplication.cssを以下のように
+
+![application.css](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-sensenoteclone1/application.css.png)
+
+app/assets/javascriptsのapplication.jsを以下のように追記してください。
+
+![application.js](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-sensenoteclone1/application.js.png)
+
+これでbootswatchが使えるようになりました！<br>
+あとは[bootswatch](http://bootswatch.com/)のサイトに従ってデザインを導入してみてください！
 
 ### テーブルにカラムを追加してみる
+これまでModelをgenerateコマンドで作成した場合、migrationファイルというものができて、それを用いることによってデータベースにテーブルを作成するといった手順を踏んできたと思います。<br>
+開発をしていると、そのテーブルにさらに情報を盛り込みたくなる時が出てくるかもしれません。その場合、どうすれば既存のテーブルにカラムを追加できるのでしょうか。今回はgenerateコマンドを使って、テーブルにカラムを追加するmigrationファイルを作成し、それをデータベースに反映させる方法を見ていきたいと思います。<br>
+今回は例として、自分の名前カラムをNoteモデルに追加してみたいと思います。例ではindigolainという名前のカラムを追加していきたいと思いますので、それぞれ自分の名前に置き換えて実装してみてください！<br>
+まずgenerateコマンドでmigrationファイルを作ります。
+![generate migration file](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-sensenoteclone1/generatemigrationfile.png)
+出力はこのようになります。
+![generate migration file output](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-sensenoteclone1/generatemigrationfile_output.png)
+ここで`rake db:migration`を行うことによってデータベースに反映させます。
+![myname rake output](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-sensenoteclone1/my_name_migration_output.png)
+これでNoteテーブルへとカラムが追加されました！<br><br>
+
+以上でScaffoldの項目は終わりです！その他にも様々な便利で、開発をスピードアップしてくれるコマンドがあるので、検索して試してみると良いでしょう！おつかれさまでした！
