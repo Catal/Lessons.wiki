@@ -9,11 +9,32 @@
 3. [テーブルにカラムを追加してみる]()
 ***
 
-###　Scaffoldを使って爆速でMVCを作る
+### Scaffoldを使って爆速でMVCを作る
 これまでは一つ一つコマンドを入力してModel、View、Controllerをそれぞれ作ってきました。しかしScaffoldを使うとコマンドを一つ入力することでMVC全てを作ってくれます！<br>
-そのためにまず新しいRailsプロジェクトを作成しましょう！今回はsensenotecloneこれまでやってきた通り、自分の名前のディレクトリの中で、`rails new sensenoteclone`
+そのためにまず新しいRailsプロジェクトを作成しましょう！今回はsensenotecloneこれまでやってきた通り、自分の名前のディレクトリの中で、`rails new sensenoteclone`とコマンドを入力してください。
 ![new project](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-sensenoteclone1/sensenoteclone_new.png)
-
+出力はこのようになるかと思います。
+![new project output](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-sensenoteclone1/sensenoteclone_new_output.png)
+完了したらさっそくScaffoldコマンドを使っていきましょう！<br>
+さっそくNoteのMVCを一気にScaffoldコマンドを使って作ってみます！下のようにコマンドを入力してみてください。
+![note scaffold](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-sensenoteclone1/scaffold_note.png)
+出力はこのようになると思います。
+![note scaffold output](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-sensenoteclone1/note_scaffold_output.png)
+これだけでNotesのMVCが完成しました！これまでやっていた作業と比べると本当に比べ物にならないぐらい爆速で実装できることができたかと思います。それぞれのファイルが正しくできているかファイルをvimで開いて確認すると良いかと思います。<br>
+続けてGroupやProfileのMVCも作成していきましょう！<br>
+コマンドと出力はそれぞれ以下のようになります！<br>
+**Group Scaffold**
+![group scaffold](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-sensenoteclone1/scaffold_group.png)
+**Group Scaffold出力**
+![group scaffold output](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-sensenoteclone1/group_scaffold_output.png)
+**Profile Scaffold**
+![profile scaffold](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-sensenoteclone1/scaffold_profile.png)
+**Profile Scaffold出力**
+![profile scaffold output](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-sensenoteclone1/profile_scaffold_output.png)
+これでNote、Group、ProfileのMVCが実装できました！<br>
+このようにRuby on Railsには便利なコマンドがたくさんあるので、調べてみると自分がやりたいことのショートカットが見つかるかもしれません！
 
 ### bootstrapを一瞬で適用させる
+
+
 ### テーブルにカラムを追加してみる
