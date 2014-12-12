@@ -24,14 +24,14 @@
 rails c
 ```
 と入力してください。以下の様になると思います。
-![rails console]()
+![rails console](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-8/rails_console.png)
 これはrails consoleというものが起動している状態です。これについては、今回の講義の次の項目で詳しい説明をしたいと思います。<br>
 この状態で
 ```
 ActiveRecord::Base.connection.tables
 ```
 と入力してください。以下の様な出力が出てくると思います。
-![tables]()
+![tables](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-8/tables.png)
 これはそのプロジェクトに存在するテーブルの名前の一覧になります。Usersテーブルができているのが確認できたら、
 ```
 exit
@@ -41,13 +41,13 @@ exit
 
 いよいよprofileとuserのassociationの設定をモデルファイルを編集して行います。<br>
 user has one profileを設定したい場合、appディレクトリの下のmodelsディレクトリにあるuser.rbを以下の様に編集します。
-![user has one profile]()
+![user has one profile](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-8/user_has_one_profile.png)
 ```
 has_one :profile
 ```
 という文言が追加されたかと思います。associationを設定する場合、このように、上の方でリストアップした関係性を示す文言、半角スペース、:をつけた関係性を持つモデルの名前の単数系といったように記述します。<br>
 同様に、user belongsTo one profileの場合は、user.rbがある同じディレクトリ内のprofile.rbを以下の様に編集します。
-![profile belongsTo one profile]()
+![profile belongsTo one profile](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-8/profile_belongs_to_user.png)
 こちらも
 ```
 belongs_to :user
@@ -64,11 +64,11 @@ rails g model GroupUser group_id:integer user_id:integer
 この中間テーブルを作成しただけではまだassociationは実装できてはいません。それぞれのモデルに対して、このassociationを設定するための文言を記述してあげる必要があります。<br>
 これらの文言はそれぞれ<br>
 group.rbに
-![HABTM group]()
+![HABTM group](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-8/HABTM_group.png)
 user.rbに
-![HABTM user]()
+![HABTM user](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-8/HABTM_user.png)
 group_user.rbに
-![HABTM group_user]()
+![HABTM group_user](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-8/HABTM_group_user.png)
 の様に記述してあげれば実装できることになります。<br>
 多対多はHABTMのはずなのに、has_manyとthroughという記述になっていることに気づいたと思います。Ruby on Railsでは、このように記述することによって、HABTM関係が示せる、という決まりがあります。なので、多対多を表現したい場合には、中間テーブルのモデルファイルにbelongs_to、半角スペース、:中間となっているテーブルの名前の単数系、の様な文言をテーブル毎に書いてあげる必要があります。<br>
 また、中間テーブルによって結びつけられたテーブルは、has_many、半角スペース、:中間テーブルの名前の複数形と、has_many、半角スペース、:HABTMの関係を持つテーブルの複数形、コンマ、半角スペース、:through =>、半角スペース、:中間テーブルの名前の複数形といったように記述してあげる必要があります。これを記述すると、それらのテーブルはHABTMの関係になっている、という様に見なされるようになります！<br>
@@ -89,7 +89,7 @@ validationはモデルファイルに決まった文言を書くことによっ�
 * exclusion
 
 今回は例として、presenceについて取り扱っていきたいと思います。presenceはフォーム等でその項目が入力されているかどうかをチェックしてくれるvalidationの機能です。例えば、新規にnoteを作成する場合、titleは絶対何かしらを登録しておいて欲しいとします。その場合には、以下の様に記述してあげることによって、登録する時にtitleが存在しているかしていないかのチェックをし、存在しなければそれをエラーとして返してくれるようになります。
-![validate presence]()
+![validate presence](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-8/validate_presence.png)
 
 この他にも他の登録されているデータと被りがないかチェックをしてくれるuniquenessや、入力の長さを指定できるlengthなど、様々なvalidationの種類があるのでチェックして見ましょう！
 > 詳しくは[公式ドキュメント](http://guides.rubyonrails.org/active_record_validations.html)
