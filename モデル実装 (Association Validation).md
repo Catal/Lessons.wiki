@@ -1,4 +1,4 @@
-## モデル実装(Association Validation 設定)
+## モデル実装(Association Validation)
 モデルはMVCの中でデータベースとやりとりをする箇所であると[MVC説明](https://github.com/CatalEngineer03/Lessons/wiki/MVC%E8%AA%AC%E6%98%8E)で紹介しました。本項目では、sensenoteを例に、associationやvalidationを設定することでモデルを実装していきたいと思います。
 
 **項目内容**<br>
