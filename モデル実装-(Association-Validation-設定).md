@@ -2,7 +2,7 @@
 モデルはMVCの中でデータベースとやりとりをする箇所であると[MVC説明](https://github.com/CatalEngineer03/Lessons/wiki/MVC%E8%AA%AC%E6%98%8E)で紹介しました。本項目では、sensenoteを例に、associationやvalidationを設定することでモデルを実装していきたいと思います。
 
 **項目内容**<br>
-1. [Association]()<br>
+1. [Association](https://github.com/CatalEngineer03/Lessons/wiki/%E3%83%A2%E3%83%87%E3%83%AB%E5%AE%9F%E8%A3%85-(Association-Validation-%E8%A8%AD%E5%AE%9A)#association%E3%81%AE%E3%82%BF%E3%82%A4%E3%83%97)<br>
 2. [Validation]()<br>
 3. [設定]()
 ***
