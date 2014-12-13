@@ -25,7 +25,7 @@ irb(main):001:0> Note.all
 #<Note id: 3, title: "testing", body: "testing-body", date: "2014-10-23 13:34:00", created_at: "2014-11-23 13:34:26", updated_at: "2014-11-23 13:34:26">
 ]>
 ```
-今現在のNoteテーブルには3つのレコードが登録されていることが確認できます。見にくいのですが、`id`,`title`,`body`,`date`,`created_at`,`updated_at`のカラムのデータが入っていますね。以下の画面と同じ内容ですね！
+今現在のNoteテーブルには3つのエントリーが登録されていることが確認できます。見にくいのですが、`id`,`title`,`body`,`date`,`created_at`,`updated_at`のカラムのデータが入っていますね。以下の画面と同じ内容ですね！
 ![index](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/lesson-8/notes_index.jpg)<br>
 このようにGUIとCUIの違いとも言えるでしょう。<br>
 
@@ -102,6 +102,7 @@ irb(main):003:0> Note.all
 #<Note id: 2, title: "hello", body: "hello2", date: "2014-11-23 13:34:00", created_at: "2014-11-23 13:34:07", updated_at: "2014-11-23 13:34:07">, 
 #<Note id: 3, title: "testing", body: "testing-body", date: "2014-10-23 13:34:00", created_at: "2014-11-23 13:34:26", updated_at: "2014-11-23 13:34:26">]>
 ```
-しっかりとidが4のレコードが削除されていることがわかります！<br>
+しっかりとidが4のエントリーが削除されていることがわかります！<br>
 
 ###データを条件検索しよう！
+以前も行いましたが、条件検索を行うときにはwhereメソッドを用います。第6回目の講義の講座課題でやったデータの条件検索もrails consoleコマンドで起動したコマンドラインで確認することができるのです。
