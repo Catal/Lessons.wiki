@@ -143,3 +143,17 @@ irb(main):006:0> Note.take(2)
 #<Note id: 1, title: "Takeshi's Plan", body: "Lunch with Uehara", date: "2014-11-20 10:20:00", created_at: "2014-11-20 05:19:26", updated_at: "2014-11-20 05:20:57">, 
 #<Note id: 2, title: "hello", body: "hello2", date: "2014-11-23 13:34:00", created_at: "2014-11-23 13:34:07", updated_at: "2014-11-23 13:34:07">
 ]
+* [超複雑] エントリーをdateを基準に並び替えをして、一番最近入力したものを一番上から表示し、その中での11/10以降のエントリーを検索し、その中の一番最近のエントリーのタイトルを表示
+```
+Note.all.order('date DESC').where('created_at > 2014-11-10').first.title
+```
+```ruby
+#実行結果
+irb(main):015:0> Note.all.order('date DESC').where('created_at > 2014-11-10').first.title
+  Note Load (0.3ms)  SELECT  "notes".* FROM "notes"  WHERE (created_at > 2014-11-10)  ORDER BY date DESC LIMIT 1
+=> "hello"
+```
+
+このようにRails Consoleではデータを作成、削除をすることができ、かつ条件付きでのエントリーの検索をすることができます。<br>
+いや〜便利ですな！
+
