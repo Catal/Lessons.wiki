@@ -3,7 +3,7 @@ Railsアプリケーションとコマンドラインでやりとりするため
 例えばNoteコントローラのindexアクションに書くメソッド`Note.all`には何のデータが入っているのかを知ることができ、Railsアプリの開発においてはとても便利で必要不可欠なコマンドです。
 
 1. [データを作成・削除してみよう！](https://github.com/CatalEngineer03/Lessons/wiki/Rails-Console#%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E4%BD%9C%E6%88%90%E5%89%8A%E9%99%A4%E3%81%97%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)<br>
-2. [データを条件検索しよう！]()<br>
+2. [データを条件検索しよう！](https://github.com/CatalEngineer03/Lessons/wiki/Rails-Console#%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E6%9D%A1%E4%BB%B6%E6%A4%9C%E7%B4%A2%E3%81%97%E3%82%88%E3%81%86)<br>
 
 ***
 
