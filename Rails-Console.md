@@ -88,3 +88,13 @@ irb(main):002:0> note.destroy
    (9.3ms)  commit transaction
 => #<Note id: 4, title: "takeshi's life", body: "Greatest Life Ever!!!!", date: "2014-11-13 00:00:00", created_at: "2014-12-13 15:58:42", updated_at: "2014-12-13 15:58:42">
 ```
+ここで`Note.all`メソッドを用いてデータが削除されたのかを確認しましょう。
+```ruby
+irb(main):003:0> Note.all
+  Note Load (8.4ms)  SELECT "notes".* FROM "notes"
+=> #<ActiveRecord::Relation [
+#<Note id: 1, title: "Takeshi's Plan", body: "Lunch with Uehara", date: "2014-11-20 10:20:00", created_at: "2014-11-20 05:19:26", updated_at: "2014-11-20 05:20:57">, 
+#<Note id: 2, title: "hello", body: "hello2", date: "2014-11-23 13:34:00", created_at: "2014-11-23 13:34:07", updated_at: "2014-11-23 13:34:07">, 
+#<Note id: 3, title: "testing", body: "testing-body", date: "2014-10-23 13:34:00", created_at: "2014-11-23 13:34:26", updated_at: "2014-11-23 13:34:26">]>
+```
+しっかりとidが4のレコードが削除されていることがわかります！
