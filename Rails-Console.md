@@ -105,4 +105,21 @@ irb(main):003:0> Note.all
 しっかりとidが4のエントリーが削除されていることがわかります！<br>
 
 ###データを条件検索しよう！
-以前も行いましたが、条件検索を行うときにはwhereメソッドを用います。第6回目の講義の講座課題でやったデータの条件検索もrails consoleコマンドで起動したコマンドラインで確認することができるのです。
+以前も行いましたが、条件検索を行うときにはwhereメソッドを用います。他にもorder, limit, takeなど様々なメソッドが存在します。(詳しくは[Active Record Query Interface](http://guides.rubyonrails.org/active_record_querying.html))第6回目の講義の講座課題でやったデータの条件検索もrails consoleコマンドで起動したコマンドラインでも確認することができるのです。<br>
+幾つか簡単な例を見ていきましょう。
+* idが1のエントリーを検索
+```ruby
+Note.where(:id => 1)
+```
+```ruby
+#実行結果
+irb(main):004:0> Note.where(:id => 1)
+  Note Load (2.3ms)  SELECT "notes".* FROM "notes"  WHERE "notes"."id" = 1
+=> #<ActiveRecord::Relation [
+#<Note id: 1, title: "Takeshi's Plan", body: "Lunch with Uehara", date: "2014-11-20 10:20:00", created_at: "2014-11-20 05:19:26", updated_at: "2014-11-20 05:20:57">
+]>
+```
+* エントリーをdateを基準に並び替えをして、一番最近入力したものを一番上から表示させる
+```
+Note.all.order('lessons.startdate DESC')
+```
