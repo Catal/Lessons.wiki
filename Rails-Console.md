@@ -105,9 +105,9 @@ irb(main):003:0> Note.all
 しっかりとidが4のエントリーが削除されていることがわかります！<br>
 
 ###データを条件検索しよう！
-以前も行いましたが、条件検索を行うときにはwhereメソッドを用います。他にもorder, limit, takeなど様々なメソッドが存在します。(詳しくは[Active Record Query Interface](http://guides.rubyonrails.org/active_record_querying.html))第6回目の講義の講座課題でやったデータの条件検索もrails consoleコマンドで起動したコマンドラインでも確認することができるのです。<br>
+以前も行いましたが、条件検索を行うときにはwhereメソッドを用います。他にもorder, limit, takeなど様々なメソッドが存在します(詳しくは[Active Record Query Interface](http://guides.rubyonrails.org/active_record_querying.html))。実は第6回目の講義の講座課題でやったデータの条件検索もrails consoleコマンドで起動したコマンドラインでも確認することができるのです。<br>
 幾つか簡単な例を見ていきましょう。
-* idが1のエントリーを検索
+* idが1のエントリーを取得
 ```ruby
 Note.where(:id => 1)
 ```
@@ -119,7 +119,27 @@ irb(main):004:0> Note.where(:id => 1)
 #<Note id: 1, title: "Takeshi's Plan", body: "Lunch with Uehara", date: "2014-11-20 10:20:00", created_at: "2014-11-20 05:19:26", updated_at: "2014-11-20 05:20:57">
 ]>
 ```
-* エントリーをdateを基準に並び替えをして、一番最近入力したものを一番上から表示させる
+* エントリーをdateを基準に並び替えをして、一番最近入力したものを一番上から表示
+```ruby
+Note.all.order('date DESC')
 ```
-Note.all.order('lessons.startdate DESC')
+```ruby
+#実行結果
+irb(main):005:0> Note.all.order('date DESC')
+  Note Load (8.4ms)  SELECT "notes".* FROM "notes"   ORDER BY date DESC
+=> #<ActiveRecord::Relation [
+#<Note id: 2, title: "hello", body: "hello2", date: "2014-11-23 13:34:00", created_at: "2014-11-23 13:34:07", updated_at: "2014-11-23 13:34:07">, 
+#<Note id: 1, title: "Takeshi's Plan", body: "Lunch with Uehara", date: "2014-11-20 10:20:00", created_at: "2014-11-20 05:19:26", updated_at: "2014-11-20 05:20:57">, 
+#<Note id: 3, title: "testing", body: "testing-body", date: "2014-10-23 13:34:00", created_at: "2014-11-23 13:34:26", updated_at: "2014-11-23 13:34:26">]>
 ```
+* id順で上2つのエントリーを取得
+```ruby
+Note.take(2)
+```
+```ruby
+irb(main):006:0> Note.take(2)
+  Note Load (8.3ms)  SELECT  "notes".* FROM "notes"  LIMIT 2
+=> [
+#<Note id: 1, title: "Takeshi's Plan", body: "Lunch with Uehara", date: "2014-11-20 10:20:00", created_at: "2014-11-20 05:19:26", updated_at: "2014-11-20 05:20:57">, 
+#<Note id: 2, title: "hello", body: "hello2", date: "2014-11-23 13:34:00", created_at: "2014-11-23 13:34:07", updated_at: "2014-11-23 13:34:07">
+]
