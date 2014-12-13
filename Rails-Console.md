@@ -157,4 +157,3 @@ irb(main):015:0> Note.all.order('date DESC').where('created_at > 2014-11-10').fi
 
 このようにRails Consoleではデータを作成、削除をすることができ、かつ条件付きでのエントリーの検索をすることができます。<br>
 いや〜便利ですな！
-
