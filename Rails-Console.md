@@ -156,4 +156,10 @@ irb(main):015:0> Note.all.order('date DESC').where('created_at > 2014-11-10').fi
 ```
 
 このようにRails Consoleではデータを作成、削除をすることができ、かつ条件付きでのエントリーの検索をすることができます。<br>
-いや〜便利ですな！
+いや〜便利ですな！<br>
+
+ちなみにrails consoleの起動を終了させるためには`exit`と入力をしてください。
+```ruby
+irb(main):001:0> exit
+takeshi@~/Desktop/Lessons/sensenoteclone $
+```
