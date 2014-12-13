@@ -39,10 +39,13 @@ irb(main):001:0> Note.all
 
 コマンドライン上で以下を入力してください。*`rails console`を起動している状態
 ```ruby
+#新しいデータを作成することを宣言し、noteオブジェクトに格納
 note = Note.new
+#それぞれのカラムにデータを追加
 note.title = "takeshi's life"
 note.body = "Greatest Life Ever!!!!"
 note.date = "2014-11-13"
+#保存！
 note.save
 ```
 ```ruby
@@ -74,7 +77,9 @@ irb(main):006:0> Note.all
 新しくidが4としてデータベースに入っていますね！<br>それではこのidが4の新しく作成したデータを削除してみましょう！<br>
 コマンドライン上で以下を入力してください。*`rails console`を起動している状態
 ```ruby
+#idが4のデータをnoteオブジェクトに格納
 note = Note.find(4)
+#削除！
 note.destroy
 ```
 ```ruby
