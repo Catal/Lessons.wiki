@@ -16,7 +16,7 @@ gem 'nprogress-rails'
 編集し終わったら保存して、`bundle install`してください。これでgemの導入が終了しました。次の項目で実際に読み込むように設定しましょう。
 
 ### nprogress-railsを読み込むように設定する
-app/assets/javascriptsにあるapplication.jsに以下の様に追記し
+app/assets/javascriptsにあるapplication.jsにgithubページのinstallationの項目に従って以下の様に追記し
 ```
 //= require nprogress
 //= require nprogress-turbolinks
