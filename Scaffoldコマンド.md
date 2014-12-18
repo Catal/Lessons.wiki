@@ -81,7 +81,7 @@ app/assets/javascriptsのapplication.jsを以下のように追記してくだ�
 ![generate migration file](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-sensenoteclone1/generatemigrationfile.png)
 出力はこのようになります。
 ![generate migration file output](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-sensenoteclone1/generatemigrationfile_output.png)
-ここで`rake db:migration`を行うことによってデータベースに反映させます。
+ここで`rake db:migrate`を行うことによってデータベースに反映させます。
 ![myname rake output](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-sensenoteclone1/my_name_migration_output.png)
 これでNoteテーブルへとカラムが追加されました！<br><br>
 
