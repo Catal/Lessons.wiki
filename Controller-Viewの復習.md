@@ -101,7 +101,7 @@ vim app/views/notes/takeshi.html.erb
 <% @takeshi_notes.each do |note| %>
   <%= note.title %><br>
   <%= note.body %><br>
-  <%= note.datetime %><br>
+  <%= note.date %><br>
 <% end %>
 ```
 > コード解説
