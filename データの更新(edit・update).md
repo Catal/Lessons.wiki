@@ -3,9 +3,9 @@ http://sensenote.herokuapp.com/notes<br>
 上のページに表示される前回作成したノートの内容を編集したい場合、edit・updateアクションが必要となってきます。本講義では作成したノートを更新するための機能実装を行います。<br>
 
 **項目内容**<br>
-1. [editアクションの実装](https://github.com/CatalEngineer03/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E6%9B%B4%E6%96%B0(edit%E3%83%BBupdate)#edit%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A3%85)<br>
-2. [index画面からedit画面に飛ぶ](https://github.com/CatalEngineer03/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E6%9B%B4%E6%96%B0(edit%E3%83%BBupdate)#index%E7%94%BB%E9%9D%A2%E3%81%8B%E3%82%89edit%E7%94%BB%E9%9D%A2%E3%81%AB%E9%A3%9B%E3%81%B6)<br>
-3. [updateアクションの実装](https://github.com/CatalEngineer03/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E6%9B%B4%E6%96%B0(edit%E3%83%BBupdate)#update%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A3%85)<br>
+1. [editアクションの実装](wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E6%9B%B4%E6%96%B0(edit%E3%83%BBupdate)#edit%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A3%85)<br>
+2. [index画面からedit画面に飛ぶ](wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E6%9B%B4%E6%96%B0(edit%E3%83%BBupdate)#index%E7%94%BB%E9%9D%A2%E3%81%8B%E3%82%89edit%E7%94%BB%E9%9D%A2%E3%81%AB%E9%A3%9B%E3%81%B6)<br>
+3. [updateアクションの実装](wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E6%9B%B4%E6%96%B0(edit%E3%83%BBupdate)#update%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A3%85)<br>
 
 ***
 

@@ -1,7 +1,7 @@
 **項目内容**<br>
-1. [Railsアプリケーション作成](https://github.com/CatalEngineer03/Lessons/wiki/%E3%83%A2%E3%83%87%E3%83%AB&%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9%EF%BC%86%E3%83%93%E3%83%A5%E3%83%BC%E4%BD%9C%E6%88%90-(rails-generate-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)#rails%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E4%BD%9C%E6%88%90)<br>
-2. [モデル作成](https://github.com/CatalEngineer03/Lessons/wiki/%E3%83%A2%E3%83%87%E3%83%AB&%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9%EF%BC%86%E3%83%93%E3%83%A5%E3%83%BC%E4%BD%9C%E6%88%90-(rails-generate-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)#%E3%83%A2%E3%83%87%E3%83%AB%E4%BD%9C%E6%88%90)<br>
-3. [コントローラ&ビュー作成](https://github.com/CatalEngineer03/Lessons/wiki/%E3%83%A2%E3%83%87%E3%83%AB&%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9%EF%BC%86%E3%83%93%E3%83%A5%E3%83%BC%E4%BD%9C%E6%88%90-(rails-generate-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)#%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9%E3%83%93%E3%83%A5%E3%83%BC%E4%BD%9C%E6%88%90)
+1. [Railsアプリケーション作成](wiki/%E3%83%A2%E3%83%87%E3%83%AB&%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9%EF%BC%86%E3%83%93%E3%83%A5%E3%83%BC%E4%BD%9C%E6%88%90-(rails-generate-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)#rails%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E4%BD%9C%E6%88%90)<br>
+2. [モデル作成](wiki/%E3%83%A2%E3%83%87%E3%83%AB&%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9%EF%BC%86%E3%83%93%E3%83%A5%E3%83%BC%E4%BD%9C%E6%88%90-(rails-generate-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)#%E3%83%A2%E3%83%87%E3%83%AB%E4%BD%9C%E6%88%90)<br>
+3. [コントローラ&ビュー作成](wiki/%E3%83%A2%E3%83%87%E3%83%AB&%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9%EF%BC%86%E3%83%93%E3%83%A5%E3%83%BC%E4%BD%9C%E6%88%90-(rails-generate-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)#%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9%E3%83%93%E3%83%A5%E3%83%BC%E4%BD%9C%E6%88%90)
 ***
 ## Railsアプリケーション作成
 Railsで何かを作る際はプロジェクトが一つ必要となってきます。デスクトップ上にRailsのプロジェクトを作成しましょう。<br>
@@ -21,7 +21,7 @@ create  .gitignore
 create  Gemfile
 ...
 ```
-> 
+>
 ### コード解説
 ```
 rails new アプリケーション名
@@ -49,7 +49,7 @@ create  test/models/note_test.rb
 create  test/fixtures/notes.yml
 ...
 ```
-> 
+>
 ### コード解説
 ```
 rails generate model 名前 [カラム名:型]
@@ -92,7 +92,7 @@ create  app/assets/javascripts/notes.js.coffee
 invoke  scss
 create  app/assets/stylesheets/notes.css.scss
 ```
-> 
+>
 ### コード解説
 ```
 rails generate controller 名前

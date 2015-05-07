@@ -12,17 +12,17 @@
 | mkdir | ディレクトリの作成 |
 
 **項目内容**<br>
-1. [ディレクトリに移動してみよう](https://github.com/CatalEngineer03/Lessons/wiki/Linux%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89#%E3%83%87%E3%82%A3%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AA%E3%81%AB%E7%A7%BB%E5%8B%95%E3%81%97%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)<br>
-2. [ディレクトリを作成してみよう](https://github.com/CatalEngineer03/Lessons/wiki/Linux%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89#%E3%83%87%E3%82%A3%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AA%E3%82%92%E4%BD%9C%E6%88%90%E3%81%97%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)
+1. [ディレクトリに移動してみよう](wiki/Linux%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89#%E3%83%87%E3%82%A3%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AA%E3%81%AB%E7%A7%BB%E5%8B%95%E3%81%97%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)<br>
+2. [ディレクトリを作成してみよう](wiki/Linux%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89#%E3%83%87%E3%82%A3%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AA%E3%82%92%E4%BD%9C%E6%88%90%E3%81%97%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)
 
 
 ***
 ## ディレクトリに移動してみよう！
 **ディレクトリの移動とは？**<br>
 例えば下記の図において、ゼミ資料のディレクトリの中を見たいとします！
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/1.jpg)
+![](blob/master/lesson-0/images/1.jpg)
 この時にはこのフォルダのアイコンをダブルクリックすれば中身が見えますよね！
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/2.jpg)
+![](blob/master/lesson-0/images/2.jpg)
 これをダブルクリックではなく、Linuxコマンドを用いて行います^ ^<br><br>
 **Linuxコマンドを使う**<br>
 ディレクトリに移動するためには`cd`コマンドを用います。
@@ -35,15 +35,15 @@ cd ディレクトリ名
 ls
 ```
 とコマンドを入力してください。一人一人の結果は違うはずですが、下記のようにディレクトリやフォルダが沢山表示されます。
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/3.jpg)
+![](blob/master/lesson-0/images/3.jpg)
 Desktopのディレクトリが見えますね！それではデスクトップのディレクトリに移動してみましょう。
 ```
 cd Desktop
 ```
-と入力することでデスクトップのディレクトリに移動できました！また`ls`とコマンドを打つとこのディレクトリの中の情報を表示してくれます。中にはHomework, Memories, Moviesという名のディレクトリとhello.textという名のテキストファイルがあります！ 
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/4.jpg)
+と入力することでデスクトップのディレクトリに移動できました！また`ls`とコマンドを打つとこのディレクトリの中の情報を表示してくれます。中にはHomework, Memories, Moviesという名のディレクトリとhello.textという名のテキストファイルがあります！
+![](blob/master/lesson-0/images/4.jpg)
 これはデスクトップのディレクトリなので、実際のデスクトップの画面を見てみると...
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/5.jpg)
+![](blob/master/lesson-0/images/5.jpg)
 同じディレクトリやファイルが表示されていますね^ ^　理解できましたでしょうか？今までマウスを使って行っていた事をLinuxコマンドを用いて操作しているのです！
 
 ## ディレクトリを作成してみよう！
@@ -57,15 +57,15 @@ mkdir ディレクトリ名
 pwd
 ```
 ちゃんとDesktopディレクトリにいる事が確認できました！もしそのディレクトリにいない場合は`cd`を用いて移動してください。
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/6.jpg)
+![](blob/master/lesson-0/images/6.jpg)
 それではディレクトリを作成しましょう！
 ```
 mkdir takeshi
 ```
 ここで`ls`コマンドを打ってみると...
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/7.jpg)
+![](blob/master/lesson-0/images/7.jpg)
 takeshiディレクトリがありますね！これを実際のデスクトップで確認してみると作成されていることが分かります。
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/8.jpg)
+![](blob/master/lesson-0/images/8.jpg)
 <br>
 
 今回は４つのコマンドしか使っていないのですが、まだまだ沢山あります。

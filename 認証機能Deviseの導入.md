@@ -1,11 +1,11 @@
 サービスやアプリケーションを利用する時には認証機能があり、必ずメールアドレスとパスワードを入力してログインしますね。Ruby on Railsにはユーザ登録、認証などのログイン機能を簡単に実装できるDeviseというGemパッケージがあります。Deviseを使用して我々が作成しているSenseNoteに認証機能を作成しましょう！
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/login.jpg)
+![](blob/master/lesson-5/images/login.jpg)
 
 **項目内容**<br>
-1. [Deviseのインストール](https://github.com/CatalEngineer03/Lessons/wiki/%E8%AA%8D%E8%A8%BC%E6%A9%9F%E8%83%BDDevise%E3%81%AE%E5%B0%8E%E5%85%A5#devise%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)<br>
-2. [ユーザモデルの作成と連携](https://github.com/CatalEngineer03/Lessons/wiki/%E8%AA%8D%E8%A8%BC%E6%A9%9F%E8%83%BDDevise%E3%81%AE%E5%B0%8E%E5%85%A5#%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E4%BD%9C%E6%88%90%E3%81%A8%E9%80%A3%E6%90%BA)<br>
-3. [Deviseのセットアップ](https://github.com/CatalEngineer03/Lessons/wiki/%E8%AA%8D%E8%A8%BC%E6%A9%9F%E8%83%BDDevise%E3%81%AE%E5%B0%8E%E5%85%A5#devise%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)<br>
-4. [ヘルパーメソッド](https://github.com/CatalEngineer03/Lessons/wiki/%E8%AA%8D%E8%A8%BC%E6%A9%9F%E8%83%BDDevise%E3%81%AE%E5%B0%8E%E5%85%A5#%E3%83%98%E3%83%AB%E3%83%91%E3%83%BC%E3%83%A1%E3%82%BD%E3%83%83%E3%83%89)<br>
+1. [Deviseのインストール](wiki/%E8%AA%8D%E8%A8%BC%E6%A9%9F%E8%83%BDDevise%E3%81%AE%E5%B0%8E%E5%85%A5#devise%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)<br>
+2. [ユーザモデルの作成と連携](wiki/%E8%AA%8D%E8%A8%BC%E6%A9%9F%E8%83%BDDevise%E3%81%AE%E5%B0%8E%E5%85%A5#%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E4%BD%9C%E6%88%90%E3%81%A8%E9%80%A3%E6%90%BA)<br>
+3. [Deviseのセットアップ](wiki/%E8%AA%8D%E8%A8%BC%E6%A9%9F%E8%83%BDDevise%E3%81%AE%E5%B0%8E%E5%85%A5#devise%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)<br>
+4. [ヘルパーメソッド](wiki/%E8%AA%8D%E8%A8%BC%E6%A9%9F%E8%83%BDDevise%E3%81%AE%E5%B0%8E%E5%85%A5#%E3%83%98%E3%83%AB%E3%83%91%E3%83%BC%E3%83%A1%E3%82%BD%E3%83%83%E3%83%89)<br>
 
 ## Deviseのインストール
 まずはDeviseのGemを入れましょう。`catalengineer2014`ディレクトリに移動をしGemfileに記述しましょう。
@@ -150,7 +150,7 @@ cancel_user_registration GET    /users/cancel(.:format)        devise/registrati
 ```
 これで完了です！それではログイン画面を見てみましょう！<br>
 `rails s`でRailsサーバーを起動して`http://localhost:3000/users/sign_in`にアクセスしてください。
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/users_sign_in.jpg)
+![](blob/master/lesson-5/images/users_sign_in.jpg)
 
 できた！
 ##Deviseのセットアップ
@@ -170,7 +170,7 @@ end
 
 ###2. Rails起動時のルートURLを指定しましょう。###
 今現段階で`rails server`コマンドによりRailsプロジェクトを起動し、`http://localhost:3000`にアクセスすると下記の画面になると思います。
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/root_rails_page.jpg)<br>
+![](blob/master/lesson-5/images/root_rails_page.jpg)<br>
 これはRailsのデフォルトページですね。`http://localhost:3000`にアクセスしたら自分のサービスのページを表示して欲しいですよね。その設定を行いましょう。
 ```
 vim config/routes.rb
@@ -183,15 +183,15 @@ Rails.application.routes.draw do
 end
 ```
 `rails server`コマンドでRailsサーバーを起動して`http://localhost:3000`にアクセスしてみてください。
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/root_note_index.jpg)<br>
+![](blob/master/lesson-5/images/root_note_index.jpg)<br>
 Noteモデルの一覧ページ(index)が表示されるようになりましたね！<br>
 
 ###3. Notice, Alertメッセージを表示させよう。###
 Userがパスワードの入力を誤った時などAlertメッセージを出したいですね。さらにログインした時にNoticeメッセージを表示させたいですね。<br>
 **Alertの一例**<br>
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/alert.jpg)<br>
+![](blob/master/lesson-5/images/alert.jpg)<br>
 **Noticeの一例**<br>
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/notice.jpg)<br>
+![](blob/master/lesson-5/images/notice.jpg)<br>
 
 それでは設定を行いましょう。
 ```
@@ -203,7 +203,7 @@ vim app/views/layouts/application.html.erb
   /*下記の２行を追記*/
   <p class="notice"><%= notice %></p>
   <p class="alert"><%= alert %></p>
-  
+
   <%= yield %>
 
 </body>
@@ -211,9 +211,9 @@ vim app/views/layouts/application.html.erb
 ```
 これでオッケーです！<br>
 **Alert**<br>
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/alert_local.jpg)<br>
+![](blob/master/lesson-5/images/alert_local.jpg)<br>
 **Notice**<br>
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/notice_local.jpg)<br>
+![](blob/master/lesson-5/images/notice_local.jpg)<br>
 
 ###4. Viewを編集できるようにしよう。###
 これらのログイン画面やサインアップ画面はCSSなど適用されていないので地味ですね。これらを編集するためにViewをカスタマイズするためにDeviseのViewを作成しましょう！
@@ -255,14 +255,14 @@ vim app/controllers/application_controller.rb
 class ApplicationController < ActionController::Base
   #下記の1行を追記
   before_action :authenticate_user!
-  
+
   ...
 end
 ```
 <br>
 次にログインした後、全てのページにSign Outのリンクが表示させるように設定しましょう。
 ```
-vim app/views/layouts/application.html.erb 
+vim app/views/layouts/application.html.erb
 ```
 ```css
 </body>
@@ -281,7 +281,7 @@ vim app/views/layouts/application.html.erb
 ```
 `user_signed_in?`, `current_user`はヘルパーメソッドを参照<br>
 
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-5/images/sign_out.jpg)<br>
+![](blob/master/lesson-5/images/sign_out.jpg)<br>
 できました！
 
 ##ヘルパーメソッド
