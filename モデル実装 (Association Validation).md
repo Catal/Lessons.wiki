@@ -1,9 +1,9 @@
 ## モデル実装(Association Validation)
-モデルはMVCの中でデータベースとやりとりをする箇所であると[MVC説明](https://github.com/CatalEngineer03/Lessons/wiki/MVC%E8%AA%AC%E6%98%8E)で紹介しました。本項目では、sensenoteを例に、associationやvalidationを設定することでモデルを実装していきたいと思います。
+モデルはMVCの中でデータベースとやりとりをする箇所であると[MVC説明](https://github.com/Catal/Lessons/wiki/MVC%E8%AA%AC%E6%98%8E)で紹介しました。本項目では、sensenoteを例に、associationやvalidationを設定することでモデルを実装していきたいと思います。
 
 **項目内容**<br>
-1. [Association](https://github.com/CatalEngineer03/Lessons/wiki/%E3%83%A2%E3%83%87%E3%83%AB%E5%AE%9F%E8%A3%85-(Association-Validation-%E8%A8%AD%E5%AE%9A)#association%E3%81%AE%E3%82%BF%E3%82%A4%E3%83%97)<br>
-2. [Validation](https://github.com/CatalEngineer03/Lessons/wiki/%E3%83%A2%E3%83%87%E3%83%AB%E5%AE%9F%E8%A3%85-(Association-Validation-%E8%A8%AD%E5%AE%9A)#validation)<br>
+1. [Association](https://github.com/Catal/Lessons/wiki/%E3%83%A2%E3%83%87%E3%83%AB%E5%AE%9F%E8%A3%85-(Association-Validation-%E8%A8%AD%E5%AE%9A)#association%E3%81%AE%E3%82%BF%E3%82%A4%E3%83%97)<br>
+2. [Validation](https://github.com/Catal/Lessons/wiki/%E3%83%A2%E3%83%87%E3%83%AB%E5%AE%9F%E8%A3%85-(Association-Validation-%E8%A8%AD%E5%AE%9A)#validation)<br>
 ***
 
 ## Association
@@ -17,36 +17,36 @@
 * has_and_belongs_to_many
 
 まず簡単な一対一の関係を示すhas_oneとbelongs_toを実装してきましょう。sensenoteにはuserとprofileの間にこの関係があることがわかります。userは一つのprofileを持ち、profileは一人のuserに対して割り当てられています。<br>
-この関係性を実装するために、まず第六回の講義のscaffoldで作成したプロジェクトをもとに、[第五回講座のDevise導入](https://github.com/CatalEngineer03/Lessons/wiki/%E8%AA%8D%E8%A8%BC%E6%A9%9F%E8%83%BDDevise%E3%81%AE%E5%B0%8E%E5%85%A5)で行ったように、Usersテーブルをdeviseを用いて実装しましょう！<br><br>
+この関係性を実装するために、まず第六回の講義のscaffoldで作成したプロジェクトをもとに、[第五回講座のDevise導入](https://github.com/Catal/Lessons/wiki/%E8%AA%8D%E8%A8%BC%E6%A9%9F%E8%83%BDDevise%E3%81%AE%E5%B0%8E%E5%85%A5)で行ったように、Usersテーブルをdeviseを用いて実装しましょう！<br><br>
 実装が終わったら、今現在DBにあるテーブルを確認してみましょう。確認の仕方は、まずプロジェクトのディレクトリの中に自分がいるかどうか確認し
 ```
 rails c
 ```
 と入力してください。以下の様になると思います。
-![rails console](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-8/rails_console.png)
+![rails console](https://github.com/Catal/Lessons/raw/master/lesson-8/rails_console.png)
 これはrails consoleというものが起動している状態です。これについては、今回の講義の次の項目で詳しい説明をしたいと思います。<br>
 この状態で
 ```
 ActiveRecord::Base.connection.tables
 ```
 と入力してください。以下の様な出力が出てくると思います。
-![tables](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-8/tables.png)
+![tables](https://github.com/Catal/Lessons/raw/master/lesson-8/tables.png)
 これはそのプロジェクトに存在するテーブルの名前の一覧になります。Usersテーブルができているのが確認できたら、
 ```
 exit
 ```
 と入力し、consoleを閉じましょう。<br>
-次にprofileとuserをつなげる外部キーというものを設定します。外部キーとは、前回のデータベースの授業の図でもあった、"関係しているデータベースの名前_id"で表せるカラムのことです。profileとuserがhas_oneの関係である場合、profileテーブルにはuser_idが必要になってきますよね！それでは[Scaffoldコマンド](https://github.com/CatalEngineer03/Lessons/wiki/Scaffold%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)で行ったように、profileテーブルにuser_idカラムをinteger型で追加してみましょう！<br><br>
+次にprofileとuserをつなげる外部キーというものを設定します。外部キーとは、前回のデータベースの授業の図でもあった、"関係しているデータベースの名前_id"で表せるカラムのことです。profileとuserがhas_oneの関係である場合、profileテーブルにはuser_idが必要になってきますよね！それでは[Scaffoldコマンド](https://github.com/Catal/Lessons/wiki/Scaffold%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)で行ったように、profileテーブルにuser_idカラムをinteger型で追加してみましょう！<br><br>
 
 いよいよprofileとuserのassociationの設定をモデルファイルを編集して行います。<br>
 user has one profileを設定したい場合、appディレクトリの下のmodelsディレクトリにあるuser.rbを以下の様に編集します。
-![user has one profile](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-8/user_has_one_profile.png)
+![user has one profile](https://github.com/Catal/Lessons/raw/master/lesson-8/user_has_one_profile.png)
 ```
 has_one :profile
 ```
 という文言が追加されたかと思います。associationを設定する場合、このように、上の方でリストアップした関係性を示す文言、半角スペース、:をつけた関係性を持つモデルの名前の単数系といったように記述します。<br>
 同様に、user belongsTo one profileの場合は、user.rbがある同じディレクトリ内のprofile.rbを以下の様に編集します。
-![profile belongsTo one profile](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-8/profile_belongs_to_user.png)
+![profile belongsTo one profile](https://github.com/Catal/Lessons/raw/master/lesson-8/profile_belongs_to_user.png)
 こちらも
 ```
 belongs_to :user
@@ -55,7 +55,7 @@ belongs_to :user
 これでuserとprofileの間の関係性は実装できました。has_manyの関係性を持つテーブル同士の場合も、設定としてはhas_oneの関係性を持つテーブルとほぼ同様で、モデルに関係性を記述する場合、has_oneではなく、has_manyと記述し、テーブルの名前を複数形にするだけになります。<br><br>
 
 それでは次は多対多(HABTM)の関係を実装していきたいと思います。<br>
-多対多の関係では、中間テーブルというものが必要になってきます。今回はgroupとuserの関係を例に、この２つの間にあるassociationを実装していきます。第二回の講義の[モデル&コントローラ＆ビュー作成](https://github.com/CatalEngineer03/Lessons/wiki/%E3%83%A2%E3%83%87%E3%83%AB&%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9%EF%BC%86%E3%83%93%E3%83%A5%E3%83%BC%E4%BD%9C%E6%88%90-(rails-generate-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89))で取り扱ったモデル作成を例に、この中間テーブルを作ってみましょう。 groupとuserの間に存在する中間テーブルには、規約として、2つのテーブル名をつなげたものが推奨されています。また、group_idとuser_idが必要になります。よってこの中間テーブルと、それを管理するモデルを作成するためには
+多対多の関係では、中間テーブルというものが必要になってきます。今回はgroupとuserの関係を例に、この２つの間にあるassociationを実装していきます。第二回の講義の[モデル&コントローラ＆ビュー作成](https://github.com/Catal/Lessons/wiki/%E3%83%A2%E3%83%87%E3%83%AB&%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9%EF%BC%86%E3%83%93%E3%83%A5%E3%83%BC%E4%BD%9C%E6%88%90-(rails-generate-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89))で取り扱ったモデル作成を例に、この中間テーブルを作ってみましょう。 groupとuserの間に存在する中間テーブルには、規約として、2つのテーブル名をつなげたものが推奨されています。また、group_idとuser_idが必要になります。よってこの中間テーブルと、それを管理するモデルを作成するためには
 ```
 rails g model GroupUser group_id:integer user_id:integer
 ```
@@ -63,11 +63,11 @@ rails g model GroupUser group_id:integer user_id:integer
 この中間テーブルを作成しただけではまだassociationは実装できてはいません。それぞれのモデルに対して、このassociationを設定するための文言を記述してあげる必要があります。<br>
 これらの文言はそれぞれ<br>
 group.rbに
-![HABTM group](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-8/HABTM_group.png)
+![HABTM group](https://github.com/Catal/Lessons/raw/master/lesson-8/HABTM_group.png)
 user.rbに
-![HABTM user](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-8/HABTM_user.png)
+![HABTM user](https://github.com/Catal/Lessons/raw/master/lesson-8/HABTM_user.png)
 group_user.rbに
-![HABTM group_user](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-8/HABTM_group_user.png)
+![HABTM group_user](https://github.com/Catal/Lessons/raw/master/lesson-8/HABTM_group_user.png)
 の様に記述してあげれば実装できることになります。<br>
 多対多はHABTMのはずなのに、has_manyとthroughという記述になっていることに気づいたと思います。Ruby on Railsでは、このように記述することによって、HABTM関係が示せる、という決まりがあります。なので、多対多を表現したい場合には、中間テーブルのモデルファイルにbelongs_to、半角スペース、:中間となっているテーブルの名前の単数系、の様な文言をテーブル毎に書いてあげる必要があります。<br>
 また、中間テーブルによって結びつけられたテーブルは、has_many、半角スペース、:中間テーブルの名前の複数形と、has_many、半角スペース、:HABTMの関係を持つテーブルの複数形、コンマ、半角スペース、:through =>、半角スペース、:中間テーブルの名前の複数形といったように記述してあげる必要があります。これを記述すると、それらのテーブルはHABTMの関係になっている、という様に見なされるようになります！<br>
@@ -88,7 +88,7 @@ validationはモデルファイルに決まった文言を書くことによっ�
 * exclusion
 
 今回は例として、presenceについて取り扱っていきたいと思います。presenceはフォーム等でその項目が入力されているかどうかをチェックしてくれるvalidationの機能です。例えば、新規にnoteを作成する場合、titleは絶対何かしらを登録しておいて欲しいとします。その場合には、以下の様に記述してあげることによって、登録する時にtitleが存在しているかしていないかのチェックをし、存在しなければそれをエラーとして返してくれるようになります。
-![validate presence](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-8/validate_presence.png)
+![validate presence](https://github.com/Catal/Lessons/raw/master/lesson-8/validate_presence.png)
 
 この他にも他の登録されているデータと被りがないかチェックをしてくれるuniquenessや、入力の長さを指定できるlengthなど、様々なvalidationの種類があるのでチェックして見ましょう！
 > 詳しくは[公式ドキュメント](http://guides.rubyonrails.org/active_record_validations.html)

@@ -3,8 +3,8 @@ http://sensenote.herokuapp.com/notes/new<br>
 上記のベージのように新しいノートを作成したい場合、new・createアクションが必要となってきます。本講義ではこの新しくノートを作成するための実装を行います。<br>
 
 **項目内容**<br>
-1. [newアクションの実装](https://github.com/CatalEngineer03/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%9C%E6%88%90-(new%E3%83%BBcreate)#new%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A3%85)<br>
-2. [createアクションの実装](https://github.com/CatalEngineer03/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%9C%E6%88%90-(new%E3%83%BBcreate)#create%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A3%85)<br>
+1. [newアクションの実装](https://github.com/Catal/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%9C%E6%88%90-(new%E3%83%BBcreate)#new%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A3%85)<br>
+2. [createアクションの実装](https://github.com/Catal/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%9C%E6%88%90-(new%E3%83%BBcreate)#create%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A3%85)<br>
 ***
 まずはターミナルを開いてrailsプロジェクトの`catalengineer2014`ディレクトリに移動しましょう。
 ```
@@ -100,7 +100,7 @@ rails s
 http://0.0.0.0:3000/notes/new
 ```
 
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/routing_error.jpg)
+![](https://github.com/Catal/Lessons/blob/master/lesson-3/images/routing_error.jpg)
 ここでルーティングエラーが... これは/notes/newってどこにあるの？と戸惑っています。なので、ルーティングをして場所を教えて上げましょう。`routes.rb`ファイルを編集します。
 ```
 vim config/routes.rb
@@ -129,12 +129,12 @@ edit_note GET    /notes/:id/edit(.:format) notes#edit
 ```
 `routes.rb`に一行を加えるだけで全てのアクションのルーティングをおこなってくれます！便利ですね。<br>
 それでは再度`http://0.0.0.0:3000/notes/new`にアクセスしてみると....
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/new_html.jpg)
+![](https://github.com/Catal/Lessons/blob/master/lesson-3/images/new_html.jpg)
 フォームができました！
 
 ### createアクションの実装
 上記のフォームで`作成`を押すと、createアクションがない！と怒られてしまいますね。これはフォームに記述した内容をデータベースに保存する(create)アクションを作成してないからです。
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/new_error.jpg)
+![](https://github.com/Catal/Lessons/blob/master/lesson-3/images/new_error.jpg)
 それではcreate アクションを作成しましょう。`vim`で`notes_controller.rb`を開き、以下のコードを入力してください。
 ```
 vim app/controllers/notes_controller.rb
@@ -148,7 +148,7 @@ class NotesController < ApplicationController
   /*以下を追加*/
   def create
     @note = Note.new(note_params)
-    if @note.save 
+    if @note.save
       redirect_to @note
     else
       render :new
@@ -195,8 +195,8 @@ rails s
 http://0.0.0.0:3000/notes/new
 ```
 適当に各項目を入力して`作成`ボタンを押すと...
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/insert.jpg)
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/create_error.jpg)
+![](https://github.com/Catal/Lessons/blob/master/lesson-3/images/insert.jpg)
+![](https://github.com/Catal/Lessons/blob/master/lesson-3/images/create_error.jpg)
 エラーが出ましたね！showアクションがないと怒られました。でもこれはオッケーです。先ほどcreateアクションを作成した時に、保存に成功したら入力内容を表示するとコードを書きましたね！そこで、"保存できたけど、表示できないですよ！"と表示するアクション(show)がないと言っているのです！これは次のindex/show講義で行います！<br><br>
 
 お疲れ様でした！

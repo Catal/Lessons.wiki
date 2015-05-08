@@ -5,7 +5,7 @@ http://sensenote.herokuapp.com/notes/7 (show) <br>
 http://sensenote.herokuapp.com/notes (index)
 
 **項目内容**<br>
-1. [showアクションの実装](https://github.com/CatalEngineer03/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E8%A1%A8%E7%A4%BA(show%E3%83%BBindex)#show%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A3%85)<br>
+1. [showアクションの実装](https://github.com/Catal/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E8%A1%A8%E7%A4%BA(show%E3%83%BBindex)#show%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A3%85)<br>
 2. [indexアクションの実装]()<br>
 ***
 まずはターミナルを開いてrailsプロジェクトの`catalengineer2014`ディレクトリに移動しましょう。
@@ -25,7 +25,7 @@ class NotesController < ApplicationController
   end
 
   ...
- 
+
 end
 ```
 >### コード解説<br>
@@ -73,8 +73,8 @@ rails s
 http://0.0.0.0:3000/notes/new
 ```
 適当に各項目を入力して`作成`ボタンを押すと...
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/insert.jpg)
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/show_html.jpg)
+![](https://github.com/Catal/Lessons/blob/master/lesson-3/images/insert.jpg)
+![](https://github.com/Catal/Lessons/blob/master/lesson-3/images/show_html.jpg)
 表示されましたね！これは正しくデータベースに保存され、その内容が表示できたということです。<br>
 ちなみにURLを見てみると、
 ````
@@ -170,7 +170,7 @@ rails s
 ```
 http://0.0.0.0:3000/notes
 ```
-![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-3/images/index-html.jpg)
+![](https://github.com/Catal/Lessons/blob/master/lesson-3/images/index-html.jpg)
 一覧表示が表として表示できましたね！<br><br>
 
 

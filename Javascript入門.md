@@ -1,12 +1,12 @@
 ## Javascriptとは
 Webブラウザ上で動かす事ができるクライアント側のプログラミング言語です。HTMLだけでは動的なWebページの作成を作る事が難しいので、Webページに「動き」を与えたい場合にJavascriptを用います。この説明だけでは良く分からないと思うので、実際にJavascriptを記述して動作を確認してみましょう。<br><br>
 **項目内容**<br>
-1. [文字を表示してみよう！](https://github.com/CatalEngineer03/Lessons/wiki/Javascript%E5%85%A5%E9%96%80#1-%E6%96%87%E5%AD%97%E3%81%AE%E8%A1%A8%E7%A4%BA%E3%81%97%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)<br>
-2. [計算をしてみよう！](https://github.com/CatalEngineer03/Lessons/wiki/Javascript%E5%85%A5%E9%96%80#2-%E8%A8%88%E7%AE%97%E3%82%92%E3%81%97%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)<br>
-3. [格好良く計算してみよう！](https://github.com/CatalEngineer03/Lessons/wiki/Javascript%E5%85%A5%E9%96%80#3-%E6%A0%BC%E5%A5%BD%E8%89%AF%E3%81%8F%E8%A8%88%E7%AE%97%E3%81%97%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)<br>
-4. [配列を使ってみよう！](https://github.com/CatalEngineer03/Lessons/wiki/Javascript%E5%85%A5%E9%96%80#4-%E9%85%8D%E5%88%97%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)<br>
-5. [for文 -繰り返し処理- を学ぼう！](https://github.com/CatalEngineer03/Lessons/wiki/Javascript%E5%85%A5%E9%96%80#5-for%E6%96%87--%E7%B9%B0%E3%82%8A%E8%BF%94%E3%81%97%E5%87%A6%E7%90%86--%E3%82%92%E5%AD%A6%E3%81%BC%E3%81%86)<br>
-6. [If文 -条件分岐- を学ぼう！](https://github.com/CatalEngineer03/Lessons/wiki/Javascript%E5%85%A5%E9%96%80#6-if%E6%96%87--%E6%9D%A1%E4%BB%B6%E5%88%86%E5%B2%90--%E3%82%92%E5%AD%A6%E3%81%BC%E3%81%86)<br>
+1. [文字を表示してみよう！](https://github.com/Catal/Lessons/wiki/Javascript%E5%85%A5%E9%96%80#1-%E6%96%87%E5%AD%97%E3%81%AE%E8%A1%A8%E7%A4%BA%E3%81%97%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)<br>
+2. [計算をしてみよう！](https://github.com/Catal/Lessons/wiki/Javascript%E5%85%A5%E9%96%80#2-%E8%A8%88%E7%AE%97%E3%82%92%E3%81%97%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)<br>
+3. [格好良く計算してみよう！](https://github.com/Catal/Lessons/wiki/Javascript%E5%85%A5%E9%96%80#3-%E6%A0%BC%E5%A5%BD%E8%89%AF%E3%81%8F%E8%A8%88%E7%AE%97%E3%81%97%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)<br>
+4. [配列を使ってみよう！](https://github.com/Catal/Lessons/wiki/Javascript%E5%85%A5%E9%96%80#4-%E9%85%8D%E5%88%97%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)<br>
+5. [for文 -繰り返し処理- を学ぼう！](https://github.com/Catal/Lessons/wiki/Javascript%E5%85%A5%E9%96%80#5-for%E6%96%87--%E7%B9%B0%E3%82%8A%E8%BF%94%E3%81%97%E5%87%A6%E7%90%86--%E3%82%92%E5%AD%A6%E3%81%BC%E3%81%86)<br>
+6. [If文 -条件分岐- を学ぼう！](https://github.com/Catal/Lessons/wiki/Javascript%E5%85%A5%E9%96%80#6-if%E6%96%87--%E6%9D%A1%E4%BB%B6%E5%88%86%E5%B2%90--%E3%82%92%E5%AD%A6%E3%81%BC%E3%81%86)<br>
 
 ***
 ### 1. 文字を表示してみよう!
@@ -27,7 +27,7 @@ $ vim example1.html
 ```
 $ open example1.html
 ```
-![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/lesson-1/images/javascript/example1.png)<br>
+![](https://raw.githubusercontent.com/Catal/Lessons/master/lesson-1/images/javascript/example1.png)<br>
 
 >
 #### コード解説
@@ -89,7 +89,7 @@ $ vim example2.html
 ```
 $ open example2.html
 ```
-![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/lesson-1/images/javascript/example2.png)<br>
+![](https://raw.githubusercontent.com/Catal/Lessons/master/lesson-1/images/javascript/example2.png)<br>
 計算結果が6となりましたか？このように非常に簡単に計算することが出来ます。<br>
 >
 ####難問チャレンジ
@@ -108,10 +108,10 @@ $ vim example3.html
     <script type="text/javascript">
       a=prompt("Aの値を入力してください","");
       b=prompt("Bの値を入力してください","");
-      
+
       a=parseInt(a);
       b=parseInt(b);
-     
+
       c=a+b;
       alert("答えは"+c+"です");
     </script>
@@ -121,9 +121,9 @@ $ vim example3.html
 ```
 $ open example3.html
 ```
-![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/lesson-1/images/javascript/example3-A.png)|
-![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/lesson-1/images/javascript/example3-B.png)
-![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/lesson-1/images/javascript/example3-answer.png)
+![](https://raw.githubusercontent.com/Catal/Lessons/master/lesson-1/images/javascript/example3-A.png)|
+![](https://raw.githubusercontent.com/Catal/Lessons/master/lesson-1/images/javascript/example3-B.png)
+![](https://raw.githubusercontent.com/Catal/Lessons/master/lesson-1/images/javascript/example3-answer.png)
 >
 #### コード解説
 `prompt("説明","初期値");`<br>
@@ -160,7 +160,7 @@ document.write(mai);
 ここで配列を使えば簡単に表示させることが出来ます！早速配列を使ってみましょう！<br>
 ```javascript
 var height = new Array(5); //配列heightの定義
-  
+
 height[0] = 165; //数値(身長)の代入
 height[1] = 178;
 height[2] = 174;
@@ -189,7 +189,7 @@ $ vim example4.html
   <body>
     <script type="text/javascript">
       var height = [165, 178, 174, 170, 160];
-      
+
       for (var i = 0; i < 5; i++){
         document.write(height[i]+"<br>"); //全ての身長の表示
       }
@@ -200,13 +200,13 @@ $ vim example4.html
 ```
 $ open example4.html
 ```
-![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/lesson-1/images/javascript/example4.png)
+![](https://raw.githubusercontent.com/Catal/Lessons/master/lesson-1/images/javascript/example4.png)
 >
 ###コード解説
 `var height = [165, 178, 174, 170, 160];` <br>
 変数heightを配列として定義し、その中に値を代入します。<br>
 `for (var i = 0; i < 5; i++){...}`<br>
-for文を用いてループします。for文の説明に関しては5章の[for文 -繰り返し処理- を学ぼう！](https://github.com/CatalEngineer03/Lessons/wiki/Javascript%E5%85%A5%E9%96%80#5-for%E6%96%87--%E7%B9%B0%E3%82%8A%E8%BF%94%E3%81%97%E5%87%A6%E7%90%86--%E3%82%92%E5%AD%A6%E3%81%BC%E3%81%86)を参考にしてください！<br>
+for文を用いてループします。for文の説明に関しては5章の[for文 -繰り返し処理- を学ぼう！](https://github.com/Catal/Lessons/wiki/Javascript%E5%85%A5%E9%96%80#5-for%E6%96%87--%E7%B9%B0%E3%82%8A%E8%BF%94%E3%81%97%E5%87%A6%E7%90%86--%E3%82%92%E5%AD%A6%E3%81%BC%E3%81%86)を参考にしてください！<br>
 `document.write(height[i]+"<br>");`<br>
 配列内の一つ一つの値を表示させます。*`<br>`は改行をするという意味です。<br>
 
@@ -259,7 +259,7 @@ $ vim example5.html
 ```
 $ open example5.html
 ```
-![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/lesson-1/images/javascript/example5.png)
+![](https://raw.githubusercontent.com/Catal/Lessons/master/lesson-1/images/javascript/example5.png)
 >
 ###チャレンジ
 1000回"こんにちは"と表示されるようにする
@@ -328,7 +328,7 @@ $ vim example6.html
   <body>
     <script type="text/javascript">
       number = prompt("数字を入力してください","");
-      
+
       if(number < 10){ //numberが10以下の場合
         document.write("10以下の数値ですね！");
       } else if (number == 10){ //numberが10に等しい場合
@@ -343,8 +343,8 @@ $ vim example6.html
 ```
 $ open example6.html
 ```
-![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/lesson-1/images/javascript/example6-prompt.png)
-![](https://raw.githubusercontent.com/CatalEngineer03/Lessons/master/lesson-1/images/javascript/example6-answer.png)
+![](https://raw.githubusercontent.com/Catal/Lessons/master/lesson-1/images/javascript/example6-prompt.png)
+![](https://raw.githubusercontent.com/Catal/Lessons/master/lesson-1/images/javascript/example6-answer.png)
 >
 ###コード解説
 `number = prompt("数字を入力してください","");`<br>

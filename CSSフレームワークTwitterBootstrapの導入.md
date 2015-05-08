@@ -9,7 +9,7 @@ Ruby on Railsのgemを使えば、この手間のかかる作業は、何回か�
 Ruby on RailsでTwitterBootstrapを導入するために、便利なgemを[twitter-bootstrap-rails](https://github.com/seyhunak/twitter-bootstrap-rails)から導入しましょう。<br>
 Installing the Gemの項目にとび、指示にしたがって自分のプロジェクト直下にあるGemfileに以下のように書き込みましょう。source 'https://rubygems.org'と書いてある箇所の下などに書くと良いでしょう。<br>
 ```
-gem "therubyracer" 
+gem "therubyracer"
 gem "less-rails"
 gem "twitter-bootstrap-rails"
 ```

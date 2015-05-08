@@ -1,8 +1,8 @@
 **項目内容**<br>
-1. [MVCとは](https://github.com/CatalEngineer03/Lessons/wiki/MVC%E8%AA%AC%E6%98%8E#mvc%E3%81%A8%E3%81%AF)<br>
-2. [Modelとは](https://github.com/CatalEngineer03/Lessons/wiki/MVC%E8%AA%AC%E6%98%8E#model%E3%81%A8%E3%81%AF)<br>
-3. [Viewとは](https://github.com/CatalEngineer03/Lessons/wiki/MVC%E8%AA%AC%E6%98%8E#view%E3%81%A8%E3%81%AF)<br>
-4. [Controllerとは](https://github.com/CatalEngineer03/Lessons/wiki/MVC%E8%AA%AC%E6%98%8E#controller%E3%81%A8%E3%81%AF)<br>
+1. [MVCとは](https://github.com/Catal/Lessons/wiki/MVC%E8%AA%AC%E6%98%8E#mvc%E3%81%A8%E3%81%AF)<br>
+2. [Modelとは](https://github.com/Catal/Lessons/wiki/MVC%E8%AA%AC%E6%98%8E#model%E3%81%A8%E3%81%AF)<br>
+3. [Viewとは](https://github.com/Catal/Lessons/wiki/MVC%E8%AA%AC%E6%98%8E#view%E3%81%A8%E3%81%AF)<br>
+4. [Controllerとは](https://github.com/Catal/Lessons/wiki/MVC%E8%AA%AC%E6%98%8E#controller%E3%81%A8%E3%81%AF)<br>
 ***
 
 ## MVCとは
@@ -31,4 +31,4 @@ Controllerはユーザの入力を受け取り、必要に応じてModelやView�
 Controllerではデータのやりとりをするための架け橋になるような要素なので、データの書き換え、実際のページの表示などは行いません。
 
 ## MVCのイメージ図
-![MVCimage](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-2/images/MVCfig.001.jpg)
+![MVCimage](https://github.com/Catal/Lessons/raw/master/lesson-2/images/MVCfig.001.jpg)
