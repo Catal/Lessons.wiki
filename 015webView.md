@@ -19,7 +19,7 @@
 ### Storybardの設定
 
 - Main.storyboardを開いて、Object LibraryからWeb ViewをViewControllerに追加
-- UIWebViewをctrを押しながらクリックをして、ViewControllerにドラッグをしてdelegateを追加
+- UIWebViewをCtrlを押しながらクリックをして、ViewControllerにドラッグをしてdelegateを追加
 - Assistant Editorを開きます
 - webViewからCtrlを押しながらViewController.swiftにドラッグします
 - nameにwebviewと記入をしてアウトレットを追加します
