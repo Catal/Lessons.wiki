@@ -2,8 +2,8 @@
 Railsアプリケーションとコマンドラインでやりとりするためにrails consoleコマンドを用います。DBベース内に新しくデータと作成したり、削除したり、一般的な操作が可能です。また、自分が思いついたメソッドが正しく動くのかを確認するためにも役に立ちます。<br>
 例えばNoteコントローラのindexアクションに書くメソッド`Note.all`には何のデータが入っているのかを知ることができ、Railsアプリの開発においてはとても便利で必要不可欠なコマンドです。
 
-1. [データを作成・削除してみよう！](wiki/Rails-Console#%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E4%BD%9C%E6%88%90%E5%89%8A%E9%99%A4%E3%81%97%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)<br>
-2. [データを条件検索しよう！](wiki/Rails-Console#%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E6%9D%A1%E4%BB%B6%E6%A4%9C%E7%B4%A2%E3%81%97%E3%82%88%E3%81%86)<br>
+1. [データを作成・削除してみよう！](https://github.com/CatalEngineer03/Lessons/wiki/Rails-Console#%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E4%BD%9C%E6%88%90%E5%89%8A%E9%99%A4%E3%81%97%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)<br>
+2. [データを条件検索しよう！](https://github.com/CatalEngineer03/Lessons/wiki/Rails-Console#%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E6%9D%A1%E4%BB%B6%E6%A4%9C%E7%B4%A2%E3%81%97%E3%82%88%E3%81%86)<br>
 
 ***
 
@@ -69,9 +69,9 @@ irb(main):005:0> note.save
 irb(main):006:0> Note.all
   Note Load (8.5ms)  SELECT "notes".* FROM "notes"
 => #<ActiveRecord::Relation [
-#<Note id: 1, title: "Takeshi's Plan", body: "Lunch with Uehara", date: "2014-11-20 10:20:00", created_at: "2014-11-20 05:19:26", updated_at: "2014-11-20 05:20:57">,
-#<Note id: 2, title: "hello", body: "hello2", date: "2014-11-23 13:34:00", created_at: "2014-11-23 13:34:07", updated_at: "2014-11-23 13:34:07">,
-#<Note id: 3, title: "testing", body: "testing-body", date: "2014-10-23 13:34:00", created_at: "2014-11-23 13:34:26", updated_at: "2014-11-23 13:34:26">,
+#<Note id: 1, title: "Takeshi's Plan", body: "Lunch with Uehara", date: "2014-11-20 10:20:00", created_at: "2014-11-20 05:19:26", updated_at: "2014-11-20 05:20:57">, 
+#<Note id: 2, title: "hello", body: "hello2", date: "2014-11-23 13:34:00", created_at: "2014-11-23 13:34:07", updated_at: "2014-11-23 13:34:07">, 
+#<Note id: 3, title: "testing", body: "testing-body", date: "2014-10-23 13:34:00", created_at: "2014-11-23 13:34:26", updated_at: "2014-11-23 13:34:26">, 
 #<Note id: 4, title: "takeshi's life", body: "Greatest Life Ever!!!!", date: "2014-11-13 00:00:00", created_at: "2014-12-13 15:58:42", updated_at: "2014-12-13 15:58:42">]>**
 ```
 新しくidが4としてデータベースに入っていますね！<br>それではこのidが4の新しく作成したデータを削除してみましょう！<br>
@@ -98,8 +98,8 @@ irb(main):002:0> note.destroy
 irb(main):003:0> Note.all
   Note Load (8.4ms)  SELECT "notes".* FROM "notes"
 => #<ActiveRecord::Relation [
-#<Note id: 1, title: "Takeshi's Plan", body: "Lunch with Uehara", date: "2014-11-20 10:20:00", created_at: "2014-11-20 05:19:26", updated_at: "2014-11-20 05:20:57">,
-#<Note id: 2, title: "hello", body: "hello2", date: "2014-11-23 13:34:00", created_at: "2014-11-23 13:34:07", updated_at: "2014-11-23 13:34:07">,
+#<Note id: 1, title: "Takeshi's Plan", body: "Lunch with Uehara", date: "2014-11-20 10:20:00", created_at: "2014-11-20 05:19:26", updated_at: "2014-11-20 05:20:57">, 
+#<Note id: 2, title: "hello", body: "hello2", date: "2014-11-23 13:34:00", created_at: "2014-11-23 13:34:07", updated_at: "2014-11-23 13:34:07">, 
 #<Note id: 3, title: "testing", body: "testing-body", date: "2014-10-23 13:34:00", created_at: "2014-11-23 13:34:26", updated_at: "2014-11-23 13:34:26">]>
 ```
 しっかりとidが4のエントリーが削除されていることがわかります！<br>
@@ -128,8 +128,8 @@ Note.all.order('date DESC')
 irb(main):005:0> Note.all.order('date DESC')
   Note Load (8.4ms)  SELECT "notes".* FROM "notes"   ORDER BY date DESC
 => #<ActiveRecord::Relation [
-#<Note id: 2, title: "hello", body: "hello2", date: "2014-11-23 13:34:00", created_at: "2014-11-23 13:34:07", updated_at: "2014-11-23 13:34:07">,
-#<Note id: 1, title: "Takeshi's Plan", body: "Lunch with Uehara", date: "2014-11-20 10:20:00", created_at: "2014-11-20 05:19:26", updated_at: "2014-11-20 05:20:57">,
+#<Note id: 2, title: "hello", body: "hello2", date: "2014-11-23 13:34:00", created_at: "2014-11-23 13:34:07", updated_at: "2014-11-23 13:34:07">, 
+#<Note id: 1, title: "Takeshi's Plan", body: "Lunch with Uehara", date: "2014-11-20 10:20:00", created_at: "2014-11-20 05:19:26", updated_at: "2014-11-20 05:20:57">, 
 #<Note id: 3, title: "testing", body: "testing-body", date: "2014-10-23 13:34:00", created_at: "2014-11-23 13:34:26", updated_at: "2014-11-23 13:34:26">]>
 ```
 * id順で上2つのエントリーを取得
@@ -140,7 +140,7 @@ Note.take(2)
 irb(main):006:0> Note.take(2)
   Note Load (8.3ms)  SELECT  "notes".* FROM "notes"  LIMIT 2
 => [
-#<Note id: 1, title: "Takeshi's Plan", body: "Lunch with Uehara", date: "2014-11-20 10:20:00", created_at: "2014-11-20 05:19:26", updated_at: "2014-11-20 05:20:57">,
+#<Note id: 1, title: "Takeshi's Plan", body: "Lunch with Uehara", date: "2014-11-20 10:20:00", created_at: "2014-11-20 05:19:26", updated_at: "2014-11-20 05:20:57">, 
 #<Note id: 2, title: "hello", body: "hello2", date: "2014-11-23 13:34:00", created_at: "2014-11-23 13:34:07", updated_at: "2014-11-23 13:34:07">
 ]
 ```

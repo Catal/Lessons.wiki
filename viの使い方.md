@@ -2,8 +2,8 @@
 viはUNIXに標準で備わっているテキストエディタです。コマンドを覚えるのは大変ですが、これに慣れると素早く編集やテキスト作成などが可能となります。
 
 **項目内容**<br>
-1. [viの起動](wiki/vi%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9#vi%E3%81%AE%E8%B5%B7%E5%8B%95)<br>
-2. [コマンドモード・入力モード](wiki/vi%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9#%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%83%A2%E3%83%BC%E3%83%89%E5%85%A5%E5%8A%9B%E3%83%A2%E3%83%BC%E3%83%89)<br>
+1. [viの起動](https://github.com/CatalEngineer03/Lessons/wiki/vi%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9#vi%E3%81%AE%E8%B5%B7%E5%8B%95)<br>
+2. [コマンドモード・入力モード](https://github.com/CatalEngineer03/Lessons/wiki/vi%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9#%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%83%A2%E3%83%BC%E3%83%89%E5%85%A5%E5%8A%9B%E3%83%A2%E3%83%BC%E3%83%89)<br>
 ***
 
 ### viの起動
@@ -16,10 +16,10 @@ vi ファイル名
 vi takeshi.txt
 ```
 新しいファイルが開きました！
-![](blob/master/lesson-0/images/9.jpg)
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/9.jpg)
 ### コマンドモード・入力モード
 viにはコマンドモードと入力モードがあります。<br>
-**コマンドモード** - ファイル上で移動などの処理ができる <br>
+**コマンドモード** - ファイル上で移動などの処理ができる <br> 
 **入力モード** - 文字を入力することができる <br>
 
 viを起動直後は、コマンドモードになっています。そのため、文字を入力するためには入力モードに切り替える必要があります。キーボードで`a`または`i`を押す事で文字を入力することが可能となります。
@@ -31,7 +31,7 @@ viを起動直後は、コマンドモードになっています。そのため
 
 それではターミナル上で文字を入力してみましょう。<br>
 先ほどのターミナル上でキーボードの`i`を押し、"Hello 自分の名前!"と入力してみましょう。
-![](blob/master/lesson-0/images/10.jpg)
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/10.jpg)
 入力モードに切り替えると左下に**-- INSERT --**と表示されます。<br>
 
 次にこのファイルを"Hello, my name is 自分の名前！"と編集してみましょう。このように入力するためにはカーソルの位置を移動しなければなりません。つまり、コマンドモードに切り替える必要があります。そのためには`esc`ボタンを押します。
@@ -50,14 +50,14 @@ viを起動直後は、コマンドモードになっています。そのため
 | l | 1文字右に移動 |
 
 それではカーソルの位置を移動し、`i`ボタンにより入力モードに切り替え、文字を入力しましょう。
-![](blob/master/lesson-0/images/11.jpg)
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/11.jpg)
 
 最後に、このファイルを保存しましょう。保存するためには`esc`によりコマンドモードに切り替え、
 ```
 :wq
 ```
 と入力しましょう。wはwrite, qはquitを指定します。保存するだけであれば`:w`で大丈夫です!<br>
-![](blob/master/lesson-0/images/12.jpg)
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-0/images/12.jpg)
 これで"自分の名前.txt"の作成ができました！<br>
 
 viにはもっと沢山便利なコマンドがあります。行を丸ごとコピーしたり切り取ったり、文字を検索して置換するなど便利な機能があり、これらをマスターすることによって超高速にファイルの作成や編集をすることができます！<br>

@@ -2,7 +2,7 @@
 皆さん今までの講義からコントローラとビューの関係をどのくらい理解できたでしょうか。多分まだ良く理解できていない所もあると思います。Railsには多くの規則があるのですが、Model(モデルは次回以降で説明します。)とControllerとViewを理解することが出来れば自分でサービスを作ることができます！そして、複雑に見えるかもしれないのですが、「なんだし！」というほど実はとても簡単なんです。この講義は今まで以上に考えながら慎重にやってみてください<br>
 
 **項目内容**<br>
-1. [ControllerとViewを深く知ろう！！](wiki/Controller-Viewの復習#ControllerとViewを深く知ろう！)<br>
+1. [ControllerとViewを深く知ろう！！](https://github.com/CatalEngineer03/Lessons/wiki/Controller-Viewの復習#ControllerとViewを深く知ろう！)<br>
 ***
 
 ###ControllerとViewを深く知ろう！
@@ -79,7 +79,7 @@ vim app/views/notes/takeshi.html.erb
 ```ruby
 localhost:3000/notes/takeshi
 ```
-![](blob/master/lesson-sensenoteclone1/:notes:takeshi.png)<br>
+![](https://github.com/CatalEngineer03/Lessons/blob/master/lesson-sensenoteclone1/:notes:takeshi.png)<br>
 完成です！
 
 **その3　１つのアクションに使われた変数はそのアクションのビューで使用できる***<br>

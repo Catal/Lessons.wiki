@@ -14,8 +14,8 @@ HTML(Hyper Text Markup Language)とは、ウェブページ上の文章を記述
 という形をとります。<br>
 
 **項目内容**<br>
-1. [実際に使ってみる](wiki/HTML%E5%85%A5%E9%96%80#%E5%AE%9F%E9%9A%9B%E3%81%AB%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%8B)<br>
-2. [コード解説](wiki/HTML%E5%85%A5%E9%96%80#%E3%82%B3%E3%83%BC%E3%83%89%E8%A7%A3%E8%AA%AC)
+1. [実際に使ってみる](https://github.com/CatalEngineer03/Lessons/wiki/HTML%E5%85%A5%E9%96%80#%E5%AE%9F%E9%9A%9B%E3%81%AB%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%8B)<br>
+2. [コード解説](https://github.com/CatalEngineer03/Lessons/wiki/HTML%E5%85%A5%E9%96%80#%E3%82%B3%E3%83%BC%E3%83%89%E8%A7%A3%E8%AA%AC)
 ***
 
 ## 実際に使ってみる
@@ -31,7 +31,7 @@ vim index.html
 open index.html
 ```
 とターミナルに打ち込み、実際にブラウザでhtmlファイルを開いてみましょう。
-![Hello World](raw/master/lesson-1/images/html/HTMLHelloWorld.png)
+![Hello World](https://github.com/CatalEngineer03/Lessons/raw/master/lesson-1/images/html/HTMLHelloWorld.png)
 のような画面になっているかと思います。<br>
 それではこのコードがどのような意味をもっているのか、パーツごとに見てみましょう。
 ***
