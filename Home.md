@@ -41,6 +41,6 @@
 第二部では第一部でプロジェクト最終発表での企画を実際に作っていきます。
 * [キャタルエンジニア講座14回目：プロジェクト最終発表](https://github.com/Catal/Lessons/wiki/013-%E3%82%AD%E3%83%A3%E3%82%BF%E3%83%AB%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E8%AC%9B%E5%BA%A7%EF%BC%9A%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E6%9C%80%E7%B5%82%E7%99%BA%E8%A1%A8)
 
-iOSアプリを作りたい方
+iOSアプリを作りたい場合
 
 * [キャタルエンジニア講座15回目：webViewアプリのつくりかた](https://github.com/Catal/Lessons/wiki/015-webView)
