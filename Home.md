@@ -1,5 +1,9 @@
-# Welcome to the Lessons wiki!
+# ハイブリッドエンジニア講座資料
+
 * [はじめに](https://github.com/Catal/Lessons/wiki/001-%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB)
+
+## 第一部
+第一部ではゼロからウェブサービスをつくるための技術知識を学習していきます
 
 * [キャタルエンジニア講座0回目：Terminal起動・Linuxコマンド・viの使い方](https://github.com/Catal/Lessons/wiki/002-%E3%82%AD%E3%83%A3%E3%82%BF%E3%83%AB%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E8%AC%9B%E5%BA%A70%E5%9B%9E%E7%9B%AE%EF%BC%9ATerminal%E8%B5%B7%E5%8B%95%E3%83%BBLinux%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%83%BBvi%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
 
@@ -32,3 +36,6 @@
 * キャタルエンジニア講座13回目：質問会
 
 * [キャタルエンジニア講座14回目：プロジェクト最終発表](https://github.com/Catal/Lessons/wiki/013-%E3%82%AD%E3%83%A3%E3%82%BF%E3%83%AB%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E8%AC%9B%E5%BA%A7%EF%BC%9A%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E6%9C%80%E7%B5%82%E7%99%BA%E8%A1%A8)
+
+## 第二部
+第二部では第一部で最終発表した企画を実際に作っていきます。
