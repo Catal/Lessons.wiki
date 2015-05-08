@@ -43,4 +43,4 @@
 
 iOSアプリを作りたい場合
 
-* [キャタルエンジニア講座15回目：webViewアプリのつくりかた](https://github.com/Catal/Lessons/wiki/015webView)
+* [キャタルエンジニア講座15回目：webViewアプリのつくりかた](https://github.com/Catal/Lessons/wiki/015-webViewをつかったiOSアプリの作り方)
