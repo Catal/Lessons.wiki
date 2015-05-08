@@ -14,16 +14,20 @@
 - Product Name に作りたいアプリの名前を入れます
 - Organization Nameに'catal', Organization Identifierに'jp.catal'を入力します
 - Languageにswiftが選択されているのを確認してNextをクリックします
+![](https://raw.githubusercontent.com/wiki/Catal/Lessons/images/015/01.png)
 - プロジェクトの保存場所を選択してCreateをクリックします
 
 ### Storybardの設定
 
 - Main.storyboardを開いて、Object LibraryからWeb ViewをViewControllerに追加
+![](https://raw.githubusercontent.com/wiki/Catal/Lessons/images/015/2.png)
+
 - UIWebViewをCtrlを押しながらクリックをして、ViewControllerにドラッグをしてdelegateを追加
+![](https://raw.githubusercontent.com/wiki/Catal/Lessons/images/015/03.png)
 - Assistant Editorを開きます
 - webViewからCtrlを押しながらViewController.swiftにドラッグします
 - nameにwebviewと記入をしてアウトレットを追加します
-
+![](https://raw.githubusercontent.com/wiki/Catal/Lessons/images/015/04.png)
 
 ### コーディング
 
