@@ -20,7 +20,7 @@
 ### Storybardの設定
 
 - Main.storyboardを開いて、Object LibraryからWeb ViewをViewControllerに追加
-![](https://raw.githubusercontent.com/wiki/Catal/Lessons/images/015/2.png)
+![](https://raw.githubusercontent.com/wiki/Catal/Lessons/images/015/02.png)
 
 - UIWebViewをCtrlを押しながらクリックをして、ViewControllerにドラッグをしてdelegateを追加
 ![](https://raw.githubusercontent.com/wiki/Catal/Lessons/images/015/03.png)
