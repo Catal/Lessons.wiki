@@ -11,3 +11,7 @@ vim Gemfile
     gem 'binding_of_caller'
   end
 ```
+次にBundlerを用いてこのGemをインストールします。
+```
+bundle install
+```
