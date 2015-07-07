@@ -27,7 +27,7 @@ App Storeを開き、Xcodeと検索をし、インストールを行ってくだ
 ### 2. XcodeコマンドラインツールとHomebrewをインストールする
 ターミナルで
 ```
-$ ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
+$ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 と入力すると、XcodeコマンドラインツールとHomebrewのインストールが始まります。終了したら、
 ```
