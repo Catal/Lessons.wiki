@@ -60,7 +60,7 @@ $ RUBY_CONFIGURE_OPTS="--with-readline-dir=$(brew --prefix readline) --with-open
 ```
 と入力し、rbenvを使ってRubyをインストールしましょう。次に
 ```
-$ rbenv global 2.0.0-p247
+$ rbenv global 2.0.0
 ```
 と入力してrbenvを用いて使用するRubyのバージョンを2.0.0にします。<br>
 最後にRubyのバージョンを確認し、2.0.0であることを確認した後、`rbenv rehash`でRubyの設定は終了です。
@@ -87,6 +87,7 @@ $ rails new myTestApp
 と入力し、処理が終了するまで少し待ってください。終了したら、そのまま
 ```
 $ cd myTestApp
+$ bundle install
 $ rails s
 ```
 と入力してください。<br>
