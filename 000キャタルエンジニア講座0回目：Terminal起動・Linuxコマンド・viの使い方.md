@@ -15,9 +15,9 @@
 ![Clone Repo](https://github.com/Catal/Lessons/raw/master/lesson-0/images/clone-howto.jpg)
 repositoryができたら上記の赤枠をクリックして課題提出用のフォルダをデスクトップにとってきます。保存先をデスクトップにしてください。<br>
 
-次にターミナルを起動し、デスクトップにある課題提出用のフォルダに移動します。
+次にターミナルを起動し、デスクトップにある課題提出用のフォルダに移動します。ディレクトリの名前はつくったディレクトリによって変わります。
 ```
-cd ~/Desktop/catalengineer_homework
+cd ~/Desktop/catalengineer_homework 
 ```
 
 ここで以下の手順に従って作業をしてください<br>
