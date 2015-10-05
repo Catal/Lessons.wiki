@@ -4,6 +4,10 @@
 * [Controller/Viewの復習](https://github.com/Catal/Lessons/wiki/Controller-Viewの復習)
 * [MVCの復習](https://github.com/Catal/Lessons/wiki/MVC%E8%AA%AC%E6%98%8E)
 
+### この講座の目的
+- Scaffoldのコマンドを使いこなす（これまで作ったものをScaffoldで作り直す）
+- MVCでどのようにデータが連携しているかを把握する（復習）
+
 ### 講座課題
 Controller/Viewがどのような関係を持っているのか、変数がどのように扱われるのか、今回の自宅学習で理解が深まったかと思います。<br>
 whereを使った条件付きの検索も触りました。今回は自宅学習でも使ったwhereを使った条件付きの検索など、欲しいデータを自由自在にとってこれるようになるためにも、この検索の箇所について講座課題をやっていきます。<br><br>
