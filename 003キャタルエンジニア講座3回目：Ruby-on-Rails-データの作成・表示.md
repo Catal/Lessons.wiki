@@ -3,6 +3,11 @@
 * [データの作成 (new・create)](https://github.com/Catal/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%9C%E6%88%90-(new%E3%83%BBcreate))
 * [データの表示 (show・index)](https://github.com/Catal/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E8%A1%A8%E7%A4%BA(show%E3%83%BBindex))
 
+### この講座の目的
+- new, create, show, indexメソッドの追加ができるようになる
+- MVCでどのようにデータが連携しているかを把握する
+
+
 ### 講座課題
 Group,Profileモデルのnew, create, show, indexを作成してください。<br>
  -createアクションはデータベースに格納できるよう設定してください。<br>
