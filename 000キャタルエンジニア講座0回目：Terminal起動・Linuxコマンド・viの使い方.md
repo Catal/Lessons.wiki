@@ -7,7 +7,7 @@
 6. [Ruby on Rails 環境設定](https://github.com/Catal/Lessons/wiki/Ruby-on-Rails%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)（所要時間：20分）<br>
 7. [課題提出のための環境設定](https://github.com/Catal/Lessons/wiki/%E8%AA%B2%E9%A1%8C%E6%8F%90%E5%87%BA%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A)（所要時間：5分）<br>
 
-### 今回の講座の目的
+### この講座の目的
 - RubyOnRailsでの開発ができる環境を整備すること
 - Linuxの基本的なコマンドをマスターすること
 - viの基本的なコマンドをマスターすること
