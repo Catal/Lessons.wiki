@@ -57,11 +57,11 @@ $ echo $PATH
 ### 4. Rubyをインストールする
 ターミナルで
 ```
-$ RUBY_CONFIGURE_OPTS="--with-readline-dir=$(brew --prefix readline) --with-openssl-dir=$(brew --prefix openssl)" rbenv install 2.0.0
+$ rbenv install 2.2.3
 ```
 と入力し、rbenvを使ってRubyをインストールしましょう。次に
 ```
-$ rbenv global 2.0.0
+$ rbenv global 2.2.3
 ```
 と入力してrbenvを用いて使用するRubyのバージョンを2.0.0にします。<br>
 最後にRubyのバージョンを確認し、2.0.0であることを確認した後、`rbenv rehash`でRubyの設定は終了です。
