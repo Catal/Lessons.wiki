@@ -80,6 +80,15 @@ $ rbenv rehash
 $ gem install rails
 ```
 と入力してRuby on Railsをインストールしてください。
+###バージョン確認
+ターミナルで
+```
+$ rbenv rehash
+$ rails -v
+Rails 4.2.4
+```
+と入力してRuby on Railsのバージョンが表示されればOKです。
+
 ###動作確認
 ターミナルで
 ```
