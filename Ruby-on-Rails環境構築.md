@@ -45,6 +45,7 @@ $ brew install rbenv ruby-build
 その後、ターミナルで
 ```
 $ echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
+$ source ~/.bash_profile
 ```
 と入力し、rbenvの設定を行い、再度ターミナルを起動して`echo $PATH`と入力し、下記の様な出力があるか確認しましょう。
 ```
