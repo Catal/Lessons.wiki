@@ -25,6 +25,12 @@ $ ruby -v
 ### 1. Xcodeをインストールする
 App Storeを開き、Xcodeと検索をし、インストールを行ってください。
 ### 2. XcodeコマンドラインツールとHomebrewをインストールする
+
+Mac OS X El Capitan(10.11)以降の場合は下記を実行してください。パスワードを聞かれるので、Macにログインする時のパスワードを入力してください。
+```
+sudo chown $(whoami):admin /usr/local && sudo chown -R $(whoami):admin /usr/local
+```
+
 ターミナルで
 ```
 $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
