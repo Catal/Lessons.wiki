@@ -35,11 +35,18 @@ sudo chown $(whoami):admin /usr/local && sudo chown -R $(whoami):admin /usr/loca
 ```
 $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
-と入力すると、XcodeコマンドラインツールとHomebrewのインストールが始まります。終了したら、
+と入力すると、XcodeコマンドラインツールとHomebrewのインストールが始まります。終了したら、Homebrewを有効にするため、ターミナルを一旦終了して、再起動します。
 ```
 $ brew doctor
 ```
-と入力し、インストールに問題があったかどうか確認してください。エラーがあった場合は、<br>
+と入力し、インストールに問題があったかどうか確認してください。
+
+Command Line Toolsが必要と言われたら、下記のコマンドでインストールをしてください。
+```
+$ xcode-select install
+```
+
+それ以外のエラーがあった場合は、<br>
 エラーの内容をコピーして、facebookのグループにシェアしてください。<br>
 ### 3. rbenvをインストールする
 ターミナルで
