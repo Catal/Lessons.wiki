@@ -23,7 +23,7 @@
 
 * [キャタルエンジニア講座8回目：Ruby on Rails/model](https://github.com/Catal/Lessons/wiki/008%E3%82%AD%E3%83%A3%E3%82%BF%E3%83%AB%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E8%AC%9B%E5%BA%A78%E5%9B%9E%E7%9B%AE%EF%BC%9ARuby-on-Rails-model)
 
-* [キャタルエンジニア講座9回目：Ruby on Rails/gem](https://github.com/Catal/Lessons/wiki/009%E3%82%AD%E3%83%A3%E3%82%BF%E3%83%AB%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E8%AC%9B%E5%BA%A712%E5%9B%9E%E7%9B%AE%EF%BC%9ARuby-on-Rails-gems)
+* [キャタルエンジニア講座9回目：Ruby on Rails/gem](https://github.com/Catal/Lessons/wiki/009%E3%82%AD%E3%83%A3%E3%82%BF%E3%83%AB%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E8%AC%9B%E5%BA%A79%E5%9B%9E%E7%9B%AE%EF%BC%9ARuby-on-Rails-gems)
 
 * [キャタルエンジニア講座：最終発表のための宿題](https://github.com/Catal/Lessons/wiki/%E3%82%AD%E3%83%A3%E3%82%BF%E3%83%AB%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E8%AC%9B%E5%BA%A7%EF%BC%9A%E5%B9%B4%E6%9C%AB%E3%81%AE%E5%AE%BF%E9%A1%8C)
 
