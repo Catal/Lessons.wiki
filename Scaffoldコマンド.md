@@ -55,6 +55,12 @@ gem 'therubyracer', platforms: :ruby
 
 ![@zindex-modal-background](https://github.com/Catal/Lessons/raw/master/lesson-sensenoteclone1/%40zindex-modal-background.png)
 
+> もしundefined method `register_preprocessor' for nil:NilClass (NoMethodError)のエラーが出た場合は、Gemfileに書きを追加してbundle updateを実行してください。
+
+```
+gem 'sprockets-rails', '2.3.3'
+```
+
 次にbootswatchのジェネレータを使ってテーマを適用するために必要なファイルを生成しましょう。
 ```
 rails g bootswatch:install lumen
