@@ -55,7 +55,7 @@ gem 'therubyracer', platforms: :ruby
 
 ![@zindex-modal-background](https://github.com/Catal/Lessons/raw/master/lesson-sensenoteclone1/%40zindex-modal-background.png)
 
-> もしundefined method `register_preprocessor' for nil:NilClass (NoMethodError)のエラーが出た場合は、Gemfileに書きを追加してbundle updateを実行してください。
+> もしundefined method `register_preprocessor' for nil:NilClass (NoMethodError)のエラーが出た場合は、Gemfileに下記を追加してbundle updateを実行してください。
 
 ```
 gem 'sprockets-rails', '2.3.3'
