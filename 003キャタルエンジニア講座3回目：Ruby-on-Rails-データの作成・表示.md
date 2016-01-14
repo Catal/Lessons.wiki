@@ -10,7 +10,9 @@
 
 ### 講座課題
 Group,Profileモデルのnew, create, show, indexを作成してください。<br>
- -createアクションはデータベースに格納できるよう設定してください。<br>
+ - createアクションはデータベースに格納できるよう設定してください。<br>
+ - signed ins as tmutopop~の部分は表示されてなくて大丈夫です
+
 **Group new**
 ![](https://github.com/Catal/Lessons/blob/master/lesson-3/images/group_new.jpg)
 **Group show**
