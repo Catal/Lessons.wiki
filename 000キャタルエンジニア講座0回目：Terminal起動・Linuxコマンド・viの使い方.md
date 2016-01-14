@@ -15,6 +15,8 @@
 
 
 ### 講座課題
+### Macユーザ手順
+
 ＊この課題では[ここ](https://github.com/Catal/Lessons/wiki/git%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A)でインストールしたgithub for macを使います＊<br>
 
 課題はそれぞれ、自分専用のrepositoryを作って提出してもらいます。repositoryのつくりかたは[こちら](https://help.github.com/articles/create-a-repo/)を参考にしてください。
@@ -31,7 +33,6 @@ cd ~/Desktop/catalengineer_homework
 
 ***
 
-### Macユーザ手順
 ```
 1. 自分の名前のディレクトリを作成
 2. 自分の名前のディレクトリ内にAboutMeディレクトリを作成
@@ -74,6 +75,41 @@ github for macを見ると
 ***
 
 ### Windowsユーザ手順
+
+課題はそれぞれ、自分専用のrepositoryを作って提出してもらいます。repositoryのつくりかたは[こちら](https://help.github.com/articles/create-a-repo/)を参考にしてください。
+
+![Clone Repo](https://github.com/Catal/Lessons/raw/master/lesson-0/images/clone-howto.jpg)
+repositoryができたら上記の赤枠をクリックして課題提出用のフォルダをデスクトップにとってきます。保存先をデスクトップにしてください。<br>
+
+ターミナルを起動し、デスクトップにある課題提出用のフォルダに移動します。ディレクトリの名前（catalengineer_homeworkの部分）はつくったディレクトリによって変わります。
+```
+cd ~/Desktop/catalengineer_homework 
+```
+
+ここで以下の手順に従って作業をしてください<br>
+
+***
+
+```
+1. 自分の名前のディレクトリを作成
+2. 自分の名前のディレクトリ内にAboutMeディレクトリを作成
+3. そのディレクトリの中にhobby.txtを作成
+4. hobby.txt内に自分の趣味を記載する ex. My hobby is to play golf.
+5. hobby.txtを保存する
+6. hobby.txtをhobby_copy.txtとしてコピーする
+7. hobby_copy.txtを編集して This is a copy. と追記する
+8. hobby_copy.txtを保存する
+9. AboutMeディレクトリをAboutMe_copyディレクトリとしてコピーする
+10. AboutMeディレクトリを削除する
+11. 自分の名前のディレクトリ内にhello.txtを作成する
+12. hello.txtに20回"Hello World"と入力する(viコマンドを用いてコピー)
+13. hello.txtを保存する
+```
+
+*全てターミナル上で行うこと<br>
+*Linuxコマンド一覧、viコマンド一覧を参考にしてください。
+
+
 以下の手順をとってアップロードを行ってください
 ```
 1. 自分の名前のディレクトリに移動する
