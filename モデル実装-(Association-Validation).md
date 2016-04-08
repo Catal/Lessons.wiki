@@ -3,7 +3,7 @@
 
 **項目内容**<br>
 1. [Association](https://github.com/Catal/Lessons/wiki/%E3%83%A2%E3%83%87%E3%83%AB%E5%AE%9F%E8%A3%85-(Association-Validation)#association)<br>
-2. [Validation](https://github.com/Catal/Lessons/wiki/%E3%83%A2%E3%83%87%E3%83%AB%E5%AE%9F%E8%A3%85-(Association-Validation-%E8%A8%AD%E5%AE%9A)#validation)<br>
+2. [Validation](https://github.com/Catal/Lessons/wiki/%E3%83%A2%E3%83%87%E3%83%AB%E5%AE%9F%E8%A3%85-(Association-Validation)#validation)<br>
 ***
 
 ## Association
