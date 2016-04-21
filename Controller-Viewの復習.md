@@ -65,6 +65,7 @@ Rails.application.routes.draw do
   ...
   #get 'URL', to: 'コントローラ名#アクション名'
   get '/notes/takeshi', to: 'notes#takeshi'
+  resources :notes
   ...
 end
 ```
