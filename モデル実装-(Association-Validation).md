@@ -75,7 +75,7 @@ group_user.rbに
 課題学習ではnoteとgroupのassociationを実装してみましょう！<br>
 
 
-
+<br><br><br>
 
 （補足情報）
 
