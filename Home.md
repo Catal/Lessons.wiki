@@ -31,7 +31,7 @@
 ## 第二部
 第二部では第一部の最後に考えた企画を実際に作っていきます。
 
-* [キャタルエンジニア講座10回目：企画を開発プランに落とし込む](https://github.com/Catal/Lessons/wiki/010%E3%82%AD%E3%83%A3%E3%82%BF%E3%83%AB%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E8%AC%9B%E5%BA%A7%EF%BC%9A%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E6%9C%80%E7%B5%82%E7%99%BA%E8%A1%A8)
+* [キャタルエンジニア講座10回目：企画を開発プランに落とし込む](https://github.com/Catal/Lessons/wiki/010%E3%82%AD%E3%83%A3%E3%82%BF%E3%83%AB%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E8%AC%9B%E5%BA%A7%EF%BC%9A%E4%BC%81%E7%94%BB%E3%82%92%E9%96%8B%E7%99%BA%E3%83%97%E3%83%A9%E3%83%B3%E3%81%AB%E8%90%BD%E3%81%A8%E3%81%97%E8%BE%BC%E3%82%80)
 
 iOSアプリを作りたい場合は下記もやってみてください
 * [キャタルエンジニア講座11回目：webViewアプリのつくりかた](https://github.com/Catal/Lessons/wiki/011-webViewをつかったiOSアプリの作り方)
