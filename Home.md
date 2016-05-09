@@ -25,7 +25,7 @@
 
 * [キャタルエンジニア講座9回目（optional）：Ruby on Rails/gem](https://github.com/Catal/Lessons/wiki/009%E3%82%AD%E3%83%A3%E3%82%BF%E3%83%AB%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E8%AC%9B%E5%BA%A79%E5%9B%9E%E7%9B%AE%EF%BC%9ARuby-on-Rails-gems)
 
-* [キャタルエンジニア講座：第一部 最終回](https://github.com/Catal/Lessons/wiki/%E3%82%AD%E3%83%A3%E3%82%BF%E3%83%AB%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E8%AC%9B%E5%BA%A7%EF%BC%9A%E6%9C%80%E7%B5%82%E7%99%BA%E8%A1%A8%E3%81%AE%E5%AE%BF%E9%A1%8C)
+* [キャタルエンジニア講座：第一部 最終回](https://github.com/Catal/Lessons/wiki/%E3%82%AD%E3%83%A3%E3%82%BF%E3%83%AB%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E8%AC%9B%E5%BA%A7%EF%BC%9A%E7%AC%AC%E4%B8%80%E9%83%A8-%E6%9C%80%E7%B5%82%E5%9B%9E)
 
 
 ## 第二部
