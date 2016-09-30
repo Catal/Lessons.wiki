@@ -44,3 +44,10 @@ docker-compose up -d
 ```
 ブラウザで`localhost:3000`にアクセスし、動作の確認をする。
 ![rails new top](https://github.com/Catal/Lessons/raw/master/lesson-0/images/rails_new_top.png)
+
+## 【重要】これ以降の手順について
+`docker-compose`で環境を構築した場合、`rails`や`rake`などのコマンドを実行するには`catalengineer2015_windows`内で以下のコマンドを実行し、コマンドが実行可能な環境に入る必要があります。
+```
+docker-compose exec web bash
+```
+![docker exec bash](https://github.com/Catal/Lessons/raw/master/lesson-0/images/docker-compose_exec_web_bash.png)
