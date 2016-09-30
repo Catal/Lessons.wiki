@@ -64,7 +64,6 @@ rails generate scaffold 名前 [カラム名:型]
 | binary   | バイナリデータ|
 | boolean  | Boolean型|
 
-~~
 ## モデル作成
 では早速モデルを作成してみましょう。<br>
 今回は全てを理解することがとても難しいと思うので、コマンドを打って出力された結果が正しければひとまずOK!です。<br>
@@ -140,6 +139,5 @@ app/views/notes                        :ビューのディレクトリ<br>
 app/assets/javascripts/notes.js.coffee :Javascriptファイル<br>
 app/assets/stylesheets/notes.css.scss  :Stylesheeetファイル<br>
 を作成してくれます。これらは後に活用して行くので、今回は作成が成功したらOK!です。<br>
-~~
 
 お疲れ様でした！
