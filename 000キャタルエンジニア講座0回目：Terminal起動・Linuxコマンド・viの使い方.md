@@ -1,5 +1,5 @@
 ### 自宅学習
-> Windowsの場合は代わりに[Dockerで環境構築](https://github.com/Catal/Lessons/wiki/Docker%E3%81%A7%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)にそって環境構築を行うのも可能です。
+> Windowsの場合は1.〜6.の代わりに[Dockerで環境構築](https://github.com/Catal/Lessons/wiki/Docker%E3%81%A7%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)にそって環境構築を行うのも可能です。
 
 1.  [Linux環境設定（Windowsユーザのみ）](https://github.com/Catal/Lessons/wiki/Linux%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A(Windows%E3%83%A6%E3%83%BC%E3%82%B6%E3%81%AE%E3%81%BF))（所要時間：40分）<br>
 2. [ターミナル起動方法紹介動画（Macユーザ）](http://youtu.be/GEp3pJa6Pr0)（所要時間：10秒）<br>
