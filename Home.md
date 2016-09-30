@@ -10,7 +10,7 @@
 
 * [キャタルエンジニア講座1回目：フロントエンド基礎](https://github.com/Catal/Lessons/wiki/001%E3%82%AD%E3%83%A3%E3%82%BF%E3%83%AB%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E8%AC%9B%E5%BA%A71%E5%9B%9E%E7%9B%AE%EF%BC%9A%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E3%82%A8%E3%83%B3%E3%83%89%E5%9F%BA%E7%A4%8E)
 
-* [キャタルエンジニア講座2回目：Ruby on Rails / generateコマンド](https://github.com/Catal/Lessons/wiki/002%E3%82%AD%E3%83%A3%E3%82%BF%E3%83%AB%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E8%AC%9B%E5%BA%A72%E5%9B%9E%E7%9B%AE%EF%BC%9ARuby-on-Rails-generate%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)
+* [キャタルエンジニア講座2回目：Ruby on Rails / generateコマンド](https://github.com/Catal/Lessons/wiki/002%E3%82%AD%E3%83%A3%E3%82%BF%E3%83%AB%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E8%AC%9B%E5%BA%A72%E5%9B%9E%E7%9B%AE%EF%BC%9ARuby-on-Rails-Scaffold%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)
 
 * [キャタルエンジニア講座3回目：Ruby on Rails / データの作成・表示](https://github.com/Catal/Lessons/wiki/003%E3%82%AD%E3%83%A3%E3%82%BF%E3%83%AB%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E8%AC%9B%E5%BA%A73%E5%9B%9E%E7%9B%AE%EF%BC%9ARuby-on-Rails-%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%9C%E6%88%90%E3%83%BB%E8%A1%A8%E7%A4%BA)
 
