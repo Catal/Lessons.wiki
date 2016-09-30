@@ -4,10 +4,10 @@
 ### Docker for windowsをインストール
 
 [このサイト](https://docs.docker.com/docker-for-windows/)のリンクからインストーラをダウンロードしてきてください。
-
+![DL page](https://github.com/Catal/Lessons/raw/master/lesson-0/images/Docker_for_windows_DL_page.png)
 
 同じページの`Step 3. Check versions of Docker Engine, Compose, and Machine`と書いてあるところまで進めれば動作確認が完了します。
-
+![docker for windows end](https://github.com/Catal/Lessons/raw/master/lesson-0/images/Docker_for_windows_end.png)
 
 これでとりあえずはおわりです！
 macの人とは少し操作が異なるところがあるので、その都度説明していきます！
