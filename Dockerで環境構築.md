@@ -4,8 +4,10 @@
 
 ### Docker for windowsをインストール
 
-（ここにダウンロードページの画像）
+[このサイト](https://docs.docker.com/docker-for-windows/)のリンクからインストーラをダウンロードしてきてください。
 
+
+同じページの`Step 3. Check versions of Docker Engine, Compose, and Machine`と書いてあるところまで進めれば動作確認が完了します。
 
 
 これでとりあえずはおわりです！
