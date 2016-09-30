@@ -1,6 +1,7 @@
 # ハイブリッドエンジニア講座資料
 
 * [はじめに](https://github.com/Catal/Lessons/wiki/%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB)
+* [スケジュール]（https://github.com/Catal/Lessons/wiki/%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB）
 
 ## 第一部
 第一部ではゼロからウェブサービスをつくるための技術知識を学習していきます
