@@ -37,11 +37,32 @@ Railsアプリケーションを作成したあとは、MVCを作成してみま
 今回は全てを理解することがとても難しいと思うので、コマンドを打って出力された結果が正しければひとまずOK!です。<br>
 まずSenseNoteの醍醐味である、ノートを作成したいですね！<br>
 [ノートの新規作成](http://sensenote.herokuapp.com/notes/new)<br>
-このページを作る場合にはこのノートのタイトル(title)、入力内容(body)、日付(date)、が必要になってきます。というわけで、Noteという名前のモデルを作成します。<br>
+このページを作る場合にはこのノートのタイトル(title)、入力内容(body)、日付(date)、が必要になってきます。というわけで、Noteという名前でMVCを作成します。<br>
 `cd catalengineer2014`によりディレクトリに移動して、ターミナルで以下のコードを入力してください。
 ```ruby
-rails generate model Note title:string body:string date:datetime
+rails generate scaffold Note title:string body:string date:datetime
 ```
+
+### コード解説
+```
+rails generate scaffold 名前 [カラム名:型]
+```
+名前は任意のモデル名で今回はNoteという名前にしています。<br>
+このノートというモデル（テーブル）の中に文字列型のtitle, 文字列型のbody, 日時型のdateという3つのカラムを作成しています。型に関しては以下を参考にしてください。<br>
+
+| 型   | 内容           |
+|:--------:|:-------------:|
+| string   | 文字列 |
+| text     | 長い文字列 |
+| integer  | 整数 |
+|     | 浮動少数|
+| decimal  | 精度の高い小数|
+| datetime | 日時|
+| timestamp| より細かい日時|
+| time     | 時間|
+| date     | 日付|
+| binary   | バイナリデータ|
+| boolean  | Boolean型|
 
 ## モデル作成
 では早速モデルを作成してみましょう。<br>
