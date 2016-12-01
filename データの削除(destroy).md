@@ -7,9 +7,9 @@
 2. [index画面からdestroyを実行する](https://github.com/Catal/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E5%89%8A%E9%99%A4(destroy)#index%E7%94%BB%E9%9D%A2%E3%81%8B%E3%82%89delete%E3%82%92%E5%AE%9F%E8%A1%8C%E3%81%99%E3%82%8B)<br>
 ***
 
-今回もまずターミナルを開いてrailsプロジェクトのcatalengineer2014ディレクトリに移動しましょう。
+今回もまずターミナルを開いてrailsプロジェクトのcatalengineer2016ディレクトリに移動しましょう。
 ```
-cd ~/Desktop/catalengineer2014
+cd ~/Desktop/catalengineer2016
 ```
 ## destroyアクションの実装
 deleteアクションによってノート削除をするための仕組みを作ることができます。今回もまずはコントローラから見ていきましょう。<br>
