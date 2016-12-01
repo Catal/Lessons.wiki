@@ -70,4 +70,4 @@ localhost:3000/notes
 localhost:3000/groups
 localhost:3000/profiles
 ``` 
-
+無事、動作確認できたら、第2回は終了です！お疲れ様でした！
