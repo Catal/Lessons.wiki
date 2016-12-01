@@ -10,7 +10,7 @@ Ruby on Railsでの開発においてgemは非常に便利なものです。gem�
 
 ## Gemfile
 現段階において皆さんはすでにたくさんのGemをインストールしています。それでは確認してみましょう。<br>
-`catalengineer2014`ディレクトリに移動し、ターミナルを開いて`Gemfile`を開いてください。
+`catalengineer2016`ディレクトリに移動し、ターミナルを開いて`Gemfile`を開いてください。
 ```
 vim Gemfile
 ```
