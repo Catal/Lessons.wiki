@@ -9,9 +9,9 @@ http://sensenote.herokuapp.com/notes<br>
 
 ***
 
-今回もターミナルを開いてrailsプロジェクトの`catalengineer2014`ディレクトリに移動しましょう。
+今回もターミナルを開いてrailsプロジェクトの`catalengineer2016`ディレクトリに移動しましょう。
 ```
-cd ~/Desktop/catalengineer2014
+cd ~/Desktop/catalengineer2016
 ```
 ### editアクションの実装
 editアクションによって作成したノートの内容を編集するためのフォームを作る事ができます。まずはコントローラの設定から見ていきます。<br>
