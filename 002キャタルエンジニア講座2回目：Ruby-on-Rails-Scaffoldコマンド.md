@@ -43,3 +43,31 @@ rake db:migrate
 ```
 ![](https://github.com/Catal/Lessons/blob/master/lesson-2/images/rake_db_migrate.jpg)
 
+
+rake db:migrateが実行できたら、次にサーバーを立ち上げて動作確認をします。
+
+```
+rails server
+```
+
+実行結果
+```
+=> Booting Puma
+=> Rails 5.0.0.1 application starting in development on http://localhost:3000
+=> Run `rails server -h` for more startup options
+Puma starting in single mode...
+* Version 3.6.2 (ruby 2.3.1-p112), codename: Sleepy Sunday Serenity
+* Min threads: 5, max threads: 5
+* Environment: development
+* Listening on tcp://localhost:3000
+Use Ctrl-C to stop
+```
+
+サーバー立ち上がったら、ブラウザでlocalhost:3000にアクセスしてみてください。ページが表示されるはずです。今回作成したプログラムは、それぞれ下記でアクセスできます。
+
+``` 
+localhost:3000/notes
+localhost:3000/groups
+localhost:3000/profiles
+``` 
+
