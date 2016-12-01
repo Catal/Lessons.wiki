@@ -8,14 +8,46 @@ https://sensenote.herokuapp.com/notes/new
 
 上記のベージのように新しいノートを作成したい場合、new・createアクションが必要となってきます。本講義ではこの新しくノートを作成するための実装を行います。
 
-**項目内容**<br>
-1. [newアクションの実装](https://github.com/Catal/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%9C%E6%88%90-(new%E3%83%BBcreate)#new%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A3%85)<br>
-2. [createアクションの実装](https://github.com/Catal/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%9C%E6%88%90-(new%E3%83%BBcreate)#create%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A3%85)<br>
+**項目内容**
+
+1. [モデルの作成]()
+2. [newアクションの実装](https://github.com/Catal/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%9C%E6%88%90-(new%E3%83%BBcreate)#new%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A3%85)<br>
+3. [createアクションの実装](https://github.com/Catal/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%9C%E6%88%90-(new%E3%83%BBcreate)#create%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A3%85)<br>
+
 ***
-まずはターミナルを開いてrailsプロジェクトの`catalengineer2014`ディレクトリに移動しましょう。
+前回作成したアプリケーションとは別に新しく作成をします。デスクトップに移動してrailsプロジェクトの`catalengineer2016`を作成して、ディレクトリに移動しましょう。
+
 ```
-cd ~/Desktop/catalengineer2014
+cd ~/Desktop/
 ```
+
+```ruby
+rails new catalengineer2016
+```
+
+
+```
+cd catalengineer2014
+```
+
+### モデルの作成
+それでは、railsコマンドを使ってmodelを作ってみましょう
+
+```ruby
+rails generate model Note title:string body:string date:datetime
+```
+
+#### コードの解説
+```
+rails generate model モデルの名前 [カラム名:型]
+```
+Scaffoldコマンドの時とほぼほぼ同じです。モデルの名前を指定してあげ、その後、追加したいカラムとその型を書きます。
+
+モデルを作ったらrake db:migrateでデータベースを作成しましょう。
+```ruby
+rake db:migrate
+```
+
 ### newアクションの実装
 newアクションによって新しくノートを作成するための宣言、またフォームを作る事ができます。まずは、コントローラによって「新しくノートを作るよ！」と宣言します。<br>
 `vim`で`notes_controller.rb`を開き、以下のコードを入力してください。
