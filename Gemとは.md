@@ -62,4 +62,4 @@ Using uglifier 2.5.3
 Your bundle is complete!
 Use `bundle show [gemname]` to see where a bundled gem is installed.
 ```
-実はRailsプロジェクトを作成した時(`rails new catalengineer2014`)にBundlerが起動し、全てのパッケージをダウンロードしてくれていたのです。これから新しくGemパッケージをインストールしたい時にはGemfileに記入し、`bundle install`と実行をすればインストール完了です！
+実はRailsプロジェクトを作成した時(`rails new catalengineer2016`)にBundlerが起動し、全てのパッケージをダウンロードしてくれていたのです。これから新しくGemパッケージをインストールしたい時にはGemfileに記入し、`bundle install`と実行をすればインストール完了です！
