@@ -26,13 +26,13 @@ TwitterBootstrapのページにとんで、ダウンロードしてきて、配�
 
 ## twitter-bootstrap-railsを読み込む
 インストールができたら、次はtwitter-bootstrap-railsを読み込むように設定する必要があります。まずはCSSの読み込みから遣って行きましょう。<br>
-Using stylesheets with Lessの項目に従って、catalengineer2014/app/assets/stylesheetsの中のapplication.cssに下記の様に追記しましょう。<br>
+Using stylesheets with Lessの項目に従って、catalengineer2016/app/assets/stylesheetsの中のapplication.cssに下記の様に追記しましょう。<br>
 ```
 *= require bootstrap_and_overrides
 ```
 これでCSSの読み込みは完了です。<br>
 次はドロップダウンボタン等の動きのある要素を実装するために、TwitterBootstrapが提供しているjavascriptを読み込むように設定していきます。<br>
-Using Javascriptの項目を参考にして、catalengineer2014/app/assets/javascriptsの中のapplication.jsに下記の様に追記しましょう。<br>
+Using Javascriptの項目を参考にして、catalengineer2016/app/assets/javascriptsの中のapplication.jsに下記の様に追記しましょう。<br>
 ```
 //= require twitter/bootstrap
 ```
