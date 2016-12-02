@@ -10,10 +10,9 @@ https://sensenote.herokuapp.com/notes/new
 
 **項目内容**
 
-1. [ルーティングの追加](https://github.com/Catal/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%9C%E6%88%90-(new%E3%83%BBcreate)#%E3%83%AB%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%AE%E8%BF%BD%E5%8A%A0)
-2. [モデルの作成](https://github.com/Catal/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%9C%E6%88%90-(new%E3%83%BBcreate)#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E4%BD%9C%E6%88%90)
-3. [newアクションの実装](https://github.com/Catal/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%9C%E6%88%90-(new%E3%83%BBcreate)#new%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A3%85)<br>
-4. [createアクションの実装](https://github.com/Catal/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%9C%E6%88%90-(new%E3%83%BBcreate)#create%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A3%85)<br>
+1. [モデルの作成](https://github.com/Catal/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%9C%E6%88%90-(new%E3%83%BBcreate)#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E4%BD%9C%E6%88%90)
+2. [newアクションの実装](https://github.com/Catal/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%9C%E6%88%90-(new%E3%83%BBcreate)#new%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A3%85)<br>
+3. [createアクションの実装](https://github.com/Catal/Lessons/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%9C%E6%88%90-(new%E3%83%BBcreate)#create%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A3%85)<br>
 
 ***
 前回作成したアプリケーションとは別に新しく作成をします。デスクトップに移動してrailsプロジェクトの`catalengineer2016`を作成して、ディレクトリに移動しましょう。
@@ -30,47 +29,8 @@ rails new catalengineer2016
 
 
 ```
-cd catalengineer2014
+cd catalengineer2016
 ```
-### ルーティングの追加
-まずは、ルーティングの追加をします。ルーティングとはlocalhost:3000/notesなどにアクセスした時に、呼び出されるプログラムを設定することです。localhost:3000/notesにアクセスした場合、notesコントローラーを呼ばれるようにします。
-
-まずは設定ファイルをvimで開きます。
-```
-vim config/routes.rb
-```
-
-そしたら、resources :notes　を追加してください。
-```ruby
-Rails.application.routes.draw do
-  resources :notes
-  # For details on the DSL available within this file, see http://guides.rubyonrails.org/routing.html
-end
-```
-
-これで設定が完了です。rake routesコマンドを使ってうまく設定できるか確認してみましょう。
-```
-rake routes
-```
-
-下記のような表示が出ればOKです。
-```ruby
-   Prefix Verb   URI Pattern               Controller#Action
-    notes GET    /notes(.:format)          notes#index
-          POST   /notes(.:format)          notes#create
- new_note GET    /notes/new(.:format)      notes#new
-edit_note GET    /notes/:id/edit(.:format) notes#edit
-     note GET    /notes/:id(.:format)      notes#show
-          PATCH  /notes/:id(.:format)      notes#update
-          PUT    /notes/:id(.:format)      notes#update
-          DELETE /notes/:id(.:format)      notes#destroy
-```
-localhost:3000/notesにアクセスした時、notesコントローラーのindexメソッドが呼ばれるようになりました。同じく、localhost:3000/notes/newにアクセスすると、notesコントローラーのnewメソッドが呼ばれます。
-
-このresourcesという表記で８個のURLのルーティングが設定できたことになります。URLに入力をすることでアクセスできる、ルーティングは限られてますので、今の段階ではすべては確認できません。
-
-メソッド、ルーティング、など専門用語が出てきてますが、ここでは完全に理解する必要はありません。繰り返し学んでいくことで、だんだんと理解できてくると思います。rake routesを入力して、正しい表示ができれば、今はOKです。
-
 
 ### モデルの作成
 それでは、railsコマンドを使ってmodelを作ってみましょう
@@ -171,7 +131,7 @@ vim app/views/notes/new.html.erb
 
 それではこのフォームを確認してみましょう！
 ターミナル上で以下のコードを入力し、Railsサーバーを起動しましょう。
-*catalengineer2014ディレクトリ内にいること
+*catalengineer2016ディレクトリ内にいること
 ```
 rails s
 ```
@@ -211,6 +171,13 @@ edit_note GET    /notes/:id/edit(.:format) notes#edit
 それでは再度`http://0.0.0.0:3000/notes/new`にアクセスしてみると....
 ![](https://github.com/Catal/Lessons/blob/master/lesson-3/images/new_html.jpg)
 フォームができました！
+
+> localhost:3000/notesにアクセスした時、notesコントローラーのindexメソッドが呼ばれるようになりました。同じく、localhost:3000/notes/newにアクセスすると、notesコントローラーのnewメソッドが呼ばれます。
+
+> このresourcesという表記で８個のURLのルーティングが設定できたことになります。URLに入力をすることでアクセスできる、ルーティングは限られてますので、今の段階ではすべては確認できません。
+
+> メソッド、ルーティング、など専門用語が出てきてますが、ここでは完全に理解する必要はありません。繰り返し学んでいくことで、だんだんと理解できてくると思います。rake routesを入力して、正しい表示ができれば、今はOKです。
+
 
 ### createアクションの実装
 上記のフォームで`作成`を押すと、createアクションがない！と怒られてしまいますね。これはフォームに記述した内容をデータベースに保存する(create)アクションを作成してないからです。
