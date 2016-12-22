@@ -11,11 +11,16 @@
 
 ### Scaffoldを使って爆速でMVCを作る
 これまでは一つ一つコマンドを入力してModel、View、Controllerをそれぞれ作ってきました。しかしScaffoldを使うとコマンドを一つ入力することでMVC全てを作ってくれます！<br>
-そのためにまず新しいRailsプロジェクトを作成しましょう！今回はsensenotecloneこれまでやってきた通り、自分の名前のディレクトリの中で、`rails new sensenoteclone`とコマンドを入力してください。
+そのためにまず新しいRailsプロジェクトを作成しましょう！今回はsensenotecloneこれまでやってきた通り、ホームディレクトリで、`rails new sensenoteclone`とコマンドを入力してください。
 ![new project](https://github.com/Catal/Lessons/raw/master/lesson-sensenoteclone1/sensenoteclone_new.png)
 出力はこのようになるかと思います。
 ![new project output](https://github.com/Catal/Lessons/raw/master/lesson-sensenoteclone1/sensenoteclone_new_output.png)
-完了したらさっそくScaffoldコマンドを使っていきましょう！<br>
+完了したら
+```
+cd sensenoteclone
+```
+
+でプロジェクトのディレクトリに移動し、Scaffoldコマンドを使っていきましょう！<br>
 さっそくNoteのMVCを一気にScaffoldコマンドを使って作ってみます！下のようにコマンドを入力してみてください。
 ![note scaffold](https://github.com/Catal/Lessons/raw/master/lesson-sensenoteclone1/scaffold_note.png)
 出力はこのようになると思います。
