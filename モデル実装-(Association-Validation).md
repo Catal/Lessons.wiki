@@ -17,7 +17,11 @@
 * has_and_belongs_to_many
 
 まず簡単な一対一の関係を示すhas_oneとbelongs_toを実装してきましょう。sensenoteにはuserとprofileの間にこの関係があることがわかります。userは一つのprofileを持ち、profileは一人のuserに対して割り当てられています。<br>
+
+
 この関係性を実装するために、まず第六回の講義のscaffoldで作成したプロジェクトをもとに、[第五回講座のDevise導入](https://github.com/Catal/Lessons/wiki/%E8%AA%8D%E8%A8%BC%E6%A9%9F%E8%83%BDDevise%E3%81%AE%E5%B0%8E%E5%85%A5)で行ったように、Usersテーブルをdeviseを用いて実装しましょう！<br><br>
+
+
 実装が終わったら、今現在DBにあるテーブルを確認してみましょう。確認の仕方は、まずプロジェクトのディレクトリの中に自分がいるかどうか確認し
 ```
 rails c
