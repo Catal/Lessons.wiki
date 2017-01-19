@@ -8,7 +8,7 @@
 
 ## Association
 ### associationのタイプ
-前回の授業では、associationの種類にhasOne, hasMany, HBTMといったものがあると紹介しました。実際にこのような関係性をテーブル同士で持たせるためには、以下の様な文言を各モデルに対して、各関係性ごとに記述する必要があります。
+前回の授業では、associationの種類にhasOne, hasMany, HABTMといったものがあると紹介しました。実際にこのような関係性をテーブル同士で持たせるためには、以下の様な文言を各モデルに対して、各関係性ごとに記述する必要があります。
 * belongs_to
 * has_one
 * has_many
