@@ -8,7 +8,7 @@
 4. [ヘルパーメソッド](https://github.com/Catal/Lessons/wiki/%E8%AA%8D%E8%A8%BC%E6%A9%9F%E8%83%BDDevise%E3%81%AE%E5%B0%8E%E5%85%A5#%E3%83%98%E3%83%AB%E3%83%91%E3%83%BC%E3%83%A1%E3%82%BD%E3%83%83%E3%83%89)<br>
 
 ## Deviseのインストール
-まずはDeviseのGemを入れましょう。`catalengineer2016`か今自分が取り組んでいるアプリケーションのディレクトリに移動をしGemfileに記述しましょう。
+まずはDeviseのGemを入れましょう。`catalengineer2016`か、今自分が取り組んでいるアプリケーションのディレクトリに移動をしGemfileに記述しましょう。
 ```
 vim Gemfile
 ```
@@ -154,7 +154,7 @@ cancel_user_registration GET    /users/cancel(.:format)        devise/registrati
 
 できた！
 ##Deviseのセットアップ
-`catalengineer2016`か今自分が取り組んでいるアプリケーションのディレクトリに移動してください。<br>
+`catalengineer2016`か、今自分が取り組んでいるアプリケーションのディレクトリに移動してください。<br>
 
 ###1. RailsプロジェクトのデフォルトのURLを指定しましょう。###
 ```
