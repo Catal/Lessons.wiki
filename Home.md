@@ -36,3 +36,6 @@
 
 iOSアプリを作りたい場合は下記もやってみてください
 * [キャタルエンジニア講座11回目：webViewアプリのつくりかた](https://github.com/Catal/Lessons/wiki/011-webViewをつかったiOSアプリの作り方)
+
+プロジェクトを安全に進めたい方はGitの習得もやってみてください
+* [キャタルエンジニア講座12回目：Gitの習得](https://github.com/Catal/Lessons/wiki/Gitの習得)
