@@ -77,7 +77,7 @@ http://0.0.0.0:3000/notes/new
 ![](https://github.com/Catal/Lessons/blob/master/lesson-3/images/show_html.jpg)
 表示されましたね！これは正しくデータベースに保存され、その内容が表示できたということです。<br>
 ちなみにURLを見てみると、
-````
+```
 http://0.0.0.0:3000/notes/1
 ```
 と書いてありますね。この`1`がidです！ようするに、コントローラでは以下のように定義しています。
@@ -143,7 +143,7 @@ vim app/views/notes/index.html.erb
 <%= link_to 'New', new_note_path %>
 ```
 
->###コード解説
+###コード解説
 今回はテーブルを作成して一覧表示してみました。下記のように記述することによって、`@notes`の全ての情報の配列を要素ごとに`note`として取り出し、各々のカラムに入っているデータを表示しているのです。for文と同じメカニズムですね。
 ```
 <% @notes.each do |note| %>
