@@ -14,7 +14,7 @@
 
 * [キャタルエンジニア講座3回目：Ruby on Rails / データの作成・表示](https://github.com/Catal/Lessons/wiki/003%E3%82%AD%E3%83%A3%E3%82%BF%E3%83%AB%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E8%AC%9B%E5%BA%A73%E5%9B%9E%E7%9B%AE%EF%BC%9ARuby-on-Rails-%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%9C%E6%88%90%E3%83%BB%E8%A1%A8%E7%A4%BA)
 
-* [キャタルエンジニア講座4回目：Ruby onRails / データの更新・削除](https://github.com/Catal/Lessons/wiki/004%E3%82%AD%E3%83%A3%E3%82%BF%E3%83%AB%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E8%AC%9B%E5%BA%A74%E5%9B%9E%E7%9B%AE%EF%BC%9ARuby-on-Rails-%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E6%9B%B4%E6%96%B0%E3%83%BB%E5%89%8A%E9%99%A4)
+* [キャタルエンジニア講座4回目：Ruby on Rails / データの更新・削除](https://github.com/Catal/Lessons/wiki/004%E3%82%AD%E3%83%A3%E3%82%BF%E3%83%AB%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E8%AC%9B%E5%BA%A74%E5%9B%9E%E7%9B%AE%EF%BC%9ARuby-on-Rails-%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E6%9B%B4%E6%96%B0%E3%83%BB%E5%89%8A%E9%99%A4)
 
 * [キャタルエンジニア講座5回目：Ruby on Rails / Gemの導入①](https://github.com/Catal/Lessons/wiki/005%E3%82%AD%E3%83%A3%E3%82%BF%E3%83%AB%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E8%AC%9B%E5%BA%A75%E5%9B%9E%E7%9B%AE%EF%BC%9ARuby-on-Rails-Gem%E3%81%AE%E5%B0%8E%E5%85%A5%E2%91%A0)
 
