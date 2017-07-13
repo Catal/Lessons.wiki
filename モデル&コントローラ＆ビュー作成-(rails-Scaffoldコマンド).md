@@ -56,7 +56,7 @@ rails generate scaffold 名前 [カラム名:型]
 | string   | 文字列 |
 | text     | 長い文字列 |
 | integer  | 整数 |
-|     | 浮動少数|
+| float    | 浮動少数|
 | decimal  | 精度の高い小数|
 | datetime | 日時|
 | timestamp| より細かい日時|
