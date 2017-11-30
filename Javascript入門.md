@@ -45,6 +45,9 @@ Javascriptの終わりを定義しています。「ここでJavascriptは終わ
 以下のコードを「example1.html」に置き換えて見ましょう！<br>
 ```html
 <html>
+  <head>
+    <meta charset="utf-8">
+  </head>
   <body>
     <script type="text/javascript">
       var hello = "こんにちは";
