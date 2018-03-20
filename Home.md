@@ -35,7 +35,9 @@
 * [キャタルエンジニア講座10回目：企画を開発プランに落とし込む](https://github.com/Catal/Lessons/wiki/010%E3%82%AD%E3%83%A3%E3%82%BF%E3%83%AB%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E8%AC%9B%E5%BA%A7%EF%BC%9A%E4%BC%81%E7%94%BB%E3%82%92%E9%96%8B%E7%99%BA%E3%83%97%E3%83%A9%E3%83%B3%E3%81%AB%E8%90%BD%E3%81%A8%E3%81%97%E8%BE%BC%E3%82%80)
 
 iOSアプリを作りたい場合は下記もやってみてください
-* [キャタルエンジニア講座11回目：webViewアプリのつくりかた](https://github.com/Catal/Lessons/wiki/011-webViewをつかったiOSアプリの作り方)
+* [キャタルエンジニア講座11回目（optional）：webViewアプリのつくりかた](https://github.com/Catal/Lessons/wiki/011-webViewをつかったiOSアプリの作り方)
 
-プロジェクトを安全に進めたい方はGitの習得もやってみてください
+プロジェクトを安全に進めるためgitの使い方はぜひ習得してください
 * [キャタルエンジニア講座12回目：Gitの習得](https://github.com/Catal/Lessons/wiki/012-Git%E3%81%AE%E7%BF%92%E5%BE%97)
+
+* 13回目以降は各自で自分のプロジェクトを進めていきます！
