@@ -42,3 +42,4 @@ iOSアプリを作りたい場合は下記もやってみてください
 
 13回目以降は各自で自分のプロジェクトを進めていきます！
 * [価値仮説が決まらない場合](https://github.com/Catal/Lessons/wiki/%E3%82%82%E3%81%97%E3%80%81%E4%BE%A1%E5%80%A4%E4%BB%AE%E8%AA%AC%E3%81%8C%E6%B1%BA%E3%81%BE%E3%82%89%E3%81%AA%E3%81%84%E5%A0%B4%E5%90%88%E3%81%AF)
+* [価値仮説が決まったら](https://github.com/Catal/Lessons/wiki/%E4%BE%A1%E5%80%A4%E4%BB%AE%E8%AA%AC%E3%81%8C%E6%B1%BA%E3%81%BE%E3%81%A3%E3%81%9F%E3%82%89)
